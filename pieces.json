@@ -1608,5 +1608,735 @@
   "key": "A-flat major",
   "level": 6,
   "source": "Mutopia Project no. 352, dedicated to the public domain (CC0), typeset after: Reproduction of Original Edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=352"
+ },
+ {
+  "file": "Bach, The Art of Fugue, Contrapunctus 1, BWV 1080",
+  "title": "Bach, The Art of Fugue, Contrapunctus 1, BWV 1080",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1080",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 693, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=693"
+ },
+ {
+  "file": "Bach, The Art of Fugue, Canon at the Octave, BWV 1080",
+  "title": "Bach, The Art of Fugue, Canon at the Octave, BWV 1080",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1080",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 746, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=746"
+ },
+ {
+  "file": "Bach, The Art of Fugue, Canon at the Twelfth, BWV 1080",
+  "title": "Bach, The Art of Fugue, Canon at the Twelfth, BWV 1080",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1080",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 748, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=748"
+ },
+ {
+  "file": "Bach, The Art of Fugue, Canon at the Tenth, BWV 1080",
+  "title": "Bach, The Art of Fugue, Canon at the Tenth, BWV 1080",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1080",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 749, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=749"
+ },
+ {
+  "file": "Bach, The Art of Fugue, Canon in Augmentation, BWV 1080",
+  "title": "Bach, The Art of Fugue, Canon in Augmentation, BWV 1080",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1080",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 8,
+  "source": "Mutopia Project no. 750, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=750"
+ },
+ {
+  "file": "Bach, Invention No. 4 in D minor, BWV 775",
+  "title": "Bach, Invention No. 4 in D minor, BWV 775",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 775",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 3,
+  "source": "Mutopia Project no. 67, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=67"
+ },
+ {
+  "file": "Bach, Invention No. 10 in G major, BWV 781",
+  "title": "Bach, Invention No. 10 in G major, BWV 781",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 781",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 4,
+  "source": "Mutopia Project no. 62, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=62"
+ },
+ {
+  "file": "Bach, Invention No. 15 in B minor, BWV 786",
+  "title": "Bach, Invention No. 15 in B minor, BWV 786",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 786",
+  "category": "Baroque",
+  "key": "B minor",
+  "level": 4,
+  "source": "Mutopia Project no. 68, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=68"
+ },
+ {
+  "file": "Bach, Sinfonia No. 2 in C minor, BWV 788",
+  "title": "Bach, Sinfonia No. 2 in C minor, BWV 788",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 788",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 5,
+  "source": "Mutopia Project no. 140, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=140"
+ },
+ {
+  "file": "Bach, Sinfonia No. 14 in B-flat major, BWV 800",
+  "title": "Bach, Sinfonia No. 14 in B-flat major, BWV 800",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 800",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 213, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=213"
+ },
+ {
+  "file": "Bach, Sinfonia No. 15 in B minor, BWV 801",
+  "title": "Bach, Sinfonia No. 15 in B minor, BWV 801",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 801",
+  "category": "Baroque",
+  "key": "B minor",
+  "level": 5,
+  "source": "Mutopia Project no. 145, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=145"
+ },
+ {
+  "file": "Bach, English Suite No. 1, Bourrée I, BWV 806",
+  "title": "Bach, English Suite No. 1, Bourrée I, BWV 806",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 806",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 85, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=85"
+ },
+ {
+  "file": "Bach, English Suite No. 1, Bourrée II, BWV 806",
+  "title": "Bach, English Suite No. 1, Bourrée II, BWV 806",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 806",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 6,
+  "source": "Mutopia Project no. 86, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=86"
+ },
+ {
+  "file": "Bach, English Suite No. 2, Bourrée I, BWV 807",
+  "title": "Bach, English Suite No. 2, Bourrée I, BWV 807",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 807",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 6,
+  "source": "Mutopia Project no. 82, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=82"
+ },
+ {
+  "file": "Bach, English Suite No. 2, Bourrée II, BWV 807",
+  "title": "Bach, English Suite No. 2, Bourrée II, BWV 807",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 807",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 5,
+  "source": "Mutopia Project no. 83, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=83"
+ },
+ {
+  "file": "Bach, English Suite No. 2, Prelude, BWV 807",
+  "title": "Bach, English Suite No. 2, Prelude, BWV 807",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 807",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 7,
+  "source": "Mutopia Project no. 84, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=84"
+ },
+ {
+  "file": "Bach, Partita No. 6 in E minor, BWV 830",
+  "title": "Bach, Partita No. 6 in E minor, BWV 830",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 830",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 8,
+  "source": "Mutopia Project no. 1497, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1497"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 8 in E-flat minor, BWV 853",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 8 in E-flat minor, BWV 853",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 853",
+  "category": "Baroque",
+  "key": "E-flat minor",
+  "level": 6,
+  "source": "Mutopia Project no. 563, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=563"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 8 in D-sharp minor, BWV 853",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 8 in D-sharp minor, BWV 853",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 853",
+  "category": "Baroque",
+  "key": "D-sharp minor",
+  "level": 8,
+  "source": "Mutopia Project no. 597, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=597"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 9 in E major, BWV 854",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 9 in E major, BWV 854",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 854",
+  "category": "Baroque",
+  "key": "E major",
+  "level": 6,
+  "source": "Mutopia Project no. 1791, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1791"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 10 in E minor, BWV 855",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 10 in E minor, BWV 855",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 855",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 6,
+  "source": "Mutopia Project no. 545, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=545"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 10 in E minor, BWV 855",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 10 in E minor, BWV 855",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 855",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 6,
+  "source": "Mutopia Project no. 546, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=546"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 17 in A-flat major, BWV 862",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 17 in A-flat major, BWV 862",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 862",
+  "category": "Baroque",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 1045, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft edition, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1045"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 17 in A-flat major, BWV 862",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 17 in A-flat major, BWV 862",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 862",
+  "category": "Baroque",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "Mutopia Project no. 1375, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft edition, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1375"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 20 in A minor, BWV 865",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 20 in A minor, BWV 865",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 865",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 6,
+  "source": "Mutopia Project no. 670, dedicated to the public domain (CC0), typeset after: Bach Gesselschaft Edition (1866): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=670"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 20 in A minor, BWV 865",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 20 in A minor, BWV 865",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 865",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 9,
+  "source": "Mutopia Project no. 807, dedicated to the public domain (CC0), typeset after: Bach Gesselschaft Edition (1866): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=807"
+ },
+ {
+  "file": "Bach, Little Prelude in D minor, BWV 926",
+  "title": "Bach, Little Prelude in D minor, BWV 926",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 926",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 4,
+  "source": "Mutopia Project no. 69, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=69"
+ },
+ {
+  "file": "Haydn, Sonata in G major, first movement, Hob. XVI:27",
+  "title": "Haydn, Sonata in G major, first movement, Hob. XVI:27",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:27",
+  "category": "Classical",
+  "key": "G major",
+  "level": 5,
+  "source": "Mutopia Project no. 185, dedicated to the public domain (CC0), typeset after: C. F. Peters, 1880s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=185"
+ },
+ {
+  "file": "Haydn, Sonata in G major, second movement, Hob. XVI:27",
+  "title": "Haydn, Sonata in G major, second movement, Hob. XVI:27",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:27",
+  "category": "Classical",
+  "key": "G major",
+  "level": 4,
+  "source": "Mutopia Project no. 186, dedicated to the public domain (CC0), typeset after: C. F. Peters, 1880s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=186"
+ },
+ {
+  "file": "Haydn, Sonata in G major, third movement, Hob. XVI:27",
+  "title": "Haydn, Sonata in G major, third movement, Hob. XVI:27",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:27",
+  "category": "Classical",
+  "key": "G major",
+  "level": 5,
+  "source": "Mutopia Project no. 187, dedicated to the public domain (CC0), typeset after: C. F. Peters, 1880s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=187"
+ },
+ {
+  "file": "Haydn, Sonata in E-flat major, first movement, Hob. XVI:28",
+  "title": "Haydn, Sonata in E-flat major, first movement, Hob. XVI:28",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:28",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 210, dedicated to the public domain (CC0), typeset after: C. F. Peters, 1880s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=210"
+ },
+ {
+  "file": "Haydn, Sonata in E-flat major, second movement, Hob. XVI:28",
+  "title": "Haydn, Sonata in E-flat major, second movement, Hob. XVI:28",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:28",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "Mutopia Project no. 211, dedicated to the public domain (CC0), typeset after: C. F. Peters, 1880s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=211"
+ },
+ {
+  "file": "Haydn, Sonata in E-flat major, third movement, Hob. XVI:28",
+  "title": "Haydn, Sonata in E-flat major, third movement, Hob. XVI:28",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:28",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 212, dedicated to the public domain (CC0), typeset after: C. F. Peters, 1880s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=212"
+ },
+ {
+  "file": "Beethoven, Sonata No. 1 in F minor, first movement, Op. 2 No. 1",
+  "title": "Beethoven, Sonata No. 1 in F minor, first movement, Op. 2 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 2 No. 1",
+  "category": "Classical",
+  "key": "F minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1211, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1211"
+ },
+ {
+  "file": "Beethoven, Sonata No. 1 in F minor, third movement, Op. 2 No. 1",
+  "title": "Beethoven, Sonata No. 1 in F minor, third movement, Op. 2 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 2 No. 1",
+  "category": "Classical",
+  "key": "F minor",
+  "level": 6,
+  "source": "Mutopia Project no. 1276, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1276"
+ },
+ {
+  "file": "Beethoven, Sonata No. 1 in F minor, fourth movement, Op. 2 No. 1",
+  "title": "Beethoven, Sonata No. 1 in F minor, fourth movement, Op. 2 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 2 No. 1",
+  "category": "Classical",
+  "key": "F minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1277, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1277"
+ },
+ {
+  "file": "Beethoven, Sonata No. 5 in C minor, first movement, Op. 10 No. 1",
+  "title": "Beethoven, Sonata No. 5 in C minor, first movement, Op. 10 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 10 No. 1",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 7,
+  "source": "Mutopia Project no. 778, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=778"
+ },
+ {
+  "file": "Beethoven, Sonata No. 5 in C minor, third movement, Op. 10 No. 1",
+  "title": "Beethoven, Sonata No. 5 in C minor, third movement, Op. 10 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 10 No. 1",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 7,
+  "source": "Mutopia Project no. 779, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-65): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=779"
+ },
+ {
+  "file": "Beethoven, Sonata No. 6 in F major, first movement, Op. 10 No. 2",
+  "title": "Beethoven, Sonata No. 6 in F major, first movement, Op. 10 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 10 No. 2",
+  "category": "Classical",
+  "key": "F major",
+  "level": 7,
+  "source": "Mutopia Project no. 992, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=992"
+ },
+ {
+  "file": "Beethoven, Sonata No. 6 in F major, second movement, Op. 10 No. 2",
+  "title": "Beethoven, Sonata No. 6 in F major, second movement, Op. 10 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 10 No. 2",
+  "category": "Classical",
+  "key": "F minor",
+  "level": 6,
+  "source": "Mutopia Project no. 993, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=993"
+ },
+ {
+  "file": "Beethoven, Sonata No. 6 in F major, third movement, Op. 10 No. 2",
+  "title": "Beethoven, Sonata No. 6 in F major, third movement, Op. 10 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 10 No. 2",
+  "category": "Classical",
+  "key": "F major",
+  "level": 7,
+  "source": "Mutopia Project no. 994, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=994"
+ },
+ {
+  "file": "Beethoven, Sonata No. 8 “Pathétique”, first movement, Op. 13",
+  "title": "Beethoven, Sonata No. 8 “Pathétique”, first movement, Op. 13",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 13",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 299, dedicated to the public domain (CC0), typeset after: G. Schirmer, 1894 and Berners, 1908: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=299"
+ },
+ {
+  "file": "Beethoven, Sonata No. 8 “Pathétique”, third movement, Op. 13",
+  "title": "Beethoven, Sonata No. 8 “Pathétique”, third movement, Op. 13",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 13",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 7,
+  "source": "Mutopia Project no. 296, dedicated to the public domain (CC0), typeset after: Berners, 1908 (edited by A. Winterberger): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=296"
+ },
+ {
+  "file": "Beethoven, Sonata No. 17 “Tempest”, first movement, Op. 31 No. 2",
+  "title": "Beethoven, Sonata No. 17 “Tempest”, first movement, Op. 31 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 31 No. 2",
+  "category": "Classical",
+  "key": "D minor",
+  "level": 8,
+  "source": "Mutopia Project no. 1509, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1509"
+ },
+ {
+  "file": "Beethoven, Sonata No. 17 “Tempest”, second movement, Op. 31 No. 2",
+  "title": "Beethoven, Sonata No. 17 “Tempest”, second movement, Op. 31 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 31 No. 2",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 1510, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1510"
+ },
+ {
+  "file": "Beethoven, Sonata No. 19 in G minor, first movement, Op. 49 No. 1",
+  "title": "Beethoven, Sonata No. 19 in G minor, first movement, Op. 49 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 49 No. 1",
+  "category": "Classical",
+  "key": "G minor",
+  "level": 5,
+  "source": "Mutopia Project no. 912, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=912"
+ },
+ {
+  "file": "Beethoven, Sonata No. 19 in G minor, second movement, Op. 49 No. 1",
+  "title": "Beethoven, Sonata No. 19 in G minor, second movement, Op. 49 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 49 No. 1",
+  "category": "Classical",
+  "key": "G major",
+  "level": 5,
+  "source": "Mutopia Project no. 913, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=913"
+ },
+ {
+  "file": "Beethoven, Sonata No. 20 in G major, second movement, Op. 49 No. 2",
+  "title": "Beethoven, Sonata No. 20 in G major, second movement, Op. 49 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 49 No. 2",
+  "category": "Classical",
+  "key": "G major",
+  "level": 4,
+  "source": "Mutopia Project no. 777, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=777"
+ },
+ {
+  "file": "Beethoven, Sonata No. 23 “Appassionata”, second movement, Op. 57",
+  "title": "Beethoven, Sonata No. 23 “Appassionata”, second movement, Op. 57",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 57",
+  "category": "Classical",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 288, dedicated to the public domain (CC0), typeset after: Schott Einzelausgabe: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=288"
+ },
+ {
+  "file": "Beethoven, Sonata No. 23 “Appassionata”, third movement, Op. 57",
+  "title": "Beethoven, Sonata No. 23 “Appassionata”, third movement, Op. 57",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 57",
+  "category": "Classical",
+  "key": "F minor",
+  "level": 9,
+  "source": "Mutopia Project no. 937, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=937"
+ },
+ {
+  "file": "Beethoven, Sonata No. 24 in F-sharp major, first movement, Op. 78",
+  "title": "Beethoven, Sonata No. 24 in F-sharp major, first movement, Op. 78",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 78",
+  "category": "Classical",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "Mutopia Project no. 1137, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1137"
+ },
+ {
+  "file": "Beethoven, Sonata No. 24 in F-sharp major, second movement, Op. 78",
+  "title": "Beethoven, Sonata No. 24 in F-sharp major, second movement, Op. 78",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 78",
+  "category": "Classical",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "Mutopia Project no. 1161, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1161"
+ },
+ {
+  "file": "Beethoven, Sonata No. 25 in G major, first movement, Op. 79",
+  "title": "Beethoven, Sonata No. 25 in G major, first movement, Op. 79",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 79",
+  "category": "Classical",
+  "key": "G major",
+  "level": 7,
+  "source": "Mutopia Project no. 955, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=955"
+ },
+ {
+  "file": "Beethoven, Sonata No. 25 in G major, second movement, Op. 79",
+  "title": "Beethoven, Sonata No. 25 in G major, second movement, Op. 79",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 79",
+  "category": "Classical",
+  "key": "G minor",
+  "level": 5,
+  "source": "Mutopia Project no. 956, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=956"
+ },
+ {
+  "file": "Beethoven, Sonata No. 25 in G major, third movement, Op. 79",
+  "title": "Beethoven, Sonata No. 25 in G major, third movement, Op. 79",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 79",
+  "category": "Classical",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 957, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=957"
+ },
+ {
+  "file": "Beethoven, Sonata No. 27 in E minor, first movement, Op. 90",
+  "title": "Beethoven, Sonata No. 27 in E minor, first movement, Op. 90",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 90",
+  "category": "Classical",
+  "key": "E minor",
+  "level": 7,
+  "source": "Mutopia Project no. 906, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=906"
+ },
+ {
+  "file": "Beethoven, Sonata No. 27 in E minor, second movement, Op. 90",
+  "title": "Beethoven, Sonata No. 27 in E minor, second movement, Op. 90",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 90",
+  "category": "Classical",
+  "key": "E major",
+  "level": 7,
+  "source": "Mutopia Project no. 909, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=909"
+ },
+ {
+  "file": "Beethoven, Sonata No. 32 in C minor, first movement, Op. 111",
+  "title": "Beethoven, Sonata No. 32 in C minor, first movement, Op. 111",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 111",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 9,
+  "source": "Mutopia Project no. 1022, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1022"
+ },
+ {
+  "file": "Beethoven, Rondo a capriccio “Rage over a Lost Penny”, Op. 129",
+  "title": "Beethoven, Rondo a capriccio “Rage over a Lost Penny”, Op. 129",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 129",
+  "category": "Classical",
+  "key": "G major",
+  "level": 8,
+  "source": "Mutopia Project no. 498, dedicated to the public domain (CC0), typeset after: Augener's Edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=498"
+ },
+ {
+  "file": "Beethoven, Symphony No. 5 in C minor, arranged for piano, Op. 67",
+  "title": "Beethoven, Symphony No. 5 in C minor, arranged for piano, Op. 67",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 67",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 497, dedicated to the public domain (CC0), typeset after: Augener's Edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=497"
+ },
+ {
+  "file": "Beethoven, Six Variations in D major, Op. 76",
+  "title": "Beethoven, Six Variations in D major, Op. 76",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 76",
+  "category": "Classical",
+  "key": "D major",
+  "level": 7,
+  "source": "Mutopia Project no. 934, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=934"
+ },
+ {
+  "file": "Beethoven, Prelude in F minor, WoO 55",
+  "title": "Beethoven, Prelude in F minor, WoO 55",
+  "composer": "Ludwig van Beethoven",
+  "number": "WoO 55",
+  "category": "Classical",
+  "key": "F minor",
+  "level": 5,
+  "source": "Mutopia Project no. 939, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=939"
+ },
+ {
+  "file": "Beethoven, Seven Variations on “God Save the King”, WoO 78",
+  "title": "Beethoven, Seven Variations on “God Save the King”, WoO 78",
+  "composer": "Ludwig van Beethoven",
+  "number": "WoO 78",
+  "category": "Classical",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 1024, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1024"
+ },
+ {
+  "file": "Beethoven, Minuet in E-flat major, WoO 82",
+  "title": "Beethoven, Minuet in E-flat major, WoO 82",
+  "composer": "Ludwig van Beethoven",
+  "number": "WoO 82",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 4,
+  "source": "Mutopia Project no. 904, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1862-1865): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=904"
+ },
+ {
+  "file": "Liszt, Ballade No. 2 in B minor, S. 171",
+  "title": "Liszt, Ballade No. 2 in B minor, S. 171",
+  "composer": "Franz Liszt",
+  "number": "S. 171",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 9,
+  "source": "Mutopia Project no. 236, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=236"
+ },
+ {
+  "file": "Grieg, Åse’s Death, Op. 46 No. 2",
+  "title": "Grieg, Åse’s Death, Op. 46 No. 2",
+  "composer": "Edvard Grieg",
+  "number": "Op. 46 No. 2",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 4,
+  "source": "Mutopia Project no. 246, dedicated to the public domain (CC0), typeset after: Kunkel Brothers 1891 - Kunkel's Musical Review, May 1893: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=246"
+ },
+ {
+  "file": "Grieg, March of the Trolls, Op. 54 No. 3",
+  "title": "Grieg, March of the Trolls, Op. 54 No. 3",
+  "composer": "Edvard Grieg",
+  "number": "Op. 54 No. 3",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 2014, dedicated to the public domain (CC0), typeset after: C.F. Peters, n.d.(ca.1891): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2014"
+ },
+ {
+  "file": "Grieg, Wedding Day at Troldhaugen, Op. 65 No. 6",
+  "title": "Grieg, Wedding Day at Troldhaugen, Op. 65 No. 6",
+  "composer": "Edvard Grieg",
+  "number": "Op. 65 No. 6",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 7,
+  "source": "Mutopia Project no. 781, dedicated to the public domain (CC0), typeset after: Schirmer, 1903: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=781"
+ },
+ {
+  "file": "Grieg, Mountaineer’s Song, Op. 73 No. 7",
+  "title": "Grieg, Mountaineer’s Song, Op. 73 No. 7",
+  "composer": "Edvard Grieg",
+  "number": "Op. 73 No. 7",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 6,
+  "source": "Mutopia Project no. 1628, dedicated to the public domain (CC0), typeset after: C.F. Peters, 1907: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1628"
+ },
+ {
+  "file": "Scriabin, Prelude in C major, Op. 11 No. 1",
+  "title": "Scriabin, Prelude in C major, Op. 11 No. 1",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 11 No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 1779, dedicated to the public domain (CC0), typeset after: M.P. Belaieff (1895): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1779"
+ },
+ {
+  "file": "Scriabin, Prelude, Op. 59 No. 2",
+  "title": "Scriabin, Prelude, Op. 59 No. 2",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 59 No. 2",
+  "category": "Romantic",
+  "key": "",
+  "level": 7,
+  "source": "Mutopia Project no. 445, dedicated to the public domain (CC0), typeset after: Dover reproduction: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=445"
+ },
+ {
+  "file": "Turpin, The St. Louis Rag",
+  "title": "Turpin, The St. Louis Rag",
+  "composer": "Tom Turpin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 369, dedicated to the public domain (CC0), typeset after: Sol Bloom, New York & Chicago: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=369"
+ },
+ {
+  "file": "Turpin, The Harlem Rag",
+  "title": "Turpin, The Harlem Rag",
+  "composer": "Tom Turpin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 443, dedicated to the public domain (CC0), typeset after: Jos. Stern & Co.: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=443"
  }
 ]

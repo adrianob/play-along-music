@@ -20,8 +20,13 @@ jobs:
     outputs:
       parts: ${{ steps.list.outputs.parts }}
       of: ${{ steps.list.outputs.of }}
+      commit: ${{ steps.commit.outputs.commit }}
     steps:
+      # The newest commit, not the pushed one: a run that waited for another must see the pages that one saved
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - id: commit
+        run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - run: pip install -q "pypdfium2>=4,<6" pillow
       - id: list
         run: python read.py list >> "$GITHUB_OUTPUT"
@@ -46,6 +51,7 @@ jobs:
         part: ${{ fromJSON(needs.plan.outputs.parts) }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ needs.plan.outputs.commit }}" }
       - uses: actions/cache/restore@v4
         with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", fail-on-cache-miss: true }
       - run: pip install -q "pypdfium2>=4,<6" pillow
