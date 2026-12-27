@@ -7,7 +7,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 UV=${UV:-uv}
-HOMR=eeb88e4b121ac5d8b231c6abf5b4b020c2b2433e
+HOMR=83b90f360b318e531683f66a06ef18885114e4ce
 COPISTERIA=f1d2f18ce3b87a80fea71ce496cb03c722cdcb5d        # branch play-along
 
 # get <folder> <repository> <commit>
