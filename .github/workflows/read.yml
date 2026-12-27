@@ -3,7 +3,7 @@
 name: Read
 on:
   push:
-    paths: [scores/**, pieces.json, setup.sh, read.py, .github/workflows/read.yml]
+    paths: [scores/**, pieces.json, setup.sh, read.py, wordreader.py, .github/workflows/read.yml]
   workflow_dispatch:
 concurrency:
   group: read-${{ github.ref }}

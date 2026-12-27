@@ -1,11 +1,12 @@
-"""Reads the pages that have no reading yet, with homr and copisteria.
+"""Reads the pages that have no reading yet: the notes with homr and copisteria, and what is printed around them.
 
     python read.py list              says how many pages are left, and into how many parts to split them
     python read.py read <part> <of>  reads one part of them into out/
 
-A reading is readings/<piece>/<page>.json.gz: what homr saw and what copisteria saw, both as MusicXML, and null in place
-of the words on the page, which are read elsewhere. null instead of MusicXML means that no music was found.
-A page on which a reader stopped gets no reading, so the next run tries it again.
+A reading is readings/<piece>/<page>.json.gz: what homr saw and what copisteria saw, both as MusicXML, and the words,
+fingerings and pedal signs that wordreader.py found. null instead of MusicXML means that no music was found.
+A page on which a reader stopped gets no reading, so the next run tries it again. To read only the words again, put null
+in their place.
 """
 from __future__ import annotations
 
@@ -38,16 +39,21 @@ HOMR_FOUND_NOTHING = 2
 DPI, MAX_WIDTH, MAX_HEIGHT = 300, 3500, 7000
 
 
+def known(name: str, number: int) -> list | None:
+    path = HERE / "readings" / name / f"{number}.json.gz"
+    return json.loads(gzip.decompress(path.read_bytes())) if path.exists() else None
+
+
 def missing() -> list[tuple[str, int]]:
-    """Piece and page, from 1"""
+    """Piece and page, from 1. Those of which only the words are missing come last."""
     import pypdfium2
 
     found = []
     for piece in json.loads((HERE / "pieces.json").read_text()):
         name = piece["file"]
         pages = len(pypdfium2.PdfDocument(HERE / "scores" / f"{name}.pdf"))
-        found += [(name, n) for n in range(1, pages + 1) if not (HERE / "readings" / name / f"{n}.json.gz").exists()]
-    return found
+        found += [(r is not None, name, n) for n in range(1, pages + 1) if (r := known(name, n)) is None or r[2] is None]
+    return [(name, n) for _, name, n in sorted(found, key=lambda f: f[0])]
 
 
 #: The PDF library crashes when two threads use it at once
@@ -89,18 +95,27 @@ def copisteria(picture: Path, work: Path) -> str | None:
     return found.read_text() if found else None
 
 
+def words(picture: Path, work: Path) -> list[dict]:
+    out = work / "words.json"
+    if run([HERE / "homr-env/bin/python", HERE / "wordreader.py", picture, out], work, work / "words.log"):
+        raise RuntimeError(f"wordreader stopped: {(work / 'words.log').read_text()[-1500:]}")
+    return json.loads(out.read_text())
+
+
 def read(page: tuple[str, int]) -> str | None:
     """Gives what went wrong, if anything"""
     name, number = page
     started = time.monotonic()
     try:
-        with tempfile.TemporaryDirectory() as here, ThreadPoolExecutor(2) as together:
+        with tempfile.TemporaryDirectory() as here, ThreadPoolExecutor(3) as together:
             work = Path(here)
             picture = work / "page.png"
             with DRAWING:
                 draw(name, number, picture)
-            both = [together.submit(reader, picture, work) for reader in (homr, copisteria)]
-            reading = [*(b.result() for b in both), None]
+            before = known(name, number)
+            readers = (words,) if before else (homr, copisteria, words)
+            read_now = [r.result() for r in [together.submit(reader, picture, work) for reader in readers]]
+            reading = [*(before or [])[:2], *read_now]
         saved = OUT / name / f"{number}.json.gz"
         saved.parent.mkdir(parents=True, exist_ok=True)
         saved.write_bytes(gzip.compress(json.dumps(reading).encode(), mtime=0))

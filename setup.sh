@@ -26,7 +26,7 @@ get copisteria "${COPISTERIA_FROM:-https://github.com/adrianob/copisteria}" "$CO
 
 [ -d homr-env ] || "$UV" venv -q --python 3.12 homr-env
 "$UV" pip install -q --python homr-env/bin/python "numpy>=2.4,<3" "opencv-python-headless>=4.13" "pillow>=12.1" \
-  "typing-extensions>=4.15" "rapidocr>=3.7,<4" "requests>=2.32" "pypdfium2>=4,<6" "onnxruntime==1.23.2"
+  "typing-extensions>=4.15" "rapidocr==3.10.1" "requests>=2.32" "pypdfium2>=4,<6" "onnxruntime==1.23.2"
 
 # Outside the Mac the usual package brings gigabytes for graphics cards
 TORCH=("torch==2.2.2" "torchvision==0.17.2")

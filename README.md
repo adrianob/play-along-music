@@ -21,4 +21,5 @@ Only music in the public domain belongs here, and only editions that are too. `s
 ## The readers
 
 [homr](https://github.com/adrianob/homr) and [copisteria](https://github.com/adrianob/copisteria), forks of the original
-projects. `setup.sh` installs the versions in use.
+projects. `setup.sh` installs the versions in use. `wordreader.py` reads the words, fingerings and pedal signs with the
+models of [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), as packaged by RapidOCR.
