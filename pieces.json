@@ -6545,7 +6545,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 1",
   "category": "Romantic",
-  "key": "",
+  "key": "C major",
   "level": 3,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187781"
  },
@@ -6555,7 +6555,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 5",
   "category": "Romantic",
-  "key": "",
+  "key": "C major",
   "level": 3,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187841"
  },
@@ -6565,7 +6565,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 16",
   "category": "Romantic",
-  "key": "",
+  "key": "G major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228604"
  },
@@ -6575,7 +6575,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 17",
   "category": "Romantic",
-  "key": "",
+  "key": "D major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228634"
  },
@@ -6585,7 +6585,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 18",
   "category": "Romantic",
-  "key": "",
+  "key": "D minor",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228749"
  },
@@ -6595,7 +6595,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 22",
   "category": "Romantic",
-  "key": "",
+  "key": "E minor",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6272314"
  },
@@ -6605,7 +6605,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 26",
   "category": "Romantic",
-  "key": "",
+  "key": "C major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6286857"
  },
@@ -6615,7 +6615,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 27",
   "category": "Romantic",
-  "key": "",
+  "key": "G major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6287054"
  },
@@ -6625,7 +6625,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 29",
   "category": "Romantic",
-  "key": "",
+  "key": "F major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6309861"
  },
@@ -6635,7 +6635,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 35",
   "category": "Romantic",
-  "key": "",
+  "key": "C major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6351722"
  },
@@ -6645,7 +6645,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 36",
   "category": "Romantic",
-  "key": "",
+  "key": "G major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6353139"
  },
@@ -6655,7 +6655,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 42",
   "category": "Romantic",
-  "key": "",
+  "key": "G major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6388923"
  },
@@ -6665,7 +6665,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 44",
   "category": "Romantic",
-  "key": "",
+  "key": "A-flat major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6390522"
  },
@@ -6675,7 +6675,7 @@
   "composer": "Henry Lemoine",
   "number": "Op. 37 No. 49",
   "category": "Romantic",
-  "key": "",
+  "key": "G major",
   "level": 4,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6410998"
  },
@@ -7968,5 +7968,2115 @@
   "key": "E minor",
   "level": 9,
   "source": "Durand, 1903, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-debussy-claude"
+ },
+ {
+  "file": "Bach, Little Prelude in D minor, BWV 935",
+  "title": "Bach, Little Prelude in D minor, BWV 935",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 935",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6356464"
+ },
+ {
+  "file": "Bach, Little Prelude in C major (Notebook for Wilhelm Friedemann), BWV 924",
+  "title": "Bach, Little Prelude in C major (Notebook for Wilhelm Friedemann), BWV 924",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 924",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6218623"
+ },
+ {
+  "file": "Bach, Little Prelude in C major (Peters Notebook), BWV 939",
+  "title": "Bach, Little Prelude in C major (Peters Notebook), BWV 939",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 939",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/558"
+ },
+ {
+  "file": "Bach, English Suite No. 3 in G minor, BWV 808",
+  "title": "Bach, English Suite No. 3 in G minor, BWV 808",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 808",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3629956"
+ },
+ {
+  "file": "Bach, French Suite No. 1, Allemande, BWV 812",
+  "title": "Bach, French Suite No. 1, Allemande, BWV 812",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 812",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5858218"
+ },
+ {
+  "file": "Bach, Fantasia in G minor, BWV 917",
+  "title": "Bach, Fantasia in G minor, BWV 917",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 917",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5990475"
+ },
+ {
+  "file": "Scarlatti, Sonata in D minor, K. 213",
+  "title": "Scarlatti, Sonata in D minor, K. 213",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 213",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6362494"
+ },
+ {
+  "file": "Scarlatti, Sonata in E major, K. 531",
+  "title": "Scarlatti, Sonata in E major, K. 531",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 531",
+  "category": "Baroque",
+  "key": "E major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2149496"
+ },
+ {
+  "file": "Handel, Impertinence, HWV 494",
+  "title": "Handel, Impertinence, HWV 494",
+  "composer": "George Frideric Handel",
+  "number": "HWV 494",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 3,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/103943"
+ },
+ {
+  "file": "Handel, Suite No. 7 in G minor, Sarabande, HWV 432",
+  "title": "Handel, Suite No. 7 in G minor, Sarabande, HWV 432",
+  "composer": "George Frideric Handel",
+  "number": "HWV 432",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5916792"
+ },
+ {
+  "file": "Handel, Fugue in G minor, HWV 605",
+  "title": "Handel, Fugue in G minor, HWV 605",
+  "composer": "George Frideric Handel",
+  "number": "HWV 605",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6117279"
+ },
+ {
+  "file": "Rameau, Premier livre de pièces de clavecin, No. 8",
+  "title": "Rameau, Premier livre de pièces de clavecin, No. 8",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5627576"
+ },
+ {
+  "file": "Rameau, Premier livre de pièces de clavecin, No. 9",
+  "title": "Rameau, Premier livre de pièces de clavecin, No. 9",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5627760"
+ },
+ {
+  "file": "Rameau, Premier livre de pièces de clavecin, No. 6",
+  "title": "Rameau, Premier livre de pièces de clavecin, No. 6",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5624753"
+ },
+ {
+  "file": "Mozart, Twelve Variations on “Ah, vous dirai-je maman”, K. 265",
+  "title": "Mozart, Twelve Variations on “Ah, vous dirai-je maman”, K. 265",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 265",
+  "category": "Classical",
+  "key": "C major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5848442"
+ },
+ {
+  "file": "Mozart, Minuet in F major, K. 5",
+  "title": "Mozart, Minuet in F major, K. 5",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 5",
+  "category": "Classical",
+  "key": "F major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5931431"
+ },
+ {
+  "file": "Mozart, Minuet in D major, K. 94",
+  "title": "Mozart, Minuet in D major, K. 94",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 94",
+  "category": "Classical",
+  "key": "D major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5750826"
+ },
+ {
+  "file": "Beethoven, Sonata No. 16 in G major, Op. 31 No. 1",
+  "title": "Beethoven, Sonata No. 16 in G major, Op. 31 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 31 No. 1",
+  "category": "Classical",
+  "key": "G major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5942666"
+ },
+ {
+  "file": "Beethoven, Sonata No. 18 in E-flat major “The Hunt”, second movement, Op. 31 No. 3",
+  "title": "Beethoven, Sonata No. 18 in E-flat major “The Hunt”, second movement, Op. 31 No. 3",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 31 No. 3",
+  "category": "Classical",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/34126"
+ },
+ {
+  "file": "Beethoven, Sonata No. 21 in C major “Waldstein”, Op. 53",
+  "title": "Beethoven, Sonata No. 21 in C major “Waldstein”, Op. 53",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 53",
+  "category": "Classical",
+  "key": "C major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5185876"
+ },
+ {
+  "file": "Beethoven, Sonata No. 26 in E-flat major “Les Adieux”, first movement, Op. 81a",
+  "title": "Beethoven, Sonata No. 26 in E-flat major “Les Adieux”, first movement, Op. 81a",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 81a",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2367891"
+ },
+ {
+  "file": "Beethoven, Sonata No. 29 in B-flat major “Hammerklavier”, first movement, Op. 106",
+  "title": "Beethoven, Sonata No. 29 in B-flat major “Hammerklavier”, first movement, Op. 106",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 106",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1927616"
+ },
+ {
+  "file": "Beethoven, Sonata No. 30 in E major, Op. 109",
+  "title": "Beethoven, Sonata No. 30 in E major, Op. 109",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 109",
+  "category": "Classical",
+  "key": "E major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3455056"
+ },
+ {
+  "file": "Beethoven, Sonata No. 31 in A-flat major, Op. 110",
+  "title": "Beethoven, Sonata No. 31 in A-flat major, Op. 110",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 110",
+  "category": "Classical",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3468736"
+ },
+ {
+  "file": "Beethoven, Thirty-three Variations on a Waltz by Diabelli, Op. 120",
+  "title": "Beethoven, Thirty-three Variations on a Waltz by Diabelli, Op. 120",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 120",
+  "category": "Classical",
+  "key": "C major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5101178"
+ },
+ {
+  "file": "Beethoven, Bagatelle in D major, Op. 119 No. 3",
+  "title": "Beethoven, Bagatelle in D major, Op. 119 No. 3",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 119 No. 3",
+  "category": "Classical",
+  "key": "D major",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1403641"
+ },
+ {
+  "file": "Beethoven, Two Small Pieces, “Lustig” and “Traurig”, WoO 54",
+  "title": "Beethoven, Two Small Pieces, “Lustig” and “Traurig”, WoO 54",
+  "composer": "Ludwig van Beethoven",
+  "number": "WoO 54",
+  "category": "Classical",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5264933"
+ },
+ {
+  "file": "Diabelli, Sonatina in F major, first movement, Op. 168 No. 1",
+  "title": "Diabelli, Sonatina in F major, first movement, Op. 168 No. 1",
+  "composer": "Anton Diabelli",
+  "number": "Op. 168 No. 1",
+  "category": "Classical",
+  "key": "F major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6334153"
+ },
+ {
+  "file": "C. P. E. Bach, Rondo espressivo, Wq. 57 No. 3",
+  "title": "C. P. E. Bach, Rondo espressivo, Wq. 57 No. 3",
+  "composer": "Carl Philipp Emanuel Bach",
+  "number": "Wq. 57 No. 3",
+  "category": "Classical",
+  "key": "B minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5671041"
+ },
+ {
+  "file": "Weber, Perpetuum mobile, finale of Sonata No. 1, Op. 24",
+  "title": "Weber, Perpetuum mobile, finale of Sonata No. 1, Op. 24",
+  "composer": "Carl Maria von Weber",
+  "number": "Op. 24",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 9,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/895256"
+ },
+ {
+  "file": "Field, Nocturne No. 1 in E-flat major, H. 24",
+  "title": "Field, Nocturne No. 1 in E-flat major, H. 24",
+  "composer": "John Field",
+  "number": "H. 24",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5685852"
+ },
+ {
+  "file": "Schubert, Sonata in A major, first movement, D 664",
+  "title": "Schubert, Sonata in A major, first movement, D 664",
+  "composer": "Franz Schubert",
+  "number": "D 664",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6114669"
+ },
+ {
+  "file": "Mendelssohn, Song without Words “Venetian Boat Song”, Op. 19 No. 6",
+  "title": "Mendelssohn, Song without Words “Venetian Boat Song”, Op. 19 No. 6",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 19 No. 6",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4623141"
+ },
+ {
+  "file": "Mendelssohn, Song without Words in A major “Hunting Song”, Op. 19 No. 3",
+  "title": "Mendelssohn, Song without Words in A major “Hunting Song”, Op. 19 No. 3",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 19 No. 3",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5361920"
+ },
+ {
+  "file": "Chopin, Ballade No. 3 in A-flat major, Op. 47",
+  "title": "Chopin, Ballade No. 3 in A-flat major, Op. 47",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 47",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1098976"
+ },
+ {
+  "file": "Chopin, Nocturne in B-flat minor, Op. 9 No. 1",
+  "title": "Chopin, Nocturne in B-flat minor, Op. 9 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 9 No. 1",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6306868"
+ },
+ {
+  "file": "Chopin, Nocturne in E-flat major, Op. 9 No. 2",
+  "title": "Chopin, Nocturne in E-flat major, Op. 9 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 9 No. 2",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2208476"
+ },
+ {
+  "file": "Chopin, Nocturne in E minor, Op. 72 No. 1",
+  "title": "Chopin, Nocturne in E minor, Op. 72 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 72 No. 1",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3671966"
+ },
+ {
+  "file": "Chopin, Berceuse, Op. 57",
+  "title": "Chopin, Berceuse, Op. 57",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 57",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/932306"
+ },
+ {
+  "file": "Chopin, Waltz in A minor, B. 150",
+  "title": "Chopin, Waltz in A minor, B. 150",
+  "composer": "Frédéric Chopin",
+  "number": "B. 150",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6237086"
+ },
+ {
+  "file": "Chopin, Étude in E-flat minor, Op. 10 No. 6",
+  "title": "Chopin, Étude in E-flat minor, Op. 10 No. 6",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 6",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6198821"
+ },
+ {
+  "file": "Chopin, Étude in F major, Op. 10 No. 8",
+  "title": "Chopin, Étude in F major, Op. 10 No. 8",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 8",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6110403"
+ },
+ {
+  "file": "Chopin, Étude in E-flat major, Op. 10 No. 11",
+  "title": "Chopin, Étude in E-flat major, Op. 10 No. 11",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 11",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6043049"
+ },
+ {
+  "file": "Chopin, Étude in D-flat major “Sixths”, Op. 25 No. 8",
+  "title": "Chopin, Étude in D-flat major “Sixths”, Op. 25 No. 8",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 8",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6049668"
+ },
+ {
+  "file": "Chopin, Étude in A minor “Winter Wind”, Op. 25 No. 11",
+  "title": "Chopin, Étude in A minor “Winter Wind”, Op. 25 No. 11",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 11",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6033733"
+ },
+ {
+  "file": "Chopin, Prelude in F-sharp major, Op. 28 No. 13",
+  "title": "Chopin, Prelude in F-sharp major, Op. 28 No. 13",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 13",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6273002"
+ },
+ {
+  "file": "Chopin, Prelude in B-flat minor, Op. 28 No. 16",
+  "title": "Chopin, Prelude in B-flat minor, Op. 28 No. 16",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 16",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6254698"
+ },
+ {
+  "file": "Chopin, Prelude in D minor, Op. 28 No. 24",
+  "title": "Chopin, Prelude in D minor, Op. 28 No. 24",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 24",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5896233"
+ },
+ {
+  "file": "Chopin, Scherzo No. 2 in B-flat minor, Op. 31",
+  "title": "Chopin, Scherzo No. 2 in B-flat minor, Op. 31",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 31",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3989841"
+ },
+ {
+  "file": "Chopin, Polonaise-Fantaisie, Op. 61",
+  "title": "Chopin, Polonaise-Fantaisie, Op. 61",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 61",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4383186"
+ },
+ {
+  "file": "Chopin, Polonaise in G minor, B. 1",
+  "title": "Chopin, Polonaise in G minor, B. 1",
+  "composer": "Frédéric Chopin",
+  "number": "B. 1",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4353096"
+ },
+ {
+  "file": "Chopin, Sonata No. 3 in B minor, Op. 58",
+  "title": "Chopin, Sonata No. 3 in B minor, Op. 58",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 58",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4684906"
+ },
+ {
+  "file": "Chopin, Mazurka in D-flat major, Op. 30 No. 3",
+  "title": "Chopin, Mazurka in D-flat major, Op. 30 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 30 No. 3",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6203251"
+ },
+ {
+  "file": "Chopin, Mazurka in C-sharp minor, Op. 30 No. 4",
+  "title": "Chopin, Mazurka in C-sharp minor, Op. 30 No. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 30 No. 4",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6206596"
+ },
+ {
+  "file": "Schumann, Scenes from Childhood (complete), Op. 15",
+  "title": "Schumann, Scenes from Childhood (complete), Op. 15",
+  "composer": "Robert Schumann",
+  "number": "Op. 15",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4778176"
+ },
+ {
+  "file": "Schumann, Toccata, Op. 7",
+  "title": "Schumann, Toccata, Op. 7",
+  "composer": "Robert Schumann",
+  "number": "Op. 7",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2191351"
+ },
+ {
+  "file": "Schumann, Album for the Young, Melody, Op. 68 No. 1",
+  "title": "Schumann, Album for the Young, Melody, Op. 68 No. 1",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 1,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5837129"
+ },
+ {
+  "file": "Schumann, Album for the Young, Humming Song, Op. 68 No. 3",
+  "title": "Schumann, Album for the Young, Humming Song, Op. 68 No. 3",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 3",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5931641"
+ },
+ {
+  "file": "Schumann, Album for the Young, Chorale, Op. 68 No. 4",
+  "title": "Schumann, Album for the Young, Chorale, Op. 68 No. 4",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 4",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5872610"
+ },
+ {
+  "file": "Schumann, Album for the Young, Little Piece, Op. 68 No. 5",
+  "title": "Schumann, Album for the Young, Little Piece, Op. 68 No. 5",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 5",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5872697"
+ },
+ {
+  "file": "Schumann, Album for the Young, The Poor Orphan, Op. 68 No. 6",
+  "title": "Schumann, Album for the Young, The Poor Orphan, Op. 68 No. 6",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 6",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5891528"
+ },
+ {
+  "file": "Schumann, Album for the Young, The Wild Horseman, Op. 68 No. 8",
+  "title": "Schumann, Album for the Young, The Wild Horseman, Op. 68 No. 8",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 8",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5975076"
+ },
+ {
+  "file": "Schumann, Album for the Young, Knecht Ruprecht, Op. 68 No. 12",
+  "title": "Schumann, Album for the Young, Knecht Ruprecht, Op. 68 No. 12",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 12",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5934183"
+ },
+ {
+  "file": "Schumann, Album for the Young, Spring Song, Op. 68 No. 15",
+  "title": "Schumann, Album for the Young, Spring Song, Op. 68 No. 15",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 15",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5942974"
+ },
+ {
+  "file": "Schumann, Album for the Young, First Loss, Op. 68 No. 16",
+  "title": "Schumann, Album for the Young, First Loss, Op. 68 No. 16",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 16",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5945395"
+ },
+ {
+  "file": "Schumann, Étude after Paganini’s Caprice No. 5, Op. 3 No. 1",
+  "title": "Schumann, Étude after Paganini’s Caprice No. 5, Op. 3 No. 1",
+  "composer": "Robert Schumann",
+  "number": "Op. 3 No. 1",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5591577"
+ },
+ {
+  "file": "Schumann, Étude after Paganini’s Caprice No. 9, Op. 3 No. 2",
+  "title": "Schumann, Étude after Paganini’s Caprice No. 9, Op. 3 No. 2",
+  "composer": "Robert Schumann",
+  "number": "Op. 3 No. 2",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5600416"
+ },
+ {
+  "file": "Schumann, Étude after Paganini’s Caprice No. 16, Op. 3 No. 6",
+  "title": "Schumann, Étude after Paganini’s Caprice No. 16, Op. 3 No. 6",
+  "composer": "Robert Schumann",
+  "number": "Op. 3 No. 6",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5640508"
+ },
+ {
+  "file": "Schumann, Concert Étude after Paganini’s Caprice No. 12, Op. 10 No. 1",
+  "title": "Schumann, Concert Étude after Paganini’s Caprice No. 12, Op. 10 No. 1",
+  "composer": "Robert Schumann",
+  "number": "Op. 10 No. 1",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5647841"
+ },
+ {
+  "file": "Schumann, Concert Étude after Paganini’s Caprice No. 4, Op. 10 No. 4",
+  "title": "Schumann, Concert Étude after Paganini’s Caprice No. 4, Op. 10 No. 4",
+  "composer": "Robert Schumann",
+  "number": "Op. 10 No. 4",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5670715"
+ },
+ {
+  "file": "Schumann, Concert Étude after Paganini’s Caprice No. 2, Op. 10 No. 5",
+  "title": "Schumann, Concert Étude after Paganini’s Caprice No. 2, Op. 10 No. 5",
+  "composer": "Robert Schumann",
+  "number": "Op. 10 No. 5",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5685248"
+ },
+ {
+  "file": "Brahms, Intermezzo in E major, Op. 116 No. 4",
+  "title": "Brahms, Intermezzo in E major, Op. 116 No. 4",
+  "composer": "Johannes Brahms",
+  "number": "Op. 116 No. 4",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4793044"
+ },
+ {
+  "file": "Brahms, Intermezzo in A minor, Op. 116 No. 2",
+  "title": "Brahms, Intermezzo in A minor, Op. 116 No. 2",
+  "composer": "Johannes Brahms",
+  "number": "Op. 116 No. 2",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6367778"
+ },
+ {
+  "file": "Brahms, Ballade in D major, Op. 10 No. 2",
+  "title": "Brahms, Ballade in D major, Op. 10 No. 2",
+  "composer": "Johannes Brahms",
+  "number": "Op. 10 No. 2",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6349938"
+ },
+ {
+  "file": "Brahms, 51 Exercises, No. 1a, WoO 6 No. 1a",
+  "title": "Brahms, 51 Exercises, No. 1a, WoO 6 No. 1a",
+  "composer": "Johannes Brahms",
+  "number": "WoO 6 No. 1a",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/59952"
+ },
+ {
+  "file": "Brahms, 51 Exercises, No. 1b, WoO 6 No. 1b",
+  "title": "Brahms, 51 Exercises, No. 1b, WoO 6 No. 1b",
+  "composer": "Johannes Brahms",
+  "number": "WoO 6 No. 1b",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/59996"
+ },
+ {
+  "file": "Liszt, Hungarian Rhapsody No. 2, S. 244 No. 2",
+  "title": "Liszt, Hungarian Rhapsody No. 2, S. 244 No. 2",
+  "composer": "Franz Liszt",
+  "number": "S. 244 No. 2",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 9,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2577171"
+ },
+ {
+  "file": "Liszt, Hungarian Rhapsody No. 6, S. 244 No. 6",
+  "title": "Liszt, Hungarian Rhapsody No. 6, S. 244 No. 6",
+  "composer": "Franz Liszt",
+  "number": "S. 244 No. 6",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6095381"
+ },
+ {
+  "file": "Liszt, Hungarian Rhapsody No. 10, S. 244 No. 10",
+  "title": "Liszt, Hungarian Rhapsody No. 10, S. 244 No. 10",
+  "composer": "Franz Liszt",
+  "number": "S. 244 No. 10",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5859408"
+ },
+ {
+  "file": "Liszt, Consolation No. 1 in E major, S. 172 No. 1",
+  "title": "Liszt, Consolation No. 1 in E major, S. 172 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 172 No. 1",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/117736"
+ },
+ {
+  "file": "Liszt, Consolation No. 4 in D-flat major, S. 172 No. 4",
+  "title": "Liszt, Consolation No. 4 in D-flat major, S. 172 No. 4",
+  "composer": "Franz Liszt",
+  "number": "S. 172 No. 4",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6346858"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 1 “Preludio”, S. 139 No. 1",
+  "title": "Liszt, Transcendental Étude No. 1 “Preludio”, S. 139 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2190561"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 2 “Fusées”, S. 139 No. 2",
+  "title": "Liszt, Transcendental Étude No. 2 “Fusées”, S. 139 No. 2",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 2",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6299753"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 3 “Paysage”, S. 139 No. 3",
+  "title": "Liszt, Transcendental Étude No. 3 “Paysage”, S. 139 No. 3",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 3",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2204471"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 11 “Harmonies du soir”, S. 139 No. 11",
+  "title": "Liszt, Transcendental Étude No. 11 “Harmonies du soir”, S. 139 No. 11",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 11",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6339906"
+ },
+ {
+  "file": "Liszt, Gnomenreigen, S. 145 No. 2",
+  "title": "Liszt, Gnomenreigen, S. 145 No. 2",
+  "composer": "Franz Liszt",
+  "number": "S. 145 No. 2",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 9,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2971521"
+ },
+ {
+  "file": "Liszt, Valse oubliée No. 1, S. 215 No. 1",
+  "title": "Liszt, Valse oubliée No. 1, S. 215 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 215 No. 1",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3983611"
+ },
+ {
+  "file": "Liszt, Mephisto Waltz No. 3, S. 216",
+  "title": "Liszt, Mephisto Waltz No. 3, S. 216",
+  "composer": "Franz Liszt",
+  "number": "S. 216",
+  "category": "Romantic",
+  "key": "D-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5657818"
+ },
+ {
+  "file": "Liszt, Apparitions, No. 3, S. 155 No. 3",
+  "title": "Liszt, Apparitions, No. 3, S. 155 No. 3",
+  "composer": "Franz Liszt",
+  "number": "S. 155 No. 3",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5200596"
+ },
+ {
+  "file": "Liszt, Harmonies poétiques et religieuses, Invocation, S. 173 No. 1",
+  "title": "Liszt, Harmonies poétiques et religieuses, Invocation, S. 173 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 173 No. 1",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4370391"
+ },
+ {
+  "file": "Liszt, Sancta Dorothea, S. 187",
+  "title": "Liszt, Sancta Dorothea, S. 187",
+  "composer": "Franz Liszt",
+  "number": "S. 187",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6062281"
+ },
+ {
+  "file": "Grieg, Album Leaf, Op. 47 No. 2",
+  "title": "Grieg, Album Leaf, Op. 47 No. 2",
+  "composer": "Edvard Grieg",
+  "number": "Op. 47 No. 2",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3490086"
+ },
+ {
+  "file": "Grieg, Butterfly, Op. 43 No. 1",
+  "title": "Grieg, Butterfly, Op. 43 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 43 No. 1",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5194291"
+ },
+ {
+  "file": "Tchaikovsky, Children’s Album (complete), Op. 39",
+  "title": "Tchaikovsky, Children’s Album (complete), Op. 39",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 39",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5329984"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, March: Song of the Lark, Op. 37a No. 3",
+  "title": "Tchaikovsky, The Seasons, March: Song of the Lark, Op. 37a No. 3",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 3",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 5,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3462386"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, April: Snowdrop, Op. 37a No. 4",
+  "title": "Tchaikovsky, The Seasons, April: Snowdrop, Op. 37a No. 4",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 4",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6153735"
+ },
+ {
+  "file": "Balakirev, Islamey, an Oriental Fantasy, Op. 18",
+  "title": "Balakirev, Islamey, an Oriental Fantasy, Op. 18",
+  "composer": "Mily Balakirev",
+  "number": "Op. 18",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3140281"
+ },
+ {
+  "file": "Balakirev, Toccata in C-sharp minor",
+  "title": "Balakirev, Toccata in C-sharp minor",
+  "composer": "Mily Balakirev",
+  "number": "",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5311432"
+ },
+ {
+  "file": "Balakirev, The Lark, after Glinka",
+  "title": "Balakirev, The Lark, after Glinka",
+  "composer": "Mily Balakirev",
+  "number": "",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6007011"
+ },
+ {
+  "file": "Gottschalk, Grande fantaisie triomphale sur l’hymne national brésilien, Op. 69",
+  "title": "Gottschalk, Grande fantaisie triomphale sur l’hymne national brésilien, Op. 69",
+  "composer": "Louis Moreau Gottschalk",
+  "number": "Op. 69",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5220385"
+ },
+ {
+  "file": "Lyadov, Prelude in B minor, Op. 11 No. 1",
+  "title": "Lyadov, Prelude in B minor, Op. 11 No. 1",
+  "composer": "Anatoly Lyadov",
+  "number": "Op. 11 No. 1",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6297970"
+ },
+ {
+  "file": "Albéniz, Iberia, Fête-Dieu à Séville, T. 105 No. 3",
+  "title": "Albéniz, Iberia, Fête-Dieu à Séville, T. 105 No. 3",
+  "composer": "Isaac Albéniz",
+  "number": "T. 105 No. 3",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5468366"
+ },
+ {
+  "file": "Albéniz, Iberia, Rondeña, T. 105 No. 4",
+  "title": "Albéniz, Iberia, Rondeña, T. 105 No. 4",
+  "composer": "Isaac Albéniz",
+  "number": "T. 105 No. 4",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5669430"
+ },
+ {
+  "file": "Gurlitt, The First Steps of the Young Pianist, Op. 82",
+  "title": "Gurlitt, The First Steps of the Young Pianist, Op. 82",
+  "composer": "Cornelius Gurlitt",
+  "number": "Op. 82",
+  "category": "Romantic",
+  "key": "",
+  "level": 1,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5996532"
+ },
+ {
+  "file": "Satie, Gnossienne No. 1",
+  "title": "Satie, Gnossienne No. 1",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "F minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5179301"
+ },
+ {
+  "file": "Debussy, Children’s Corner, Doctor Gradus ad Parnassum, L. 113 No. 1",
+  "title": "Debussy, Children’s Corner, Doctor Gradus ad Parnassum, L. 113 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 113 No. 1",
+  "category": "Modern",
+  "key": "C major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/29514"
+ },
+ {
+  "file": "Debussy, Le petit nègre, L. 114",
+  "title": "Debussy, Le petit nègre, L. 114",
+  "composer": "Claude Debussy",
+  "number": "L. 114",
+  "category": "Modern",
+  "key": "C major",
+  "level": 5,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/94830"
+ },
+ {
+  "file": "Debussy, La plus que lente, L. 121",
+  "title": "Debussy, La plus que lente, L. 121",
+  "composer": "Claude Debussy",
+  "number": "L. 121",
+  "category": "Modern",
+  "key": "G-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5663924"
+ },
+ {
+  "file": "Debussy, Valse romantique, L. 71",
+  "title": "Debussy, Valse romantique, L. 71",
+  "composer": "Claude Debussy",
+  "number": "L. 71",
+  "category": "Modern",
+  "key": "F minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5696215"
+ },
+ {
+  "file": "Debussy, Suite bergamasque, Prélude, L. 75 No. 1",
+  "title": "Debussy, Suite bergamasque, Prélude, L. 75 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 75 No. 1",
+  "category": "Modern",
+  "key": "F major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4794865"
+ },
+ {
+  "file": "Debussy, Suite bergamasque, Menuet, L. 75 No. 2",
+  "title": "Debussy, Suite bergamasque, Menuet, L. 75 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 75 No. 2",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4794867"
+ },
+ {
+  "file": "Debussy, Suite bergamasque, Passepied, L. 75 No. 4",
+  "title": "Debussy, Suite bergamasque, Passepied, L. 75 No. 4",
+  "composer": "Claude Debussy",
+  "number": "L. 75 No. 4",
+  "category": "Modern",
+  "key": "F-sharp minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1468996"
+ },
+ {
+  "file": "Debussy, Nocturne, L. 82",
+  "title": "Debussy, Nocturne, L. 82",
+  "composer": "Claude Debussy",
+  "number": "L. 82",
+  "category": "Modern",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5459867"
+ },
+ {
+  "file": "Debussy, Mazurka, L. 67",
+  "title": "Debussy, Mazurka, L. 67",
+  "composer": "Claude Debussy",
+  "number": "L. 67",
+  "category": "Modern",
+  "key": "F-sharp minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5699433"
+ },
+ {
+  "file": "Debussy, Préludes I, Le vent dans la plaine, L. 117 No. 3",
+  "title": "Debussy, Préludes I, Le vent dans la plaine, L. 117 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 3",
+  "category": "Modern",
+  "key": "B-flat minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6170327"
+ },
+ {
+  "file": "Debussy, Préludes I, Les sons et les parfums tournent dans l’air du soir, L. 117 No. 4",
+  "title": "Debussy, Préludes I, Les sons et les parfums tournent dans l’air du soir, L. 117 No. 4",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 4",
+  "category": "Modern",
+  "key": "A major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/86980"
+ },
+ {
+  "file": "Debussy, Préludes I, La cathédrale engloutie, L. 117 No. 10",
+  "title": "Debussy, Préludes I, La cathédrale engloutie, L. 117 No. 10",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 10",
+  "category": "Modern",
+  "key": "C major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6305197"
+ },
+ {
+  "file": "Debussy, Préludes II, Feuilles mortes, L. 123 No. 2",
+  "title": "Debussy, Préludes II, Feuilles mortes, L. 123 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 2",
+  "category": "Modern",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6195188"
+ },
+ {
+  "file": "Debussy, Préludes II, Bruyères, L. 123 No. 5",
+  "title": "Debussy, Préludes II, Bruyères, L. 123 No. 5",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 5",
+  "category": "Modern",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6019268"
+ },
+ {
+  "file": "Debussy, Préludes II, La terrasse des audiences du clair de lune, L. 123 No. 7",
+  "title": "Debussy, Préludes II, La terrasse des audiences du clair de lune, L. 123 No. 7",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 7",
+  "category": "Modern",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6184900"
+ },
+ {
+  "file": "Debussy, Préludes II, Hommage à S. Pickwick Esq. P.P.M.P.C., L. 123 No. 9",
+  "title": "Debussy, Préludes II, Hommage à S. Pickwick Esq. P.P.M.P.C., L. 123 No. 9",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 9",
+  "category": "Modern",
+  "key": "F major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6182418"
+ },
+ {
+  "file": "Debussy, Préludes II, Feux d’artifice, L. 123 No. 12",
+  "title": "Debussy, Préludes II, Feux d’artifice, L. 123 No. 12",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 12",
+  "category": "Modern",
+  "key": "",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6177740"
+ },
+ {
+  "file": "Ravel, Jeux d’eau, M. 30",
+  "title": "Ravel, Jeux d’eau, M. 30",
+  "composer": "Maurice Ravel",
+  "number": "M. 30",
+  "category": "Modern",
+  "key": "E major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6323707"
+ },
+ {
+  "file": "Ravel, Sonatine, M. 40",
+  "title": "Ravel, Sonatine, M. 40",
+  "composer": "Maurice Ravel",
+  "number": "M. 40",
+  "category": "Modern",
+  "key": "F-sharp minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5111461"
+ },
+ {
+  "file": "Ravel, Gaspard de la nuit (complete), M. 55",
+  "title": "Ravel, Gaspard de la nuit (complete), M. 55",
+  "composer": "Maurice Ravel",
+  "number": "M. 55",
+  "category": "Modern",
+  "key": "C-sharp major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5251622"
+ },
+ {
+  "file": "Ravel, Le tombeau de Couperin, M. 68",
+  "title": "Ravel, Le tombeau de Couperin, M. 68",
+  "composer": "Maurice Ravel",
+  "number": "M. 68",
+  "category": "Modern",
+  "key": "E minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5145647"
+ },
+ {
+  "file": "Ravel, Prélude in A minor, M. 65",
+  "title": "Ravel, Prélude in A minor, M. 65",
+  "composer": "Maurice Ravel",
+  "number": "M. 65",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5106853"
+ },
+ {
+  "file": "Ravel, À la manière de Borodine, M. 63 No. 1",
+  "title": "Ravel, À la manière de Borodine, M. 63 No. 1",
+  "composer": "Maurice Ravel",
+  "number": "M. 63 No. 1",
+  "category": "Modern",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5120294"
+ },
+ {
+  "file": "Scriabin, Étude in D-sharp minor, Op. 8 No. 12",
+  "title": "Scriabin, Étude in D-sharp minor, Op. 8 No. 12",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 8 No. 12",
+  "category": "Modern",
+  "key": "D-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6325171"
+ },
+ {
+  "file": "Scriabin, Prelude and Nocturne for the Left Hand, Op. 9",
+  "title": "Scriabin, Prelude and Nocturne for the Left Hand, Op. 9",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 9",
+  "category": "Modern",
+  "key": "C-sharp minor",
+  "level": 8,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2590311"
+ },
+ {
+  "file": "Scriabin, Sonata No. 5, Op. 53",
+  "title": "Scriabin, Sonata No. 5, Op. 53",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 53",
+  "category": "Modern",
+  "key": "",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6254256"
+ },
+ {
+  "file": "Scriabin, Nocturne in A-flat major, WoO 3",
+  "title": "Scriabin, Nocturne in A-flat major, WoO 3",
+  "composer": "Alexander Scriabin",
+  "number": "WoO 3",
+  "category": "Modern",
+  "key": "A-flat major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5966237"
+ },
+ {
+  "file": "Rachmaninoff, Élégie, Op. 3 No. 1",
+  "title": "Rachmaninoff, Élégie, Op. 3 No. 1",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 3 No. 1",
+  "category": "Modern",
+  "key": "E-flat minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5045949"
+ },
+ {
+  "file": "Rachmaninoff, Moment musical in E-flat minor, Op. 16 No. 2",
+  "title": "Rachmaninoff, Moment musical in E-flat minor, Op. 16 No. 2",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 16 No. 2",
+  "category": "Modern",
+  "key": "E-flat minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6309999"
+ },
+ {
+  "file": "Rachmaninoff, Moment musical in D-flat major, Op. 16 No. 5",
+  "title": "Rachmaninoff, Moment musical in D-flat major, Op. 16 No. 5",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 16 No. 5",
+  "category": "Modern",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6210276"
+ },
+ {
+  "file": "Rachmaninoff, Étude-Tableau in C minor, Op. 39 No. 1",
+  "title": "Rachmaninoff, Étude-Tableau in C minor, Op. 39 No. 1",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 39 No. 1",
+  "category": "Modern",
+  "key": "C minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6249454"
+ },
+ {
+  "file": "Rachmaninoff, Étude-Tableau in A minor, Op. 39 No. 2",
+  "title": "Rachmaninoff, Étude-Tableau in A minor, Op. 39 No. 2",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 39 No. 2",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5923006"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 13 in F-sharp major, BWV 858",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 13 in F-sharp major, BWV 858",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 858",
+  "category": "Baroque",
+  "key": "F-sharp major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5830763"
+ },
+ {
+  "file": "Bach, French Suite No. 1, Courante, BWV 812",
+  "title": "Bach, French Suite No. 1, Courante, BWV 812",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 812",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5858658"
+ },
+ {
+  "file": "Bach, Little Prelude in A minor, BWV 942",
+  "title": "Bach, Little Prelude in A minor, BWV 942",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 942",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4608724"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, March in G major, BWV Anh. 124",
+  "title": "Notebook for Anna Magdalena Bach, March in G major, BWV Anh. 124",
+  "composer": "Carl Philipp Emanuel Bach",
+  "number": "BWV Anh. 124",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5841506"
+ },
+ {
+  "file": "Couperin, Allemande “L’auguste”",
+  "title": "Couperin, Allemande “L’auguste”",
+  "composer": "François Couperin",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5635537"
+ },
+ {
+  "file": "Handel, Suite No. 3 in D minor, Allegro, HWV 428",
+  "title": "Handel, Suite No. 3 in D minor, Allegro, HWV 428",
+  "composer": "George Frideric Handel",
+  "number": "HWV 428",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5702677"
+ },
+ {
+  "file": "Handel, Suite No. 7 in G minor, Gigue, HWV 432",
+  "title": "Handel, Suite No. 7 in G minor, Gigue, HWV 432",
+  "composer": "George Frideric Handel",
+  "number": "HWV 432",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5917090"
+ },
+ {
+  "file": "Rameau, L’indifférente",
+  "title": "Rameau, L’indifférente",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5966202"
+ },
+ {
+  "file": "Rameau, Les triolets",
+  "title": "Rameau, Les triolets",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5969016"
+ },
+ {
+  "file": "Rameau, Les tricotets",
+  "title": "Rameau, Les tricotets",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5965414"
+ },
+ {
+  "file": "Rameau, Minuets in G major and G minor",
+  "title": "Rameau, Minuets in G major and G minor",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5967817"
+ },
+ {
+  "file": "Rameau, Premier livre de pièces de clavecin, No. 4",
+  "title": "Rameau, Premier livre de pièces de clavecin, No. 4",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5609869"
+ },
+ {
+  "file": "Rameau, Premier livre de pièces de clavecin, No. 7",
+  "title": "Rameau, Premier livre de pièces de clavecin, No. 7",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5625741"
+ },
+ {
+  "file": "Scarlatti, Sonata in C major, K. 159",
+  "title": "Scarlatti, Sonata in C major, K. 159",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 159",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5908054"
+ },
+ {
+  "file": "Scarlatti, Sonata in D major, K. 161",
+  "title": "Scarlatti, Sonata in D major, K. 161",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 161",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911308"
+ },
+ {
+  "file": "Scarlatti, Sonata in G minor “Cat’s Fugue”, K. 30",
+  "title": "Scarlatti, Sonata in G minor “Cat’s Fugue”, K. 30",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 30",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 7,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2715181"
+ },
+ {
+  "file": "Scarlatti, Sonata in C minor, K. 58",
+  "title": "Scarlatti, Sonata in C minor, K. 58",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 58",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6119720"
+ },
+ {
+  "file": "Mozart, Minuet in F major, K. 2",
+  "title": "Mozart, Minuet in F major, K. 2",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 2",
+  "category": "Classical",
+  "key": "F major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5930189"
+ },
+ {
+  "file": "Mozart, Minuet in F major, K. 4",
+  "title": "Mozart, Minuet in F major, K. 4",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 4",
+  "category": "Classical",
+  "key": "F major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5930958"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Andante in D major, K. 15o",
+  "title": "Mozart, London Sketchbook, Andante in D major, K. 15o",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15o",
+  "category": "Classical",
+  "key": "D major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6224228"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Andante in G minor, K. 15r",
+  "title": "Mozart, London Sketchbook, Andante in G minor, K. 15r",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15r",
+  "category": "Classical",
+  "key": "G minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6226474"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Andantino in C major, K. 15b",
+  "title": "Mozart, London Sketchbook, Andantino in C major, K. 15b",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15b",
+  "category": "Classical",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6204214"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Contredanse in A major, K. 15l",
+  "title": "Mozart, London Sketchbook, Contredanse in A major, K. 15l",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15l",
+  "category": "Classical",
+  "key": "A major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6219486"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Contredanse in F major, K. 15h",
+  "title": "Mozart, London Sketchbook, Contredanse in F major, K. 15h",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15h",
+  "category": "Classical",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6219296"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Contredanse in G major, K. 15e",
+  "title": "Mozart, London Sketchbook, Contredanse in G major, K. 15e",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15e",
+  "category": "Classical",
+  "key": "G major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6204361"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Minuet in A major, K. 15i",
+  "title": "Mozart, London Sketchbook, Minuet in A major, K. 15i",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15i",
+  "category": "Classical",
+  "key": "A major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6219330"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Minuet in A-flat major, K. 15ff",
+  "title": "Mozart, London Sketchbook, Minuet in A-flat major, K. 15ff",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15ff",
+  "category": "Classical",
+  "key": "A-flat major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6238102"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Minuet in E-flat major, K. 15ee",
+  "title": "Mozart, London Sketchbook, Minuet in E-flat major, K. 15ee",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15ee",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6237087"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Minuet in F major, K. 15m",
+  "title": "Mozart, London Sketchbook, Minuet in F major, K. 15m",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15m",
+  "category": "Classical",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6219523"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Sonata Movement in B-flat major, K. 15aa",
+  "title": "Mozart, London Sketchbook, Sonata Movement in B-flat major, K. 15aa",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15aa",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6234421"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Rondo in F major, K. 15hh",
+  "title": "Mozart, London Sketchbook, Rondo in F major, K. 15hh",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15hh",
+  "category": "Classical",
+  "key": "F major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6238350"
+ },
+ {
+  "file": "Köhler, Sonatina, Op. 300",
+  "title": "Köhler, Sonatina, Op. 300",
+  "composer": "Louis Köhler",
+  "number": "Op. 300",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5964753"
+ },
+ {
+  "file": "Schubert, German Dance in A major, D 420 No. 2",
+  "title": "Schubert, German Dance in A major, D 420 No. 2",
+  "composer": "Franz Schubert",
+  "number": "D 420 No. 2",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6311941"
+ },
+ {
+  "file": "Schubert, German Dance in D major, D 420 No. 9",
+  "title": "Schubert, German Dance in D major, D 420 No. 9",
+  "composer": "Franz Schubert",
+  "number": "D 420 No. 9",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6312301"
+ },
+ {
+  "file": "Schubert, German Dance, D 841 No. 1",
+  "title": "Schubert, German Dance, D 841 No. 1",
+  "composer": "Franz Schubert",
+  "number": "D 841 No. 1",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5983232"
+ },
+ {
+  "file": "Schubert, Waltz in A-flat major, D 365 No. 1",
+  "title": "Schubert, Waltz in A-flat major, D 365 No. 1",
+  "composer": "Franz Schubert",
+  "number": "D 365 No. 1",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4277571"
+ },
+ {
+  "file": "Chopin, Prelude in F-sharp minor, Op. 28 No. 8",
+  "title": "Chopin, Prelude in F-sharp minor, Op. 28 No. 8",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 8",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6264429"
+ },
+ {
+  "file": "Chopin, Prelude in B major, Op. 28 No. 11",
+  "title": "Chopin, Prelude in B major, Op. 28 No. 11",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 11",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6271427"
+ },
+ {
+  "file": "Chopin, Prelude in B-flat major, Op. 28 No. 21",
+  "title": "Chopin, Prelude in B-flat major, Op. 28 No. 21",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 21",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6279607"
+ },
+ {
+  "file": "Chopin, Étude in A minor, Op. 25 No. 4",
+  "title": "Chopin, Étude in A minor, Op. 25 No. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 4",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5678534"
+ },
+ {
+  "file": "Schumann, Étude after Paganini’s Caprice No. 11, Op. 3 No. 3",
+  "title": "Schumann, Étude after Paganini’s Caprice No. 11, Op. 3 No. 3",
+  "composer": "Robert Schumann",
+  "number": "Op. 3 No. 3",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5609326"
+ },
+ {
+  "file": "Schumann, Étude after Paganini’s Caprice No. 19, Op. 3 No. 5",
+  "title": "Schumann, Étude after Paganini’s Caprice No. 19, Op. 3 No. 5",
+  "composer": "Robert Schumann",
+  "number": "Op. 3 No. 5",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5625517"
+ },
+ {
+  "file": "Schumann, Concert Étude after Paganini’s Caprice No. 10, Op. 10 No. 3",
+  "title": "Schumann, Concert Étude after Paganini’s Caprice No. 10, Op. 10 No. 3",
+  "composer": "Robert Schumann",
+  "number": "Op. 10 No. 3",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5666533"
+ },
+ {
+  "file": "Brahms, 51 Exercises, No. 2b, WoO 6 No. 2b",
+  "title": "Brahms, 51 Exercises, No. 2b, WoO 6 No. 2b",
+  "composer": "Johannes Brahms",
+  "number": "WoO 6 No. 2b",
+  "category": "Romantic",
+  "key": "",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/59993"
+ },
+ {
+  "file": "Liszt, Apparitions, No. 1, S. 155 No. 1",
+  "title": "Liszt, Apparitions, No. 1, S. 155 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 155 No. 1",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5194379"
+ },
+ {
+  "file": "Liszt, Apparitions, No. 2, S. 155 No. 2",
+  "title": "Liszt, Apparitions, No. 2, S. 155 No. 2",
+  "composer": "Franz Liszt",
+  "number": "S. 155 No. 2",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5195724"
+ },
+ {
+  "file": "Mussorgsky, Memories of Childhood",
+  "title": "Mussorgsky, Memories of Childhood",
+  "composer": "Modest Mussorgsky",
+  "number": "",
+  "category": "Romantic",
+  "key": "",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6293606"
+ },
+ {
+  "file": "Mussorgsky, Impromptu passionné",
+  "title": "Mussorgsky, Impromptu passionné",
+  "composer": "Modest Mussorgsky",
+  "number": "",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6293604"
+ },
+ {
+  "file": "Satie, Le Piccadilly",
+  "title": "Satie, Le Piccadilly",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6217271"
+ },
+ {
+  "file": "Satie, Les trois valses distinguées du précieux dégoûté, Son binocle",
+  "title": "Satie, Les trois valses distinguées du précieux dégoûté, Son binocle",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5964078"
+ },
+ {
+  "file": "Scriabin, Prelude in G-flat major, Op. 16 No. 3",
+  "title": "Scriabin, Prelude in G-flat major, Op. 16 No. 3",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 16 No. 3",
+  "category": "Modern",
+  "key": "G-flat major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6404724"
+ },
+ {
+  "file": "Scriabin, Prelude in F-sharp major, Op. 16 No. 5",
+  "title": "Scriabin, Prelude in F-sharp major, Op. 16 No. 5",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 16 No. 5",
+  "category": "Modern",
+  "key": "F-sharp major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6352256"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 2, Op. 37 No. 2",
+  "title": "Lemoine, Étude enfantine No. 2, Op. 37 No. 2",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 2",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187813"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 4, Op. 37 No. 4",
+  "title": "Lemoine, Étude enfantine No. 4, Op. 37 No. 4",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 4",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187835"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 6, Op. 37 No. 6",
+  "title": "Lemoine, Étude enfantine No. 6, Op. 37 No. 6",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 6",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187844"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 7, Op. 37 No. 7",
+  "title": "Lemoine, Étude enfantine No. 7, Op. 37 No. 7",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 7",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6218109"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 12, Op. 37 No. 12",
+  "title": "Lemoine, Étude enfantine No. 12, Op. 37 No. 12",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 12",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228163"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 14, Op. 37 No. 14",
+  "title": "Lemoine, Étude enfantine No. 14, Op. 37 No. 14",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 14",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228503"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 15, Op. 37 No. 15",
+  "title": "Lemoine, Étude enfantine No. 15, Op. 37 No. 15",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 15",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228543"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 19, Op. 37 No. 19",
+  "title": "Lemoine, Étude enfantine No. 19, Op. 37 No. 19",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 19",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6221578"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 21, Op. 37 No. 21",
+  "title": "Lemoine, Étude enfantine No. 21, Op. 37 No. 21",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 21",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6256177"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 25, Op. 37 No. 25",
+  "title": "Lemoine, Étude enfantine No. 25, Op. 37 No. 25",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 25",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6272925"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 28, Op. 37 No. 28",
+  "title": "Lemoine, Étude enfantine No. 28, Op. 37 No. 28",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 28",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6288124"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 30, Op. 37 No. 30",
+  "title": "Lemoine, Étude enfantine No. 30, Op. 37 No. 30",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 30",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6312358"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 32, Op. 37 No. 32",
+  "title": "Lemoine, Étude enfantine No. 32, Op. 37 No. 32",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 32",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6350241"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 33, Op. 37 No. 33",
+  "title": "Lemoine, Étude enfantine No. 33, Op. 37 No. 33",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 33",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6350288"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 34, Op. 37 No. 34",
+  "title": "Lemoine, Étude enfantine No. 34, Op. 37 No. 34",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 34",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6351684"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 38, Op. 37 No. 38",
+  "title": "Lemoine, Étude enfantine No. 38, Op. 37 No. 38",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 38",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6373045"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 39, Op. 37 No. 39",
+  "title": "Lemoine, Étude enfantine No. 39, Op. 37 No. 39",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 39",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6373953"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 40, Op. 37 No. 40",
+  "title": "Lemoine, Étude enfantine No. 40, Op. 37 No. 40",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 40",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6374020"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 43, Op. 37 No. 43",
+  "title": "Lemoine, Étude enfantine No. 43, Op. 37 No. 43",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 43",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6390198"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 45, Op. 37 No. 45",
+  "title": "Lemoine, Étude enfantine No. 45, Op. 37 No. 45",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 45",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6398171"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 50, Op. 37 No. 50",
+  "title": "Lemoine, Étude enfantine No. 50, Op. 37 No. 50",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 50",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6411337"
+ },
+ {
+  "file": "Chopin, Grande valse brillante, Op. 18",
+  "title": "Chopin, Grande valse brillante, Op. 18",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 18",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-valse-brillante-op18-chopin-frdric"
  }
 ]
