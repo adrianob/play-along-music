@@ -35,6 +35,8 @@ PAGE_TIMEOUT = 1200
 #: GitHub stops a job after 6 hours. What is not begun by then waits for the next run.
 BEGIN_WITHIN = 5 * 3600
 HOMR_FOUND_NOTHING = 2
+#: Brightness from which a row of the picture counts as empty
+WHITE = 250
 # The same as in the app, because the places in a reading are those of this picture
 DPI, MAX_WIDTH, MAX_HEIGHT = 300, 3500, 7000
 
@@ -74,10 +76,34 @@ def run(command: list, cwd: Path, log: Path, **env: str) -> int:
                               stderr=subprocess.STDOUT, timeout=PAGE_TIMEOUT).returncode
 
 
+def toned(picture: Path, copy: Path) -> bool:
+    """Gives the white parts of a scan, where another piece was taken away, the colour of its paper. False if it has none."""
+    from PIL import Image, ImageStat
+
+    page = Image.open(picture).convert("RGB")
+    darkest, wide = page.convert("L").tobytes(), page.width
+    white = [min(darkest[y * wide:(y + 1) * wide]) >= WHITE for y in range(page.height)]
+    if all(white) or not any(white):
+        return False
+    rest = Image.new("L", page.size, 255)
+    for y, empty in enumerate(white):
+        if empty:
+            rest.paste(0, (0, y, wide, y + 1))
+    paper = tuple(ImageStat.Stat(page, rest).median)
+    if min(paper) >= WHITE:
+        return False
+    page.paste(paper, mask=rest.point(lambda v: 255 - v))
+    page.save(copy)
+    return True
+
+
 def homr(picture: Path, work: Path) -> str | None:
     copy = work / "homr.png"
     shutil.copy(picture, copy)
-    code = run([HERE / "homr-env/bin/python", "-m", "homr.main", "--no-title", copy], HERE / "homr", work / "homr.log")
+    command = [HERE / "homr-env/bin/python", "-m", "homr.main", "--no-title", copy], HERE / "homr", work / "homr.log"
+    code = run(*command)
+    if code == HOMR_FOUND_NOTHING and toned(picture, copy):  # white next to darker paper hides the staves from it
+        code = run(*command)
     if code == HOMR_FOUND_NOTHING:
         return None
     if code:
