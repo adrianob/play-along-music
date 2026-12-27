@@ -16046,5 +16046,785 @@
   "key": "A minor",
   "level": 5,
   "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2147516"
+ },
+ {
+  "file": "Chopin, Nocturne in B major, Op. 9 No. 3",
+  "title": "Chopin, Nocturne in B major, Op. 9 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 9 No. 3",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 7,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+ },
+ {
+  "file": "Chopin, Nocturne in G minor, Op. 15 No. 3",
+  "title": "Chopin, Nocturne in G minor, Op. 15 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 15 No. 3",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 5,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op15-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nocturne in C-sharp minor, Op. 27 No. 1",
+  "title": "Chopin, Nocturne in C-sharp minor, Op. 27 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 27 No. 1",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+ },
+ {
+  "file": "Chopin, Nocturne in B major, Op. 32 No. 1",
+  "title": "Chopin, Nocturne in B major, Op. 32 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 32 No. 1",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 6,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+ },
+ {
+  "file": "Chopin, Nocturne in A-flat major, Op. 32 No. 2",
+  "title": "Chopin, Nocturne in A-flat major, Op. 32 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 32 No. 2",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+ },
+ {
+  "file": "Chopin, Nocturne in G minor, Op. 37 No. 1",
+  "title": "Chopin, Nocturne in G minor, Op. 37 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 37 No. 1",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 5,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op37-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nocturne in G major, Op. 37 No. 2",
+  "title": "Chopin, Nocturne in G major, Op. 37 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 37 No. 2",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op37-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nocturne in F-sharp minor, Op. 48 No. 2",
+  "title": "Chopin, Nocturne in F-sharp minor, Op. 48 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 48 No. 2",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op48-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nocturne in F minor, Op. 55 No. 1",
+  "title": "Chopin, Nocturne in F minor, Op. 55 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 55 No. 1",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op55-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nocturne in B major, Op. 62 No. 1",
+  "title": "Chopin, Nocturne in B major, Op. 62 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 62 No. 1",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op62-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nocturne in E major, Op. 62 No. 2",
+  "title": "Chopin, Nocturne in E major, Op. 62 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 62 No. 2",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op62-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Prelude in A minor, Op. 28 No. 2",
+  "title": "Chopin, Prelude in A minor, Op. 28 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 2",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 5,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Prelude in D major, Op. 28 No. 5",
+  "title": "Chopin, Prelude in D major, Op. 28 No. 5",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 5",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 7,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Prelude in E major, Op. 28 No. 9",
+  "title": "Chopin, Prelude in E major, Op. 28 No. 9",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 9",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 5,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Prelude in C-sharp minor, Op. 28 No. 10",
+  "title": "Chopin, Prelude in C-sharp minor, Op. 28 No. 10",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 10",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 6,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Prelude in E-flat minor, Op. 28 No. 14",
+  "title": "Chopin, Prelude in E-flat minor, Op. 28 No. 14",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 14",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 6,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Prelude in A-flat major, Op. 28 No. 17",
+  "title": "Chopin, Prelude in A-flat major, Op. 28 No. 17",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 17",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Prelude in G minor, Op. 28 No. 22",
+  "title": "Chopin, Prelude in G minor, Op. 28 No. 22",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 22",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 7,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+ },
+ {
+  "file": "Chopin, Étude in G-flat major “Butterfly”, Op. 25 No. 9",
+  "title": "Chopin, Étude in G-flat major “Butterfly”, Op. 25 No. 9",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 9",
+  "category": "Romantic",
+  "key": "G-flat major",
+  "level": 8,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGMUZ039365"
+ },
+ {
+  "file": "Chopin, Étude in B minor “Octaves”, Op. 25 No. 10",
+  "title": "Chopin, Étude in B minor “Octaves”, Op. 25 No. 10",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 10",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 9,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGMUZ039365"
+ },
+ {
+  "file": "Chopin, Nouvelle étude No. 2 in A-flat major",
+  "title": "Chopin, Nouvelle étude No. 2 in A-flat major",
+  "composer": "Frédéric Chopin",
+  "number": "",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, ed. Carl Reinecke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-nouvelles-tudes-b130-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Nouvelle étude No. 3 in D-flat major",
+  "title": "Chopin, Nouvelle étude No. 3 in D-flat major",
+  "composer": "Frédéric Chopin",
+  "number": "",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, ed. Carl Reinecke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-nouvelles-tudes-b130-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Waltz in A-flat major, Op. 34 No. 1",
+  "title": "Chopin, Waltz in A-flat major, Op. 34 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 34 No. 1",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op34-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Waltz in A minor, Op. 34 No. 2",
+  "title": "Chopin, Waltz in A minor, Op. 34 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 34 No. 2",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 5,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op34-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Waltz in F major, Op. 34 No. 3",
+  "title": "Chopin, Waltz in F major, Op. 34 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 34 No. 3",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op34-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Waltz in A-flat major, Op. 42",
+  "title": "Chopin, Waltz in A-flat major, Op. 42",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 42",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "Schirmer, 1880, ed. Theodor Kullak, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-a-flat-major-op42-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Waltz in A-flat major, Op. 69 No. 1",
+  "title": "Chopin, Waltz in A-flat major, Op. 69 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 69 No. 1",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 5,
+  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+ },
+ {
+  "file": "Chopin, Waltz in G-flat major, Op. 70 No. 1",
+  "title": "Chopin, Waltz in G-flat major, Op. 70 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 70 No. 1",
+  "category": "Romantic",
+  "key": "G-flat major",
+  "level": 6,
+  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+ },
+ {
+  "file": "Chopin, Waltz in F minor, Op. 70 No. 2",
+  "title": "Chopin, Waltz in F minor, Op. 70 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 70 No. 2",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 5,
+  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+ },
+ {
+  "file": "Chopin, Waltz in D-flat major, Op. 70 No. 3",
+  "title": "Chopin, Waltz in D-flat major, Op. 70 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 70 No. 3",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 6,
+  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+ },
+ {
+  "file": "Chopin, Waltz in E major, B. 44",
+  "title": "Chopin, Waltz in E major, B. 44",
+  "composer": "Frédéric Chopin",
+  "number": "B. 44",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 6,
+  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+ },
+ {
+  "file": "Chopin, Polonaise in E-flat minor, Op. 26 No. 2",
+  "title": "Chopin, Polonaise in E-flat minor, Op. 26 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 26 No. 2",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op26-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Polonaise in A major “Military”, Op. 40 No. 1",
+  "title": "Chopin, Polonaise in A major “Military”, Op. 40 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 40 No. 1",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761051957637"
+ },
+ {
+  "file": "Chopin, Polonaise in C minor, Op. 40 No. 2",
+  "title": "Chopin, Polonaise in C minor, Op. 40 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 40 No. 2",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 7,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761051957637"
+ },
+ {
+  "file": "Chopin, Polonaise in F-sharp minor, Op. 44",
+  "title": "Chopin, Polonaise in F-sharp minor, Op. 44",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 44",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-f-sharp-minor-op44-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Polonaise in D minor, Op. 71 No. 1",
+  "title": "Chopin, Polonaise in D minor, Op. 71 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 71 No. 1",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Peters, ed. Herrmann Scholtz, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op71-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Polonaise in B-flat major, Op. 71 No. 2",
+  "title": "Chopin, Polonaise in B-flat major, Op. 71 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 71 No. 2",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761051957637"
+ },
+ {
+  "file": "Chopin, Polonaise in F minor, Op. 71 No. 3",
+  "title": "Chopin, Polonaise in F minor, Op. 71 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 71 No. 3",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 7,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761051957637"
+ },
+ {
+  "file": "Chopin, Polonaise in B-flat minor “Adieu”, B. 13",
+  "title": "Chopin, Polonaise in B-flat minor “Adieu”, B. 13",
+  "composer": "Frédéric Chopin",
+  "number": "B. 13",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-b-flat-minor-b13-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Polonaise in G-sharp minor, B. 6",
+  "title": "Chopin, Polonaise in G-sharp minor, B. 6",
+  "composer": "Frédéric Chopin",
+  "number": "B. 6",
+  "category": "Romantic",
+  "key": "G-sharp minor",
+  "level": 6,
+  "source": "Schirmer, 1880, ed. Theodor Kullak, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-g-sharp-minor-b6-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Polonaise in G-flat major, B. 36",
+  "title": "Chopin, Polonaise in G-flat major, B. 36",
+  "composer": "Frédéric Chopin",
+  "number": "B. 36",
+  "category": "Romantic",
+  "key": "G-flat major",
+  "level": 7,
+  "source": "B. Schott’s Söhne, first edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-g-flat-major-b36-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Andante spianato et Grande polonaise brillante, Op. 22",
+  "title": "Chopin, Andante spianato et Grande polonaise brillante, Op. 22",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 22",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "Schirmer, 1880, ed. Theodor Kullak, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-spianato-et-grande-polonaise-brillante-op22-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Sonata No. 1 in C minor, Op. 4",
+  "title": "Chopin, Sonata No. 1 in C minor, Op. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 4",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 8,
+  "source": "Schirmer, 1895, ed. Karl Mikuli, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no1-op4-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Sonata No. 2 in B-flat minor “Funeral March”, Op. 35",
+  "title": "Chopin, Sonata No. 2 in B-flat minor “Funeral March”, Op. 35",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 35",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no2-op35-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Impromptu No. 2 in F-sharp major, Op. 36",
+  "title": "Chopin, Impromptu No. 2 in F-sharp major, Op. 36",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 36",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no2-op36-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Impromptu No. 3 in G-flat major, Op. 51",
+  "title": "Chopin, Impromptu No. 3 in G-flat major, Op. 51",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 51",
+  "category": "Romantic",
+  "key": "G-flat major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no3-op51-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Fantaisie in F minor, Op. 49",
+  "title": "Chopin, Fantaisie in F minor, Op. 49",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 49",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op49-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Rondo in C minor, Op. 1",
+  "title": "Chopin, Rondo in C minor, Op. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 1",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 7,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-c-minor-op1-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Introduction and Rondo, Op. 16",
+  "title": "Chopin, Introduction and Rondo, Op. 16",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 16",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 8,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-e-flat-major-op16-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Bolero, Op. 19",
+  "title": "Chopin, Bolero, Op. 19",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 19",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op19-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Tarantelle, Op. 43",
+  "title": "Chopin, Tarantelle, Op. 43",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 43",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047737747"
+ },
+ {
+  "file": "Chopin, Allegro de concert, Op. 46",
+  "title": "Chopin, Allegro de concert, Op. 46",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 46",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-de-concert-op46-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Variations brillantes, Op. 12",
+  "title": "Chopin, Variations brillantes, Op. 12",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 12",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 8,
+  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047737747"
+ },
+ {
+  "file": "Chopin, Variations on a German National Air, B. 14",
+  "title": "Chopin, Variations on a German National Air, B. 14",
+  "composer": "Frédéric Chopin",
+  "number": "B. 14",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "Kistner, 1879, ed. Karl Mikuli, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sur-un-air-national-allemand-b14-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Three Écossaises, Op. 72 No. 3",
+  "title": "Chopin, Three Écossaises, Op. 72 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 72 No. 3",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 5,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-ecossaises-op72-no3-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Hexaméron, Variation No. 6, B. 113",
+  "title": "Chopin, Hexaméron, Variation No. 6, B. 113",
+  "composer": "Frédéric Chopin",
+  "number": "B. 113",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-variation-no6-chopin-frdric"
+ },
+ {
+  "file": "Debussy, Préludes I, Ce qu’a vu le vent d’ouest, L. 117 No. 7",
+  "title": "Debussy, Préludes I, Ce qu’a vu le vent d’ouest, L. 117 No. 7",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 7",
+  "category": "Modern",
+  "key": "",
+  "level": 9,
+  "source": "Durand, 1910, from the Internet Archive: https://archive.org/details/preludespourpian00debu"
+ },
+ {
+  "file": "Debussy, Préludes I, La sérénade interrompue, L. 117 No. 9",
+  "title": "Debussy, Préludes I, La sérénade interrompue, L. 117 No. 9",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 9",
+  "category": "Modern",
+  "key": "",
+  "level": 7,
+  "source": "Durand, 1910, from the Internet Archive: https://archive.org/details/preludespourpian00debu"
+ },
+ {
+  "file": "Debussy, Préludes I, La danse de Puck, L. 117 No. 11",
+  "title": "Debussy, Préludes I, La danse de Puck, L. 117 No. 11",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 11",
+  "category": "Modern",
+  "key": "",
+  "level": 8,
+  "source": "Durand, 1910, from the Internet Archive: https://archive.org/details/preludespourpian00debu"
+ },
+ {
+  "file": "Debussy, Préludes II, La puerta del vino, L. 123 No. 3",
+  "title": "Debussy, Préludes II, La puerta del vino, L. 123 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 3",
+  "category": "Modern",
+  "key": "",
+  "level": 8,
+  "source": "Durand, 1913, from the Internet Archive: https://archive.org/details/Preludesbook2"
+ },
+ {
+  "file": "Debussy, Préludes II, Ondine, L. 123 No. 8",
+  "title": "Debussy, Préludes II, Ondine, L. 123 No. 8",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 8",
+  "category": "Modern",
+  "key": "",
+  "level": 8,
+  "source": "Durand, 1913, from the Internet Archive: https://archive.org/details/Preludesbook2"
+ },
+ {
+  "file": "Debussy, Préludes II, Canope, L. 123 No. 10",
+  "title": "Debussy, Préludes II, Canope, L. 123 No. 10",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 10",
+  "category": "Modern",
+  "key": "",
+  "level": 6,
+  "source": "Durand, 1913, from the Internet Archive: https://archive.org/details/Preludesbook2"
+ },
+ {
+  "file": "Debussy, Préludes II, Les tierces alternées, L. 123 No. 11",
+  "title": "Debussy, Préludes II, Les tierces alternées, L. 123 No. 11",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 11",
+  "category": "Modern",
+  "key": "",
+  "level": 9,
+  "source": "Durand, 1913, from the Internet Archive: https://archive.org/details/Preludesbook2"
+ },
+ {
+  "file": "Debussy, Children’s Corner, Serenade for the Doll, L. 113 No. 3",
+  "title": "Debussy, Children’s Corner, Serenade for the Doll, L. 113 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 113 No. 3",
+  "category": "Modern",
+  "key": "E major",
+  "level": 6,
+  "source": "Durand, 1908, from the Internet Archive: https://archive.org/details/31761034229369"
+ },
+ {
+  "file": "Debussy, Children’s Corner, The Snow Is Dancing, L. 113 No. 4",
+  "title": "Debussy, Children’s Corner, The Snow Is Dancing, L. 113 No. 4",
+  "composer": "Claude Debussy",
+  "number": "L. 113 No. 4",
+  "category": "Modern",
+  "key": "D minor",
+  "level": 7,
+  "source": "Durand, 1908, from the Internet Archive: https://archive.org/details/31761034229369"
+ },
+ {
+  "file": "Debussy, Children’s Corner, Golliwogg’s Cakewalk, L. 113 No. 6",
+  "title": "Debussy, Children’s Corner, Golliwogg’s Cakewalk, L. 113 No. 6",
+  "composer": "Claude Debussy",
+  "number": "L. 113 No. 6",
+  "category": "Modern",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Durand, 1908, from the Internet Archive: https://archive.org/details/31761034229369"
+ },
+ {
+  "file": "Debussy, Images I, Reflets dans l’eau, L. 110 No. 1",
+  "title": "Debussy, Images I, Reflets dans l’eau, L. 110 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 110 No. 1",
+  "category": "Modern",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "Durand, 1905, from the Internet Archive: https://archive.org/details/imagesresriepou00librgoog"
+ },
+ {
+  "file": "Debussy, Images I, Hommage à Rameau, L. 110 No. 2",
+  "title": "Debussy, Images I, Hommage à Rameau, L. 110 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 110 No. 2",
+  "category": "Modern",
+  "key": "G-sharp minor",
+  "level": 8,
+  "source": "Durand, 1905, from the Internet Archive: https://archive.org/details/imagesresriepou00librgoog"
+ },
+ {
+  "file": "Debussy, Images I, Mouvement, L. 110 No. 3",
+  "title": "Debussy, Images I, Mouvement, L. 110 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 110 No. 3",
+  "category": "Modern",
+  "key": "",
+  "level": 9,
+  "source": "Durand, 1905, from the Internet Archive: https://archive.org/details/imagesresriepou00librgoog"
+ },
+ {
+  "file": "Debussy, Images II, Cloches à travers les feuilles, L. 111 No. 1",
+  "title": "Debussy, Images II, Cloches à travers les feuilles, L. 111 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 111 No. 1",
+  "category": "Modern",
+  "key": "",
+  "level": 8,
+  "source": "Durand / Elkan-Vogel, 1908, from the Internet Archive: https://archive.org/details/31761034107995"
+ },
+ {
+  "file": "Debussy, Images II, Et la lune descend sur le temple qui fut, L. 111 No. 2",
+  "title": "Debussy, Images II, Et la lune descend sur le temple qui fut, L. 111 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 111 No. 2",
+  "category": "Modern",
+  "key": "",
+  "level": 8,
+  "source": "Durand / Elkan-Vogel, 1908, from the Internet Archive: https://archive.org/details/31761034107995"
+ },
+ {
+  "file": "Debussy, Images II, Poissons d’or, L. 111 No. 3",
+  "title": "Debussy, Images II, Poissons d’or, L. 111 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 111 No. 3",
+  "category": "Modern",
+  "key": "F-sharp major",
+  "level": 9,
+  "source": "Durand / Elkan-Vogel, 1908, from the Internet Archive: https://archive.org/details/31761034107995"
+ },
+ {
+  "file": "Debussy, Épigraphes antiques, Pour invoquer Pan, dieu du vent d’été, L. 131 No. 1",
+  "title": "Debussy, Épigraphes antiques, Pour invoquer Pan, dieu du vent d’été, L. 131 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 131 No. 1",
+  "category": "Modern",
+  "key": "",
+  "level": 5,
+  "source": "Durand, 1915, the composer’s own version for two hands, from the Internet Archive: https://archive.org/details/sixpigraphesan00debu"
+ },
+ {
+  "file": "Debussy, Épigraphes antiques, Pour un tombeau sans nom, L. 131 No. 2",
+  "title": "Debussy, Épigraphes antiques, Pour un tombeau sans nom, L. 131 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 131 No. 2",
+  "category": "Modern",
+  "key": "",
+  "level": 6,
+  "source": "Durand, 1915, the composer’s own version for two hands, from the Internet Archive: https://archive.org/details/sixpigraphesan00debu"
+ },
+ {
+  "file": "Debussy, Épigraphes antiques, Pour que la nuit soit propice, L. 131 No. 3",
+  "title": "Debussy, Épigraphes antiques, Pour que la nuit soit propice, L. 131 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 131 No. 3",
+  "category": "Modern",
+  "key": "",
+  "level": 7,
+  "source": "Durand, 1915, the composer’s own version for two hands, from the Internet Archive: https://archive.org/details/sixpigraphesan00debu"
+ },
+ {
+  "file": "Debussy, Épigraphes antiques, Pour la danseuse aux crotales, L. 131 No. 4",
+  "title": "Debussy, Épigraphes antiques, Pour la danseuse aux crotales, L. 131 No. 4",
+  "composer": "Claude Debussy",
+  "number": "L. 131 No. 4",
+  "category": "Modern",
+  "key": "",
+  "level": 7,
+  "source": "Durand, 1915, the composer’s own version for two hands, from the Internet Archive: https://archive.org/details/sixpigraphesan00debu"
+ },
+ {
+  "file": "Debussy, Épigraphes antiques, Pour l’Égyptienne, L. 131 No. 5",
+  "title": "Debussy, Épigraphes antiques, Pour l’Égyptienne, L. 131 No. 5",
+  "composer": "Claude Debussy",
+  "number": "L. 131 No. 5",
+  "category": "Modern",
+  "key": "",
+  "level": 7,
+  "source": "Durand, 1915, the composer’s own version for two hands, from the Internet Archive: https://archive.org/details/sixpigraphesan00debu"
+ },
+ {
+  "file": "Debussy, Épigraphes antiques, Pour remercier la pluie au matin, L. 131 No. 6",
+  "title": "Debussy, Épigraphes antiques, Pour remercier la pluie au matin, L. 131 No. 6",
+  "composer": "Claude Debussy",
+  "number": "L. 131 No. 6",
+  "category": "Modern",
+  "key": "",
+  "level": 7,
+  "source": "Durand, 1915, the composer’s own version for two hands, from the Internet Archive: https://archive.org/details/sixpigraphesan00debu"
  }
 ]
