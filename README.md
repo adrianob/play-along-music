@@ -10,6 +10,9 @@ Public domain piano scores for the Play Along app, and what two sheet-music read
   LilyPond hears in the Mutopia Project's sources, `.mxl` is the MusicXML of a score shared on MuseScore. The app corrects
   the readings with them.
 
+The first 618 pieces, mostly studies, came from the app's own collection. They have a `book` where they belong to one, and
+no key and level yet. The exact notes of those that were typeset are already in their readings.
+
 ## Adding music
 
 Add the PDFs and their entries in `pieces.json`, and push. GitHub reads the pages that have no reading yet, on up to 20
