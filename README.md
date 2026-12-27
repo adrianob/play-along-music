@@ -1,6 +1,6 @@
 # Play Along: music
 
-Public domain piano scores for the Play Along app, and what two sheet-music readers saw on their pages.
+Free piano scores of public domain music for the Play Along app, and what two sheet-music readers saw on their pages.
 
 - `pieces.json` lists the pieces: title, composer, opus or catalogue number, period (`category`), key, level and source.
   Levels go from 1 (first pieces) to 9 (concert pieces) and are our own estimate. The PDFs carry the same details.
@@ -19,7 +19,13 @@ Add the PDFs and their entries in `pieces.json`, and push. GitHub reads the page
 machines at once, and saves the readings here. Pages that failed are in the summary of the run; start the *Read* workflow
 again to retry them.
 
-Only music in the public domain belongs here, and only editions that are too. `source` says why and where from.
+Only music in the public domain belongs here. The edition has to be in the public domain too, or under a free licence that
+allows sharing and changes, such as CC BY or CC BY-SA. `source` says why and where from, and names the typesetter and the
+licence. What was read from a CC BY-SA score is under that licence as well. A free download is not enough: an arrangement of
+a song that is still in copyright needs the permission of the song's owner.
+
+Popular songs were published in the United States by 1930 and are in the public domain there. Other countries may differ.
+Look at the copyright line on the page: later printings can hold a newer arrangement.
 
 ## The readers
 
