@@ -2338,5 +2338,1295 @@
   "key": "C major",
   "level": 6,
   "source": "Mutopia Project no. 443, dedicated to the public domain (CC0), typeset after: Jos. Stern & Co.: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=443"
+ },
+ {
+  "file": "Haydn, Sonata in G major, Hob. XVI:6",
+  "title": "Haydn, Sonata in G major, Hob. XVI:6",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:6",
+  "category": "Classical",
+  "key": "G major",
+  "level": 5,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no13-hobxvi6-g-major-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in C minor, Hob. XVI:20",
+  "title": "Haydn, Sonata in C minor, Hob. XVI:20",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:20",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 7,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no33-hobxvi20-c-minor-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in C major, Hob. XVI:35",
+  "title": "Haydn, Sonata in C major, Hob. XVI:35",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:35",
+  "category": "Classical",
+  "key": "C major",
+  "level": 5,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no48-hobxvi35-c-major-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in C major, Hob. XVI:48",
+  "title": "Haydn, Sonata in C major, Hob. XVI:48",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:48",
+  "category": "Classical",
+  "key": "C major",
+  "level": 7,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no58-hobxvi48-c-major-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in E major, Hob. XVI:22",
+  "title": "Haydn, Sonata in E major, Hob. XVI:22",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:22",
+  "category": "Classical",
+  "key": "E major",
+  "level": 6,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no37-hobxvi22-e-major-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in A major, Hob. XVI:30",
+  "title": "Haydn, Sonata in A major, Hob. XVI:30",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:30",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no45-hobxvi30-a-major-haydn-joseph"
+ },
+ {
+  "file": "Mozart, Sonata No. 12 in F major, K. 332",
+  "title": "Mozart, Sonata No. 12 in F major, K. 332",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 332",
+  "category": "Classical",
+  "key": "F major",
+  "level": 7,
+  "source": "Schirmer, ed. Sigmund Lebert, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no12-in-f-major-k332300k-mozart-wolfgang-amadeus"
+ },
+ {
+  "file": "Mozart, Sonata No. 2 in F major, K. 280",
+  "title": "Mozart, Sonata No. 2 in F major, K. 280",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 280",
+  "category": "Classical",
+  "key": "F major",
+  "level": 6,
+  "source": "Schirmer, ed. Sigmund Lebert, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no2-in-f-major-k280189e-mozart-wolfgang-amadeus"
+ },
+ {
+  "file": "Mozart, Allegro in G minor, K. 312",
+  "title": "Mozart, Allegro in G minor, K. 312",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 312",
+  "category": "Classical",
+  "key": "G minor",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Mozarts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-g-minor-k312590d-mozart-wolfgang-amadeus"
+ },
+ {
+  "file": "Clementi, Capriccio in C major, Op. 47 No. 2",
+  "title": "Clementi, Capriccio in C major, Op. 47 No. 2",
+  "composer": "Muzio Clementi",
+  "number": "Op. 47 No. 2",
+  "category": "Classical",
+  "key": "C major",
+  "level": 8,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-capriccios-op47-clementi-muzio"
+ },
+ {
+  "file": "Beethoven, Sonata No. 26 in E-flat major “Les Adieux”, Op. 81a",
+  "title": "Beethoven, Sonata No. 26 in E-flat major “Les Adieux”, Op. 81a",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 81a",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Beethovens Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no26-op81a-beethoven-ludwig-van"
+ },
+ {
+  "file": "Beethoven, Bagatelle in E-flat major, Op. 126 No. 3",
+  "title": "Beethoven, Bagatelle in E-flat major, Op. 126 No. 3",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 126 No. 3",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Cotta, ed. Hans von Bülow, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-bagatelles-op126-beethoven-ludwig-van"
+ },
+ {
+  "file": "Beethoven, Écossaises, concert version by Carl Reinecke, WoO 83",
+  "title": "Beethoven, Écossaises, concert version by Carl Reinecke, WoO 83",
+  "composer": "Ludwig van Beethoven",
+  "number": "WoO 83",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Gebrüder Reinecke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-ecossaises-for-piano-woo-83-beethoven-ludwig-van"
+ },
+ {
+  "file": "Schubert, Minuet in F major, D 41 No. 1",
+  "title": "Schubert, Minuet in F major, D 41 No. 1",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 1",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in C major (No. 4), D 41 No. 4",
+  "title": "Schubert, Minuet in C major (No. 4), D 41 No. 4",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 4",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in F major (No. 7), D 41 No. 7",
+  "title": "Schubert, Minuet in F major (No. 7), D 41 No. 7",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 7",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in B-flat major (No. 10), D 41 No. 10",
+  "title": "Schubert, Minuet in B-flat major (No. 10), D 41 No. 10",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 10",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in D major (No. 13), D 41 No. 13",
+  "title": "Schubert, Minuet in D major (No. 13), D 41 No. 13",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 13",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in G major, D 41 No. 16",
+  "title": "Schubert, Minuet in G major, D 41 No. 16",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 16",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in B-flat major (No. 19), D 41 No. 19",
+  "title": "Schubert, Minuet in B-flat major (No. 19), D 41 No. 19",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 19",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Adagio in E major, D 612",
+  "title": "Schubert, Adagio in E major, D 612",
+  "composer": "Franz Schubert",
+  "number": "D 612",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-e-major-d612-schubert-franz"
+ },
+ {
+  "file": "Schubert, Three Piano Pieces, No. 3 in C major, D 946",
+  "title": "Schubert, Three Piano Pieces, No. 3 in C major, D 946",
+  "composer": "Franz Schubert",
+  "number": "D 946",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-d946-schubert-franz"
+ },
+ {
+  "file": "Schubert, Graz Galop, D 925",
+  "title": "Schubert, Graz Galop, D 925",
+  "composer": "Franz Schubert",
+  "number": "D 925",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 5,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-galopp-d925-schubert-franz"
+ },
+ {
+  "file": "Mendelssohn, Songs without Words in E-flat major and C minor, Op. 38 Nos. 1 and 2",
+  "title": "Mendelssohn, Songs without Words in E-flat major and C minor, Op. 38 Nos. 1 and 2",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 38 Nos. 1 and 2",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Mendelssohns Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-ohne-worte-op38-mendelssohn-felix"
+ },
+ {
+  "file": "Mendelssohn, Song without Words “Duetto”, Op. 38 No. 6",
+  "title": "Mendelssohn, Song without Words “Duetto”, Op. 38 No. 6",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 38 No. 6",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Mendelssohns Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-ohne-worte-op38-mendelssohn-felix"
+ },
+ {
+  "file": "Chopin, Rondo à la mazur, Op. 5",
+  "title": "Chopin, Rondo à la mazur, Op. 5",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 5",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 8,
+  "source": "Schirmer, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp--la-mazur-op5-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Barcarolle, Op. 60",
+  "title": "Chopin, Barcarolle, Op. 60",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 60",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op60-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Mazurka in F-sharp minor, Op. 6 No. 1",
+  "title": "Chopin, Mazurka in F-sharp minor, Op. 6 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 6 No. 1",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 6,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Mazurka in E-flat minor, Op. 6 No. 4",
+  "title": "Chopin, Mazurka in E-flat minor, Op. 6 No. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 6 No. 4",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 5,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+ },
+ {
+  "file": "Schumann, Arabeske, Op. 18",
+  "title": "Schumann, Arabeske, Op. 18",
+  "composer": "Robert Schumann",
+  "number": "Op. 18",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op18-schumann-robert"
+ },
+ {
+  "file": "Schumann, Fantasy Piece in C minor (No. 3), Op. 111 No. 3",
+  "title": "Schumann, Fantasy Piece in C minor (No. 3), Op. 111 No. 3",
+  "composer": "Robert Schumann",
+  "number": "Op. 111 No. 3",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 7,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fantasiestcke-op111-schumann-robert"
+ },
+ {
+  "file": "Schumann, Faschingsschwank aus Wien, Op. 26",
+  "title": "Schumann, Faschingsschwank aus Wien, Op. 26",
+  "composer": "Robert Schumann",
+  "number": "Op. 26",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-aus-wien-op26-schumann-robert"
+ },
+ {
+  "file": "Schumann, Fugue in F major, Op. 72 No. 4",
+  "title": "Schumann, Fugue in F major, Op. 72 No. 4",
+  "composer": "Robert Schumann",
+  "number": "Op. 72 No. 4",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 7,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fugues-op72-schumann-robert"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 1 in C major, S. 136 No. 1",
+  "title": "Liszt, Study in Twelve Exercises, No. 1 in C major, S. 136 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 5 in B-flat major, S. 136 No. 5",
+  "title": "Liszt, Study in Twelve Exercises, No. 5 in B-flat major, S. 136 No. 5",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 5",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 8 in C minor, S. 136 No. 8",
+  "title": "Liszt, Study in Twelve Exercises, No. 8 in C minor, S. 136 No. 8",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 8",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 11 in D-flat major, S. 136 No. 11",
+  "title": "Liszt, Study in Twelve Exercises, No. 11 in D-flat major, S. 136 No. 11",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 11",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Brahms, Intermezzo in B minor, Op. 119 No. 1",
+  "title": "Brahms, Intermezzo in B minor, Op. 119 No. 1",
+  "composer": "Johannes Brahms",
+  "number": "Op. 119 No. 1",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Brahms Sämtliche Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op119-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Rhapsody in E-flat major, Op. 119 No. 4",
+  "title": "Brahms, Rhapsody in E-flat major, Op. 119 No. 4",
+  "composer": "Johannes Brahms",
+  "number": "Op. 119 No. 4",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Brahms Sämtliche Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op119-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Intermezzo in E minor (Op. 116), Op. 116 No. 5",
+  "title": "Brahms, Intermezzo in E minor (Op. 116), Op. 116 No. 5",
+  "composer": "Johannes Brahms",
+  "number": "Op. 116 No. 5",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Brahms Sämtliche Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fantasien-op116-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Rhapsody in G minor, Op. 79 No. 2",
+  "title": "Brahms, Rhapsody in G minor, Op. 79 No. 2",
+  "composer": "Johannes Brahms",
+  "number": "Op. 79 No. 2",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 8,
+  "source": "Simrock, first edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-rhapsodies-op79-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Ballade in G minor, Op. 118 No. 3",
+  "title": "Brahms, Ballade in G minor, Op. 118 No. 3",
+  "composer": "Johannes Brahms",
+  "number": "Op. 118 No. 3",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 8,
+  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6",
+  "title": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6",
+  "composer": "Johannes Brahms",
+  "number": "Op. 118 No. 6",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 8,
+  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+ },
+ {
+  "file": "Franck, Prélude, Choral et Fugue, M. 21",
+  "title": "Franck, Prélude, Choral et Fugue, M. 21",
+  "composer": "César Franck",
+  "number": "M. 21",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 9,
+  "source": "Enoch / Litolff, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-choral-et-fugue-franck-csar"
+ },
+ {
+  "file": "Saint-Saëns, Étude in Chromatic Runs, Op. 111 No. 2",
+  "title": "Saint-Saëns, Étude in Chromatic Runs, Op. 111 No. 2",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 111 No. 2",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 9,
+  "source": "Durand, 1899, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-op111-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Étude in Chromatic Major Thirds, Op. 111 No. 5",
+  "title": "Saint-Saëns, Étude in Chromatic Major Thirds, Op. 111 No. 5",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 111 No. 5",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 9,
+  "source": "Durand, 1899, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-op111-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Alla Fuga for the Left Hand, Op. 135 No. 2",
+  "title": "Saint-Saëns, Alla Fuga for the Left Hand, Op. 135 No. 2",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 135 No. 2",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-pour-la-main-gauche-seule-op135-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Élégie for the Left Hand, Op. 135 No. 5",
+  "title": "Saint-Saëns, Élégie for the Left Hand, Op. 135 No. 5",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 135 No. 5",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-pour-la-main-gauche-seule-op135-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Album, Prelude, Op. 72 No. 1",
+  "title": "Saint-Saëns, Album, Prelude, Op. 72 No. 1",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 72 No. 1",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "Durand, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op72-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Album, Valse, Op. 72 No. 4",
+  "title": "Saint-Saëns, Album, Valse, Op. 72 No. 4",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 72 No. 4",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 8,
+  "source": "Durand, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op72-saint-sans-camille"
+ },
+ {
+  "file": "Grieg, Berceuse, Op. 38 No. 1",
+  "title": "Grieg, Berceuse, Op. 38 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 38 No. 1",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op38-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Halling, Op. 38 No. 4",
+  "title": "Grieg, Halling, Op. 38 No. 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 38 No. 4",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op38-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Waltz in E minor, Op. 38 No. 7",
+  "title": "Grieg, Waltz in E minor, Op. 38 No. 7",
+  "composer": "Edvard Grieg",
+  "number": "Op. 38 No. 7",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op38-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Elegiac Melody “Last Spring”, Op. 34 No. 2",
+  "title": "Grieg, Elegiac Melody “Last Spring”, Op. 34 No. 2",
+  "composer": "Edvard Grieg",
+  "number": "Op. 34 No. 2",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-elegiac-melodies-op34-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, No. 5: Dance from Jølster, Op. 17 No. 5",
+  "title": "Grieg, Norwegian Folk Songs and Dances, No. 5: Dance from Jølster, Op. 17 No. 5",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 No. 5",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, No. 12: Solfager and the Snake King, Op. 17 No. 12",
+  "title": "Grieg, Norwegian Folk Songs and Dances, No. 12: Solfager and the Snake King, Op. 17 No. 12",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 No. 12",
+  "category": "Romantic",
+  "key": "",
+  "level": 3,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, No. 15: Last Saturday Evening, Op. 17 No. 15",
+  "title": "Grieg, Norwegian Folk Songs and Dances, No. 15: Last Saturday Evening, Op. 17 No. 15",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 No. 15",
+  "category": "Romantic",
+  "key": "",
+  "level": 3,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, Nos. 20 to 22, Op. 17 Nos. 20 to 22",
+  "title": "Grieg, Norwegian Folk Songs and Dances, Nos. 20 to 22, Op. 17 Nos. 20 to 22",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 Nos. 20 to 22",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, Nos. 2 to 4, Op. 66 Nos. 2 to 4",
+  "title": "Grieg, Norwegian Folk Tunes, Nos. 2 to 4, Op. 66 Nos. 2 to 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 Nos. 2 to 4",
+  "category": "Romantic",
+  "key": "",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, Nos. 7 to 9, Op. 66 Nos. 7 to 9",
+  "title": "Grieg, Norwegian Folk Tunes, Nos. 7 to 9, Op. 66 Nos. 7 to 9",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 Nos. 7 to 9",
+  "category": "Romantic",
+  "key": "",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, No. 13: A Little Grey Man, Op. 66 No. 13",
+  "title": "Grieg, Norwegian Folk Tunes, No. 13: A Little Grey Man, Op. 66 No. 13",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 No. 13",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, No. 17: Lullaby, Op. 66 No. 17",
+  "title": "Grieg, Norwegian Folk Tunes, No. 17: Lullaby, Op. 66 No. 17",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 No. 17",
+  "category": "Romantic",
+  "key": "",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Wild Dance, EG 112",
+  "title": "Grieg, Wild Dance, EG 112",
+  "composer": "Edvard Grieg",
+  "number": "EG 112",
+  "category": "Romantic",
+  "key": "",
+  "level": 7,
+  "source": "Peters, 1908, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-eg-110-112-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Sylph, Op. 62 No. 1",
+  "title": "Grieg, Sylph, Op. 62 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 62 No. 1",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 6,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op62-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Brooklet, Op. 62 No. 4",
+  "title": "Grieg, Brooklet, Op. 62 No. 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 62 No. 4",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 7,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op62-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Resignation, Op. 73 No. 1",
+  "title": "Grieg, Resignation, Op. 73 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 73 No. 1",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 5,
+  "source": "Peters, 1905, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op73-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Popular Air, Op. 73 No. 4",
+  "title": "Grieg, Popular Air, Op. 73 No. 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 73 No. 4",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 5,
+  "source": "Peters, 1905, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op73-grieg-edvard"
+ },
+ {
+  "file": "Grieg, From Early Years, Op. 65 No. 1",
+  "title": "Grieg, From Early Years, Op. 65 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 65 No. 1",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op65-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Salon, Op. 65 No. 4",
+  "title": "Grieg, Salon, Op. 65 No. 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 65 No. 4",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 6,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op65-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Summer’s Eve, Op. 71 No. 2",
+  "title": "Grieg, Summer’s Eve, Op. 71 No. 2",
+  "composer": "Edvard Grieg",
+  "number": "Op. 71 No. 2",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 5,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op71-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Halling (Norwegian Dance), Op. 71 No. 5",
+  "title": "Grieg, Halling (Norwegian Dance), Op. 71 No. 5",
+  "composer": "Edvard Grieg",
+  "number": "Op. 71 No. 5",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op71-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Sailors’ Song, Op. 68 No. 1",
+  "title": "Grieg, Sailors’ Song, Op. 68 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 68 No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 5,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op68-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Evening in the Mountains, Op. 68 No. 4",
+  "title": "Grieg, Evening in the Mountains, Op. 68 No. 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 68 No. 4",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 5,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op68-grieg-edvard"
+ },
+ {
+  "file": "Tchaikovsky, Impromptu, Op. 72 No. 1",
+  "title": "Tchaikovsky, Impromptu, Op. 72 No. 1",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 1",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 7,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Danse caractéristique, Op. 72 No. 4",
+  "title": "Tchaikovsky, Danse caractéristique, Op. 72 No. 4",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 4",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 8,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Polacca de concert, Op. 72 No. 7",
+  "title": "Tchaikovsky, Polacca de concert, Op. 72 No. 7",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 7",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Scherzo-Fantaisie, Op. 72 No. 10",
+  "title": "Tchaikovsky, Scherzo-Fantaisie, Op. 72 No. 10",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 10",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 9,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Écho rustique, Op. 72 No. 13",
+  "title": "Tchaikovsky, Écho rustique, Op. 72 No. 13",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 13",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Valse à cinq temps, Op. 72 No. 16",
+  "title": "Tchaikovsky, Valse à cinq temps, Op. 72 No. 16",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 16",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 7,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Valse de salon, Op. 51 No. 1",
+  "title": "Tchaikovsky, Valse de salon, Op. 51 No. 1",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 51 No. 1",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Rahter, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Natha-Valse, Op. 51 No. 4",
+  "title": "Tchaikovsky, Natha-Valse, Op. 51 No. 4",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 51 No. 4",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 6,
+  "source": "Rahter, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Romance in F minor, Op. 5",
+  "title": "Tchaikovsky, Romance in F minor, Op. 5",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 5",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 6,
+  "source": "Rahter, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op5-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Prelude, Op. 21 No. 1",
+  "title": "Tchaikovsky, Prelude, Op. 21 No. 1",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 21 No. 1",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 7,
+  "source": "Bessel, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op21-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Funeral March, Op. 21 No. 4",
+  "title": "Tchaikovsky, Funeral March, Op. 21 No. 4",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 21 No. 4",
+  "category": "Romantic",
+  "key": "A-flat minor",
+  "level": 7,
+  "source": "Bessel, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op21-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Humoresque, Op. 10 No. 2",
+  "title": "Tchaikovsky, Humoresque, Op. 10 No. 2",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 10 No. 2",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 6,
+  "source": "Art Publication Society, 1918, ed. Leopold Godowsky, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op10-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Balakirev, Mazurka No. 4 in G-flat major",
+  "title": "Balakirev, Mazurka No. 4 in G-flat major",
+  "composer": "Mily Balakirev",
+  "number": "",
+  "category": "Romantic",
+  "key": "G-flat major",
+  "level": 7,
+  "source": "Jurgenson, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no4-balakirev-mily"
+ },
+ {
+  "file": "Lyadov, Arabesque in B-flat major, Op. 4 No. 3",
+  "title": "Lyadov, Arabesque in B-flat major, Op. 4 No. 3",
+  "composer": "Anatoly Lyadov",
+  "number": "Op. 4 No. 3",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Bessel, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op4-lyadov-anatoly"
+ },
+ {
+  "file": "Arensky, Prelude in A minor, Op. 63 No. 1",
+  "title": "Arensky, Prelude in A minor, Op. 63 No. 1",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 1",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Prelude in A-flat major, Op. 63 No. 4",
+  "title": "Arensky, Prelude in A-flat major, Op. 63 No. 4",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 4",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Prelude in E major, Op. 63 No. 7",
+  "title": "Arensky, Prelude in E major, Op. 63 No. 7",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 7",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Prelude in F major, Op. 63 No. 10",
+  "title": "Arensky, Prelude in F major, Op. 63 No. 10",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 10",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Caprice in A minor, Op. 43 No. 1",
+  "title": "Arensky, Caprice in A minor, Op. 43 No. 1",
+  "composer": "Anton Arensky",
+  "number": "Op. 43 No. 1",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 7,
+  "source": "Jurgenson, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-caprices-op43-arensky-anton"
+ },
+ {
+  "file": "Arensky, Caprice in G major, Op. 43 No. 4",
+  "title": "Arensky, Caprice in G major, Op. 43 No. 4",
+  "composer": "Anton Arensky",
+  "number": "Op. 43 No. 4",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 7,
+  "source": "Jurgenson, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-caprices-op43-arensky-anton"
+ },
+ {
+  "file": "Arensky, Esquisse in F major, Op. 24 No. 1",
+  "title": "Arensky, Esquisse in F major, Op. 24 No. 1",
+  "composer": "Anton Arensky",
+  "number": "Op. 24 No. 1",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-esquisses-op24-arensky-anton"
+ },
+ {
+  "file": "Dvořák, Furiant in D major, Op. 42 No. 1",
+  "title": "Dvořák, Furiant in D major, Op. 42 No. 1",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 42 No. 1",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 8,
+  "source": "Bote & Bock, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op42-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Mazurka in C major, Op. 56 No. 2",
+  "title": "Dvořák, Mazurka in C major, Op. 56 No. 2",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 56 No. 2",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 6,
+  "source": "Bote & Bock, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-mazurkas-op56-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Mazurka in F major, Op. 56 No. 5",
+  "title": "Dvořák, Mazurka in F major, Op. 56 No. 5",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 56 No. 5",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 6,
+  "source": "Bote & Bock, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-mazurkas-op56-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Impromptu in G minor, Op. 52 No. 1",
+  "title": "Dvořák, Impromptu in G minor, Op. 52 No. 1",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 52 No. 1",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 7,
+  "source": "Hofmeister, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-op52-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Eclogue in G minor, Op. 52 No. 4",
+  "title": "Dvořák, Eclogue in G minor, Op. 52 No. 4",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 52 No. 4",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 6,
+  "source": "Hofmeister, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-op52-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, In the Old Castle, Op. 85 No. 3",
+  "title": "Dvořák, Poetic Tone Pictures, In the Old Castle, Op. 85 No. 3",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 3",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, Sorrowful Reverie, Op. 85 No. 6",
+  "title": "Dvořák, Poetic Tone Pictures, Sorrowful Reverie, Op. 85 No. 6",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 6",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 7,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, Serenade, Op. 85 No. 9",
+  "title": "Dvořák, Poetic Tone Pictures, Serenade, Op. 85 No. 9",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 9",
+  "category": "Romantic",
+  "key": "",
+  "level": 6,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, At the Hero’s Grave, Op. 85 No. 12",
+  "title": "Dvořák, Poetic Tone Pictures, At the Hero’s Grave, Op. 85 No. 12",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 12",
+  "category": "Romantic",
+  "key": "",
+  "level": 8,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Furiant, Op. 12 No. 2",
+  "title": "Dvořák, Furiant, Op. 12 No. 2",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 12 No. 2",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 7,
+  "source": "Augener, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-and-furiant-op12-dvok-antonn"
+ },
+ {
+  "file": "Albéniz, Cantos de España, Prelude, Op. 232 No. 1",
+  "title": "Albéniz, Cantos de España, Prelude, Op. 232 No. 1",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 232 No. 1",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 8,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-de-espaa-op232-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Cantos de España, Córdoba, Op. 232 No. 4",
+  "title": "Albéniz, Cantos de España, Córdoba, Op. 232 No. 4",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 232 No. 4",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-de-espaa-op232-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Minuet to Sylvia, Op. 92 No. 2",
+  "title": "Albéniz, Characteristic Pieces, Minuet to Sylvia, Op. 92 No. 2",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 2",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 6,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Conchita (Polka), Op. 92 No. 5",
+  "title": "Albéniz, Characteristic Pieces, Conchita (Polka), Op. 92 No. 5",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 5",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 6,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Pavane, Op. 92 No. 8",
+  "title": "Albéniz, Characteristic Pieces, Pavane, Op. 92 No. 8",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 8",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 6,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Staccato, Op. 92 No. 11",
+  "title": "Albéniz, Characteristic Pieces, Staccato, Op. 92 No. 11",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 11",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Six Little Waltzes, Op. 25",
+  "title": "Albéniz, Six Little Waltzes, Op. 25",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 25",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 5,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pequeos-valses-op25-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, The Seasons, Summer, Op. 201 No. 2",
+  "title": "Albéniz, The Seasons, Summer, Op. 201 No. 2",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 201 No. 2",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 5,
+  "source": "Girod, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-saisons-op201-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Espagne: Souvenirs, Asturias, T. 107 No. 2",
+  "title": "Albéniz, Espagne: Souvenirs, Asturias, T. 107 No. 2",
+  "composer": "Isaac Albéniz",
+  "number": "T. 107 No. 2",
+  "category": "Romantic",
+  "key": "",
+  "level": 8,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-souvenirs-albniz-isaac"
+ },
+ {
+  "file": "Granados, Goyescas, El fandango de candil, Op. 11 No. 3",
+  "title": "Granados, Goyescas, El fandango de candil, Op. 11 No. 3",
+  "composer": "Enrique Granados",
+  "number": "Op. 11 No. 3",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-suite-granados-enrique"
+ },
+ {
+  "file": "Granados, Goyescas, Epílogo: Serenata del espectro, Op. 11 No. 6",
+  "title": "Granados, Goyescas, Epílogo: Serenata del espectro, Op. 11 No. 6",
+  "composer": "Enrique Granados",
+  "number": "Op. 11 No. 6",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-suite-granados-enrique"
+ },
+ {
+  "file": "Chabrier, Feuillet d’album",
+  "title": "Chabrier, Feuillet d’album",
+  "composer": "Emmanuel Chabrier",
+  "number": "",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 5,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-dalbum-chabrier-emmanuel"
+ },
+ {
+  "file": "Bizet, Chants du Rhin, Dawn, No. 1",
+  "title": "Bizet, Chants du Rhin, Dawn, No. 1",
+  "composer": "Georges Bizet",
+  "number": "No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-du-rhin-bizet-georges"
+ },
+ {
+  "file": "Bizet, Chants du Rhin, The Gypsy, No. 4",
+  "title": "Bizet, Chants du Rhin, The Gypsy, No. 4",
+  "composer": "Georges Bizet",
+  "number": "No. 4",
+  "category": "Romantic",
+  "key": "",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-du-rhin-bizet-georges"
+ },
+ {
+  "file": "Bizet, Nocturne in D major",
+  "title": "Bizet, Nocturne in D major",
+  "composer": "Georges Bizet",
+  "number": "",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-d-major-bizet-georges"
+ },
+ {
+  "file": "Debussy, Berceuse héroïque, L. 132",
+  "title": "Debussy, Berceuse héroïque, L. 132",
+  "composer": "Claude Debussy",
+  "number": "L. 132",
+  "category": "Modern",
+  "key": "E-flat minor",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-hroque-debussy-claude"
+ },
+ {
+  "file": "Debussy, Masques, L. 105",
+  "title": "Debussy, Masques, L. 105",
+  "composer": "Claude Debussy",
+  "number": "L. 105",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 8,
+  "source": "Durand, 1904, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-debussy-claude"
+ },
+ {
+  "file": "Satie, Sarabande No. 2",
+  "title": "Satie, Sarabande No. 2",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "D-sharp minor",
+  "level": 5,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sarabandes-satie-erik"
+ },
+ {
+  "file": "Satie, Embryons desséchés",
+  "title": "Satie, Embryons desséchés",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-desschs-satie-erik"
+ },
+ {
+  "file": "Satie, Vieux sequins et vieilles cuirasses",
+  "title": "Satie, Vieux sequins et vieilles cuirasses",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sequins-et-vieilles-cuirasses-satie-erik"
+ },
+ {
+  "file": "Scriabin, Impromptu in F-sharp major, Op. 12 No. 1",
+  "title": "Scriabin, Impromptu in F-sharp major, Op. 12 No. 1",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 12 No. 1",
+  "category": "Modern",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "Belaieff, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-impromptus-op12-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Poème in D major, Op. 32 No. 2",
+  "title": "Scriabin, Poème in D major, Op. 32 No. 2",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 32 No. 2",
+  "category": "Modern",
+  "key": "D major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pomes-op32-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Vers la flamme, Op. 72",
+  "title": "Scriabin, Vers la flamme, Op. 72",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 72",
+  "category": "Modern",
+  "key": "",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-la-flamme-op72-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Prelude in A minor, Op. 51 No. 2",
+  "title": "Scriabin, Prelude in A minor, Op. 51 No. 2",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 51 No. 2",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-scriabin-aleksandr"
+ },
+ {
+  "file": "Debussy, Estampes, Pagodes, L. 100 No. 1",
+  "title": "Debussy, Estampes, Pagodes, L. 100 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 100 No. 1",
+  "category": "Modern",
+  "key": "B major",
+  "level": 9,
+  "source": "Durand, 1903, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-debussy-claude"
  }
 ]
