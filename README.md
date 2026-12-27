@@ -1,0 +1,20 @@
+# Play Along: music
+
+Public domain piano scores for the Play Along app, and what two sheet-music readers saw on their pages.
+
+- `pieces.json` lists the pieces, each with its title, composer and source.
+- `scores/` holds one PDF for each piece, named as `file` in the list.
+- `readings/` holds what was read from each page. `read.py` says how.
+
+## Adding music
+
+Add the PDFs and their entries in `pieces.json`, and push. GitHub reads the pages that have no reading yet, on up to 20
+machines at once, and saves the readings here. Pages that failed are in the summary of the run; start the *Read* workflow
+again to retry them.
+
+Only music in the public domain belongs here, and only editions that are too. `source` says why and where from.
+
+## The readers
+
+[homr](https://github.com/adrianob/homr) and [copisteria](https://github.com/adrianob/copisteria), forks of the original
+projects. `setup.sh` installs the versions in use.

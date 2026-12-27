@@ -1,0 +1,75 @@
+# Reads new pages on many machines at once, and saves what was read here. Pages that failed are listed in the summary of
+# the run, and tried again by the next one. Only a push starts it, so a pull request can't.
+name: Read
+on:
+  push:
+    paths: [scores/**, pieces.json, setup.sh, read.py, .github/workflows/read.yml]
+  workflow_dispatch:
+concurrency:
+  group: read-${{ github.ref }}
+permissions:
+  contents: read
+env:
+  UV_PYTHON_INSTALL_DIR: ${{ github.workspace }}/python
+  UV_PYTHON_PREFERENCE: only-managed
+  UV_LINK_MODE: copy
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      parts: ${{ steps.list.outputs.parts }}
+      of: ${{ steps.list.outputs.of }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q "pypdfium2>=4,<6" pillow
+      - id: list
+        run: python read.py list >> "$GITHUB_OUTPUT"
+      # Installed once, for all machines
+      - id: readers
+        if: steps.list.outputs.of != '0'
+        uses: actions/cache/restore@v4
+        with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", lookup-only: true }
+      - if: steps.list.outputs.of != '0' && steps.readers.outputs.cache-hit != 'true'
+        run: pip install -q uv && ./setup.sh --models
+      - if: steps.list.outputs.of != '0' && steps.readers.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}" }
+  read:
+    needs: plan
+    if: needs.plan.outputs.of != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", fail-on-cache-miss: true }
+      - run: pip install -q "pypdfium2>=4,<6" pillow
+      - run: python read.py read ${{ matrix.part }} ${{ needs.plan.outputs.of }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out, if-no-files-found: ignore, retention-days: 7 }
+  save:
+    needs: read
+    if: always() && needs.read.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: part-*, path: readings, merge-multiple: true }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add readings
+          git diff --cached --quiet && { echo "Nothing new was read"; exit 0; }
+          git commit -qm "Read $(git diff --cached --name-only | wc -l) pages"
+          for _ in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; done
+          exit 1

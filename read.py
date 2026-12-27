@@ -1,0 +1,126 @@
+"""Reads the pages that have no reading yet, with homr and copisteria.
+
+    python read.py list              says how many pages are left, and into how many parts to split them
+    python read.py read <part> <of>  reads one part of them into out/
+
+A reading is readings/<piece>/<page>.json.gz: what homr saw and what copisteria saw, both as MusicXML, and null in place
+of the words on the page, which are read elsewhere. null instead of MusicXML means that no music was found.
+A page on which a reader stopped gets no reading, so the next run tries it again.
+"""
+from __future__ import annotations
+
+import gzip
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+OUT = HERE / "out"
+#: Machines that GitHub gives one account at the same time
+MACHINES = 20
+#: Setting up a machine takes about as long as reading a few pages
+PAGES_WORTH_A_MACHINE = 3
+#: Two pages at once, each with half of the four processors
+AT_ONCE = 2
+THREADS = {name: "2" for name in ("HOMR_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")}
+PAGE_TIMEOUT = 1200
+#: GitHub stops a job after 6 hours. What is not begun by then waits for the next run.
+BEGIN_WITHIN = 5 * 3600
+HOMR_FOUND_NOTHING = 2
+# The same as in the app, because the places in a reading are those of this picture
+DPI, MAX_WIDTH, MAX_HEIGHT = 300, 3500, 7000
+
+
+def missing() -> list[tuple[str, int]]:
+    """Piece and page, from 1"""
+    import pypdfium2
+
+    found = []
+    for piece in json.loads((HERE / "pieces.json").read_text()):
+        name = piece["file"]
+        pages = len(pypdfium2.PdfDocument(HERE / "scores" / f"{name}.pdf"))
+        found += [(name, n) for n in range(1, pages + 1) if not (HERE / "readings" / name / f"{n}.json.gz").exists()]
+    return found
+
+
+def draw(name: str, number: int, picture: Path) -> None:
+    import pypdfium2
+
+    page = pypdfium2.PdfDocument(HERE / "scores" / f"{name}.pdf")[number - 1]
+    scale = min(DPI / 72, MAX_WIDTH / page.get_width(), MAX_HEIGHT / page.get_height())
+    page.render(scale=scale).to_pil().convert("RGB").save(picture)
+
+
+def run(command: list, cwd: Path, log: Path, **env: str) -> int:
+    with log.open("w") as out:
+        return subprocess.run([str(c) for c in command], cwd=cwd, env={**os.environ, **THREADS, **env}, stdout=out,
+                              stderr=subprocess.STDOUT, timeout=PAGE_TIMEOUT).returncode
+
+
+def homr(picture: Path, work: Path) -> str | None:
+    copy = work / "homr.png"
+    shutil.copy(picture, copy)
+    code = run([HERE / "homr-env/bin/python", "-m", "homr.main", "--no-title", copy], HERE / "homr", work / "homr.log")
+    if code == HOMR_FOUND_NOTHING:
+        return None
+    if code:
+        raise RuntimeError(f"homr stopped: {(work / 'homr.log').read_text()[-1500:]}")
+    return copy.with_suffix(".musicxml").read_text()
+
+
+def copisteria(picture: Path, work: Path) -> str | None:
+    out = work / "copisteria"
+    code = run([HERE / "copisteria-env/bin/python", "-m", "copisteria.pipeline", picture, "--out", out], HERE / "copisteria",
+               work / "copisteria.log", PYTHONPATH="src")
+    if code:
+        raise RuntimeError(f"copisteria stopped: {(work / 'copisteria.log').read_text()[-1500:]}")
+    found = next(out.glob("*.musicxml"), None)
+    return found.read_text() if found else None
+
+
+def read(page: tuple[str, int]) -> str | None:
+    """Gives what went wrong, if anything"""
+    name, number = page
+    started = time.monotonic()
+    try:
+        with tempfile.TemporaryDirectory() as here, ThreadPoolExecutor(2) as together:
+            work = Path(here)
+            picture = work / "page.png"
+            draw(name, number, picture)
+            both = [together.submit(reader, picture, work) for reader in (homr, copisteria)]
+            reading = [*(b.result() for b in both), None]
+        saved = OUT / name / f"{number}.json.gz"
+        saved.parent.mkdir(parents=True, exist_ok=True)
+        saved.write_bytes(gzip.compress(json.dumps(reading).encode(), mtime=0))
+        print(f"{name}, page {number}: {time.monotonic() - started:.0f} s", flush=True)
+        return None
+    except Exception as e:  # one bad page must not stop the others
+        print(f"{name}, page {number}: {e}", flush=True)
+        return f"{name}, page {number}"
+
+
+def main() -> int:
+    pages = missing()
+    if sys.argv[1] == "list":
+        parts = min(MACHINES, -(-len(pages) // PAGES_WORTH_A_MACHINE))
+        print(f"parts={json.dumps(list(range(parts)))}", f"of={parts}", sep="\n")
+        print(f"{len(pages)} pages to read on {parts} machines", file=sys.stderr)
+        return 0
+    part, of = int(sys.argv[2]), int(sys.argv[3])
+    until = time.monotonic() + BEGIN_WITHIN
+    with ThreadPoolExecutor(AT_ONCE) as together:
+        wrong = [w for w in together.map(lambda p: read(p) if time.monotonic() < until else None, pages[part::of]) if w]
+    if wrong and "GITHUB_STEP_SUMMARY" in os.environ:
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+            print("Not read:", *(f"- {w}" for w in wrong), sep="\n", file=summary)
+    return 1 if wrong else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
