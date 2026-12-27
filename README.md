@@ -6,6 +6,9 @@ Public domain piano scores for the Play Along app, and what two sheet-music read
   Levels go from 1 (first pieces) to 9 (concert pieces) and are our own estimate. The PDFs carry the same details.
 - `scores/` holds one PDF for each piece, named as `file` in the list.
 - `readings/` holds what was read from each page. `read.py` says how.
+- `notes/` holds the exact notes of pieces that were typeset from a file, taken from that file: `.jsonl.gz` is what
+  LilyPond hears in the Mutopia Project's sources, `.mxl` is the MusicXML of a score shared on MuseScore. The app corrects
+  the readings with them.
 
 ## Adding music
 
