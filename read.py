@@ -16,6 +16,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -47,6 +48,10 @@ def missing() -> list[tuple[str, int]]:
         pages = len(pypdfium2.PdfDocument(HERE / "scores" / f"{name}.pdf"))
         found += [(name, n) for n in range(1, pages + 1) if not (HERE / "readings" / name / f"{n}.json.gz").exists()]
     return found
+
+
+#: The PDF library crashes when two threads use it at once
+DRAWING = threading.Lock()
 
 
 def draw(name: str, number: int, picture: Path) -> None:
@@ -92,7 +97,8 @@ def read(page: tuple[str, int]) -> str | None:
         with tempfile.TemporaryDirectory() as here, ThreadPoolExecutor(2) as together:
             work = Path(here)
             picture = work / "page.png"
-            draw(name, number, picture)
+            with DRAWING:
+                draw(name, number, picture)
             both = [together.submit(reader, picture, work) for reader in (homr, copisteria)]
             reading = [*(b.result() for b in both), None]
         saved = OUT / name / f"{number}.json.gz"
