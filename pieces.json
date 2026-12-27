@@ -4918,5 +4918,3055 @@
   "key": "F-sharp minor",
   "level": 8,
   "source": "Durand, 1903, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-debussy-claude"
+ },
+ {
+  "file": "Bach, Prelude in C minor, BWV 999",
+  "title": "Bach, Prelude in C minor, BWV 999",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 999",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4526"
+ },
+ {
+  "file": "Bach, Little Prelude in C minor, BWV 934",
+  "title": "Bach, Little Prelude in C minor, BWV 934",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 934",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/541001"
+ },
+ {
+  "file": "Bach, Little Prelude in C major, BWV 933",
+  "title": "Bach, Little Prelude in C major, BWV 933",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 933",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6356226"
+ },
+ {
+  "file": "Bach, Minuet in G minor, BWV 842",
+  "title": "Bach, Minuet in G minor, BWV 842",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 842",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/29850"
+ },
+ {
+  "file": "Bach, Capriccio on the Departure of a Beloved Brother, BWV 992",
+  "title": "Bach, Capriccio on the Departure of a Beloved Brother, BWV 992",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 992",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4150561"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude and Fugue No. 23 in B major, BWV 868",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude and Fugue No. 23 in B major, BWV 868",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 868",
+  "category": "Baroque",
+  "key": "B major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/719521"
+ },
+ {
+  "file": "Bach, French Suite No. 3, Sarabande, BWV 814",
+  "title": "Bach, French Suite No. 3, Sarabande, BWV 814",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 814",
+  "category": "Baroque",
+  "key": "B minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5938339"
+ },
+ {
+  "file": "Scarlatti, Sonata in B minor, K. 27",
+  "title": "Scarlatti, Sonata in B minor, K. 27",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 27",
+  "category": "Baroque",
+  "key": "B minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2180221"
+ },
+ {
+  "file": "Scarlatti, Sonata in A major, K. 208",
+  "title": "Scarlatti, Sonata in A major, K. 208",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 208",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5894834"
+ },
+ {
+  "file": "Scarlatti, Sonata in D minor, K. 138",
+  "title": "Scarlatti, Sonata in D minor, K. 138",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 138",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5123126"
+ },
+ {
+  "file": "Handel, Suite No. 7 in G minor, Passacaille, HWV 432",
+  "title": "Handel, Suite No. 7 in G minor, Passacaille, HWV 432",
+  "composer": "George Frideric Handel",
+  "number": "HWV 432",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5912365"
+ },
+ {
+  "file": "Rameau, Premier livre de pièces de clavecin, No. 1",
+  "title": "Rameau, Premier livre de pièces de clavecin, No. 1",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5628851"
+ },
+ {
+  "file": "Rameau, Les niais de Sologne",
+  "title": "Rameau, Les niais de Sologne",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5955135"
+ },
+ {
+  "file": "Daquin, Le coucou",
+  "title": "Daquin, Le coucou",
+  "composer": "Louis-Claude Daquin",
+  "number": "",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/62104"
+ },
+ {
+  "file": "Haydn, Sonata in G major, Hob. XVI:8",
+  "title": "Haydn, Sonata in G major, Hob. XVI:8",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:8",
+  "category": "Classical",
+  "key": "G major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4867936"
+ },
+ {
+  "file": "Mozart, Sonata No. 16 in C major “Sonata facile”, first movement, K. 545",
+  "title": "Mozart, Sonata No. 16 in C major “Sonata facile”, first movement, K. 545",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 545",
+  "category": "Classical",
+  "key": "C major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/539"
+ },
+ {
+  "file": "Mozart, Sonata No. 8 in A minor, first movement, K. 310",
+  "title": "Mozart, Sonata No. 8 in A minor, first movement, K. 310",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 310",
+  "category": "Classical",
+  "key": "A minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5979450"
+ },
+ {
+  "file": "Mozart, Sonata No. 17 in B-flat major, first movement, K. 570",
+  "title": "Mozart, Sonata No. 17 in B-flat major, first movement, K. 570",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 570",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6110797"
+ },
+ {
+  "file": "Mozart, Sonata No. 18 in D major, first movement, K. 576",
+  "title": "Mozart, Sonata No. 18 in D major, first movement, K. 576",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 576",
+  "category": "Classical",
+  "key": "D major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911438"
+ },
+ {
+  "file": "Mozart, Sonata No. 18 in D major, second movement, K. 576",
+  "title": "Mozart, Sonata No. 18 in D major, second movement, K. 576",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 576",
+  "category": "Classical",
+  "key": "A major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911448"
+ },
+ {
+  "file": "Mozart, Sonata No. 18 in D major, third movement, K. 576",
+  "title": "Mozart, Sonata No. 18 in D major, third movement, K. 576",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 576",
+  "category": "Classical",
+  "key": "D major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911457"
+ },
+ {
+  "file": "Mozart, Sonata No. 10 in C major, third movement, K. 330",
+  "title": "Mozart, Sonata No. 10 in C major, third movement, K. 330",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 330",
+  "category": "Classical",
+  "key": "C major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6320864"
+ },
+ {
+  "file": "Mozart, Six Variations in F major, K. 54",
+  "title": "Mozart, Six Variations in F major, K. 54",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 54",
+  "category": "Classical",
+  "key": "F major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3605111"
+ },
+ {
+  "file": "Mozart, Minuet and Trio in G major, K. 1",
+  "title": "Mozart, Minuet and Trio in G major, K. 1",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 1",
+  "category": "Classical",
+  "key": "G major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/309121"
+ },
+ {
+  "file": "Mozart, Minuet in G major, K. 1e",
+  "title": "Mozart, Minuet in G major, K. 1e",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 1e",
+  "category": "Classical",
+  "key": "G major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5847376"
+ },
+ {
+  "file": "Mozart, Minuet in C major, K. 1f",
+  "title": "Mozart, Minuet in C major, K. 1f",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 1f",
+  "category": "Classical",
+  "key": "C major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5930179"
+ },
+ {
+  "file": "Mozart, Allegro in B-flat major, K. 3",
+  "title": "Mozart, Allegro in B-flat major, K. 3",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 3",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5930203"
+ },
+ {
+  "file": "Beethoven, Sonata No. 14 in C-sharp minor “Moonlight”, first movement, Op. 27 No. 2",
+  "title": "Beethoven, Sonata No. 14 in C-sharp minor “Moonlight”, first movement, Op. 27 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 27 No. 2",
+  "category": "Classical",
+  "key": "C-sharp minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5300478"
+ },
+ {
+  "file": "Beethoven, Sonata No. 14 in C-sharp minor “Moonlight”, third movement, Op. 27 No. 2",
+  "title": "Beethoven, Sonata No. 14 in C-sharp minor “Moonlight”, third movement, Op. 27 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 27 No. 2",
+  "category": "Classical",
+  "key": "C-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1864481"
+ },
+ {
+  "file": "Beethoven, Sonatina in F major, Anh. 5 No. 2",
+  "title": "Beethoven, Sonatina in F major, Anh. 5 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Anh. 5 No. 2",
+  "category": "Classical",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1635126"
+ },
+ {
+  "file": "Beethoven, Sonatina in G major, first movement, Anh. 5 No. 1",
+  "title": "Beethoven, Sonatina in G major, first movement, Anh. 5 No. 1",
+  "composer": "Ludwig van Beethoven",
+  "number": "Anh. 5 No. 1",
+  "category": "Classical",
+  "key": "G major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5907036"
+ },
+ {
+  "file": "Hummel, Scherzo in A major",
+  "title": "Hummel, Scherzo in A major",
+  "composer": "Johann Nepomuk Hummel",
+  "number": "",
+  "category": "Classical",
+  "key": "A major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5394838"
+ },
+ {
+  "file": "Field, Nocturne No. 10 in E minor, H. 46",
+  "title": "Field, Nocturne No. 10 in E minor, H. 46",
+  "composer": "John Field",
+  "number": "H. 46",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5691777"
+ },
+ {
+  "file": "Field, Nocturne No. 11 in E-flat major, H. 56",
+  "title": "Field, Nocturne No. 11 in E-flat major, H. 56",
+  "composer": "John Field",
+  "number": "H. 56",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5899996"
+ },
+ {
+  "file": "Schubert, Valse noble No. 9, D 969 No. 9",
+  "title": "Schubert, Valse noble No. 9, D 969 No. 9",
+  "composer": "Franz Schubert",
+  "number": "D 969 No. 9",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2941086"
+ },
+ {
+  "file": "Mendelssohn, Song without Words in E major “Sweet Remembrance”, Op. 19 No. 1",
+  "title": "Mendelssohn, Song without Words in E major “Sweet Remembrance”, Op. 19 No. 1",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 19 No. 1",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4889297"
+ },
+ {
+  "file": "Mendelssohn, Song without Words in E-flat major, Op. 30 No. 1",
+  "title": "Mendelssohn, Song without Words in E-flat major, Op. 30 No. 1",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 30 No. 1",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911734"
+ },
+ {
+  "file": "Chopin, Ballade No. 1 in G minor, Op. 23",
+  "title": "Chopin, Ballade No. 1 in G minor, Op. 23",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 23",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2182146"
+ },
+ {
+  "file": "Chopin, Ballade No. 2 in F major, Op. 38",
+  "title": "Chopin, Ballade No. 2 in F major, Op. 38",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 38",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1115241"
+ },
+ {
+  "file": "Chopin, Nocturne in D-flat major, Op. 27 No. 2",
+  "title": "Chopin, Nocturne in D-flat major, Op. 27 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 27 No. 2",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4910730"
+ },
+ {
+  "file": "Chopin, Nocturne in F-sharp major, Op. 15 No. 2",
+  "title": "Chopin, Nocturne in F-sharp major, Op. 15 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 15 No. 2",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6047021"
+ },
+ {
+  "file": "Chopin, Nocturne in C minor, Op. 48 No. 1",
+  "title": "Chopin, Nocturne in C minor, Op. 48 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 48 No. 1",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6224476"
+ },
+ {
+  "file": "Chopin, Nocturne in E-flat major, Op. 55 No. 2",
+  "title": "Chopin, Nocturne in E-flat major, Op. 55 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 55 No. 2",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3627886"
+ },
+ {
+  "file": "Chopin, Nocturne in C-sharp minor, B. 49",
+  "title": "Chopin, Nocturne in C-sharp minor, B. 49",
+  "composer": "Frédéric Chopin",
+  "number": "B. 49",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5615774"
+ },
+ {
+  "file": "Chopin, Waltz in C-sharp minor, Op. 64 No. 2",
+  "title": "Chopin, Waltz in C-sharp minor, Op. 64 No. 2",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 64 No. 2",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6110150"
+ },
+ {
+  "file": "Chopin, Étude in E major, Op. 10 No. 3",
+  "title": "Chopin, Étude in E major, Op. 10 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 3",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6075555"
+ },
+ {
+  "file": "Chopin, Étude in C-sharp minor, Op. 10 No. 4",
+  "title": "Chopin, Étude in C-sharp minor, Op. 10 No. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 4",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5820504"
+ },
+ {
+  "file": "Chopin, Étude in A-flat major, Op. 10 No. 10",
+  "title": "Chopin, Étude in A-flat major, Op. 10 No. 10",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 10",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6173953"
+ },
+ {
+  "file": "Chopin, Étude in F major, Op. 25 No. 3",
+  "title": "Chopin, Étude in F major, Op. 25 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 3",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6071170"
+ },
+ {
+  "file": "Chopin, Étude in E minor “Wrong Note”, Op. 25 No. 5",
+  "title": "Chopin, Étude in E minor “Wrong Note”, Op. 25 No. 5",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 5",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5801576"
+ },
+ {
+  "file": "Chopin, Étude in G-sharp minor “Thirds”, Op. 25 No. 6",
+  "title": "Chopin, Étude in G-sharp minor “Thirds”, Op. 25 No. 6",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 6",
+  "category": "Romantic",
+  "key": "G-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6036358"
+ },
+ {
+  "file": "Chopin, Étude in C-sharp minor, Op. 25 No. 7",
+  "title": "Chopin, Étude in C-sharp minor, Op. 25 No. 7",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 7",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5464432"
+ },
+ {
+  "file": "Chopin, Étude in C minor “Ocean”, Op. 25 No. 12",
+  "title": "Chopin, Étude in C minor “Ocean”, Op. 25 No. 12",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 25 No. 12",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3884596"
+ },
+ {
+  "file": "Chopin, Prelude in C major, Op. 28 No. 1",
+  "title": "Chopin, Prelude in C major, Op. 28 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 1",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/865356"
+ },
+ {
+  "file": "Chopin, Prelude in G-sharp minor, Op. 28 No. 12",
+  "title": "Chopin, Prelude in G-sharp minor, Op. 28 No. 12",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 12",
+  "category": "Romantic",
+  "key": "G-sharp minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6272693"
+ },
+ {
+  "file": "Chopin, Prelude in E-flat major, Op. 28 No. 19",
+  "title": "Chopin, Prelude in E-flat major, Op. 28 No. 19",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 19",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6278519"
+ },
+ {
+  "file": "Chopin, Scherzo No. 4 in E major, Op. 54",
+  "title": "Chopin, Scherzo No. 4 in E major, Op. 54",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 54",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4518566"
+ },
+ {
+  "file": "Chopin, Polonaise in C-sharp minor, Op. 26 No. 1",
+  "title": "Chopin, Polonaise in C-sharp minor, Op. 26 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 26 No. 1",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3783671"
+ },
+ {
+  "file": "Chopin, Polonaise in A-flat major “Heroic”, Op. 53",
+  "title": "Chopin, Polonaise in A-flat major “Heroic”, Op. 53",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 53",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3904716"
+ },
+ {
+  "file": "Chopin, Mazurka in B minor, Op. 33 No. 4",
+  "title": "Chopin, Mazurka in B minor, Op. 33 No. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 33 No. 4",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4894057"
+ },
+ {
+  "file": "Chopin, Mazurka in C minor, Op. 30 No. 1",
+  "title": "Chopin, Mazurka in C minor, Op. 30 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 30 No. 1",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6200435"
+ },
+ {
+  "file": "Chopin, Fugue in A minor, B. 144",
+  "title": "Chopin, Fugue in A minor, B. 144",
+  "composer": "Frédéric Chopin",
+  "number": "B. 144",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3201791"
+ },
+ {
+  "file": "Schumann, Album for the Young, Hunting Song, Op. 68 No. 7",
+  "title": "Schumann, Album for the Young, Hunting Song, Op. 68 No. 7",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 7",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911122"
+ },
+ {
+  "file": "Schumann, Album for the Young, The Merry Peasant, Op. 68 No. 10",
+  "title": "Schumann, Album for the Young, The Merry Peasant, Op. 68 No. 10",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 10",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5860770"
+ },
+ {
+  "file": "Schumann, Album for the Young, Sicilienne, Op. 68 No. 11",
+  "title": "Schumann, Album for the Young, Sicilienne, Op. 68 No. 11",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 11",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5930799"
+ },
+ {
+  "file": "Schumann, Album for the Young, May, Sweet May, Op. 68 No. 13",
+  "title": "Schumann, Album for the Young, May, Sweet May, Op. 68 No. 13",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 13",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5935743"
+ },
+ {
+  "file": "Schumann, Album for the Young, Little Study, Op. 68 No. 14",
+  "title": "Schumann, Album for the Young, Little Study, Op. 68 No. 14",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 14",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5940010"
+ },
+ {
+  "file": "Schumann, Album for the Young, Little Morning Wanderer, Op. 68 No. 17",
+  "title": "Schumann, Album for the Young, Little Morning Wanderer, Op. 68 No. 17",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 17",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5953762"
+ },
+ {
+  "file": "Schumann, Album for the Young, The Reaper’s Song, Op. 68 No. 18",
+  "title": "Schumann, Album for the Young, The Reaper’s Song, Op. 68 No. 18",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 18",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5962047"
+ },
+ {
+  "file": "Schumann, Album for the Young, Little Romance, Op. 68 No. 19",
+  "title": "Schumann, Album for the Young, Little Romance, Op. 68 No. 19",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 19",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5971576"
+ },
+ {
+  "file": "Schumann, Album for the Young, Mignon, Op. 68 No. 35",
+  "title": "Schumann, Album for the Young, Mignon, Op. 68 No. 35",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 35",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5842187"
+ },
+ {
+  "file": "Schumann, Slumber Song, Op. 124 No. 16",
+  "title": "Schumann, Slumber Song, Op. 124 No. 16",
+  "composer": "Robert Schumann",
+  "number": "Op. 124 No. 16",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6065101"
+ },
+ {
+  "file": "Schumann, Étude after Paganini’s Caprice No. 13, Op. 3 No. 4",
+  "title": "Schumann, Étude after Paganini’s Caprice No. 13, Op. 3 No. 4",
+  "composer": "Robert Schumann",
+  "number": "Op. 3 No. 4",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5617426"
+ },
+ {
+  "file": "Schumann, Concert Étude after Paganini’s Caprice No. 6, Op. 10 No. 2",
+  "title": "Schumann, Concert Étude after Paganini’s Caprice No. 6, Op. 10 No. 2",
+  "composer": "Robert Schumann",
+  "number": "Op. 10 No. 2",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5657316"
+ },
+ {
+  "file": "Schumann, Concert Étude after Paganini’s Caprice No. 3, Op. 10 No. 6",
+  "title": "Schumann, Concert Étude after Paganini’s Caprice No. 3, Op. 10 No. 6",
+  "composer": "Robert Schumann",
+  "number": "Op. 10 No. 6",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5693333"
+ },
+ {
+  "file": "Brahms, Rhapsody in B minor, Op. 79 No. 1",
+  "title": "Brahms, Rhapsody in B minor, Op. 79 No. 1",
+  "composer": "Johannes Brahms",
+  "number": "Op. 79 No. 1",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5555406"
+ },
+ {
+  "file": "Brahms, Ballade in D minor “Edward”, Op. 10 No. 1",
+  "title": "Brahms, Ballade in D minor “Edward”, Op. 10 No. 1",
+  "composer": "Johannes Brahms",
+  "number": "Op. 10 No. 1",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6348501"
+ },
+ {
+  "file": "Brahms, Ballade in B minor (Intermezzo), Op. 10 No. 3",
+  "title": "Brahms, Ballade in B minor (Intermezzo), Op. 10 No. 3",
+  "composer": "Johannes Brahms",
+  "number": "Op. 10 No. 3",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6351390"
+ },
+ {
+  "file": "Brahms, Intermezzo in B-flat major, Op. 76 No. 4",
+  "title": "Brahms, Intermezzo in B-flat major, Op. 76 No. 4",
+  "composer": "Johannes Brahms",
+  "number": "Op. 76 No. 4",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6108828"
+ },
+ {
+  "file": "Brahms, 51 Exercises, No. 2a, WoO 6 No. 2a",
+  "title": "Brahms, 51 Exercises, No. 2a, WoO 6 No. 2a",
+  "composer": "Johannes Brahms",
+  "number": "WoO 6 No. 2a",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/59991"
+ },
+ {
+  "file": "Liszt, Liebestraum No. 3 in A-flat major, S. 541 No. 3",
+  "title": "Liszt, Liebestraum No. 3 in A-flat major, S. 541 No. 3",
+  "composer": "Franz Liszt",
+  "number": "S. 541 No. 3",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6282292"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 4 “Mazeppa”, S. 139 No. 4",
+  "title": "Liszt, Transcendental Étude No. 4 “Mazeppa”, S. 139 No. 4",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 4",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2221471"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 6 “Vision”, S. 139 No. 6",
+  "title": "Liszt, Transcendental Étude No. 6 “Vision”, S. 139 No. 6",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 6",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2253141"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 8 “Wilde Jagd”, S. 139 No. 8",
+  "title": "Liszt, Transcendental Étude No. 8 “Wilde Jagd”, S. 139 No. 8",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 8",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6338294"
+ },
+ {
+  "file": "Liszt, Transcendental Étude No. 10 “Appassionata”, S. 139 No. 10",
+  "title": "Liszt, Transcendental Étude No. 10 “Appassionata”, S. 139 No. 10",
+  "composer": "Franz Liszt",
+  "number": "S. 139 No. 10",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6345138"
+ },
+ {
+  "file": "Liszt, Paganini Étude No. 3 “La campanella”, S. 141 No. 3",
+  "title": "Liszt, Paganini Étude No. 3 “La campanella”, S. 141 No. 3",
+  "composer": "Franz Liszt",
+  "number": "S. 141 No. 3",
+  "category": "Romantic",
+  "key": "G-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6225893"
+ },
+ {
+  "file": "Liszt, Paganini Étude No. 6, S. 141 No. 6",
+  "title": "Liszt, Paganini Étude No. 6, S. 141 No. 6",
+  "composer": "Franz Liszt",
+  "number": "S. 141 No. 6",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5849889"
+ },
+ {
+  "file": "Liszt, Waldesrauschen, S. 145 No. 1",
+  "title": "Liszt, Waldesrauschen, S. 145 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 145 No. 1",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2495501"
+ },
+ {
+  "file": "Liszt, Harmonies poétiques et religieuses, Bénédiction de Dieu dans la solitude, S. 173 No. 3",
+  "title": "Liszt, Harmonies poétiques et religieuses, Bénédiction de Dieu dans la solitude, S. 173 No. 3",
+  "composer": "Franz Liszt",
+  "number": "S. 173 No. 3",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5161051"
+ },
+ {
+  "file": "Liszt, Venezia e Napoli, Gondoliera, S. 162 No. 1",
+  "title": "Liszt, Venezia e Napoli, Gondoliera, S. 162 No. 1",
+  "composer": "Franz Liszt",
+  "number": "S. 162 No. 1",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5688119"
+ },
+ {
+  "file": "Grieg, Arietta, Op. 12 No. 1",
+  "title": "Grieg, Arietta, Op. 12 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 12 No. 1",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5595942"
+ },
+ {
+  "file": "Grieg, Folk Melody, Op. 12 No. 5",
+  "title": "Grieg, Folk Melody, Op. 12 No. 5",
+  "composer": "Edvard Grieg",
+  "number": "Op. 12 No. 5",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5852102"
+ },
+ {
+  "file": "Tchaikovsky, Children’s Album, Waltz, Op. 39 No. 8",
+  "title": "Tchaikovsky, Children’s Album, Waltz, Op. 39 No. 8",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 39 No. 8",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/912266"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, October: Autumn Song, Op. 37a No. 10",
+  "title": "Tchaikovsky, The Seasons, October: Autumn Song, Op. 37a No. 10",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 10",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5333841"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, December: Christmas, Op. 37a No. 12",
+  "title": "Tchaikovsky, The Seasons, December: Christmas, Op. 37a No. 12",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 12",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1518501"
+ },
+ {
+  "file": "Mussorgsky, Pictures at an Exhibition (complete)",
+  "title": "Mussorgsky, Pictures at an Exhibition (complete)",
+  "composer": "Modest Mussorgsky",
+  "number": "",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5952494"
+ },
+ {
+  "file": "Fauré, Nocturne No. 6 in D-flat major, Op. 63",
+  "title": "Fauré, Nocturne No. 6 in D-flat major, Op. 63",
+  "composer": "Gabriel Fauré",
+  "number": "Op. 63",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5994603"
+ },
+ {
+  "file": "Gottschalk, Battle Cry of Freedom, Op. 55",
+  "title": "Gottschalk, Battle Cry of Freedom, Op. 55",
+  "composer": "Louis Moreau Gottschalk",
+  "number": "Op. 55",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5413794"
+ },
+ {
+  "file": "Alkan, Prelude No. 24 “Étude de vélocité”, Op. 31 No. 24",
+  "title": "Alkan, Prelude No. 24 “Étude de vélocité”, Op. 31 No. 24",
+  "composer": "Charles-Valentin Alkan",
+  "number": "Op. 31 No. 24",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 8,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2558661"
+ },
+ {
+  "file": "Albéniz, Iberia, Triana, T. 105 No. 6",
+  "title": "Albéniz, Iberia, Triana, T. 105 No. 6",
+  "composer": "Isaac Albéniz",
+  "number": "T. 105 No. 6",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5817955"
+ },
+ {
+  "file": "Albéniz, Iberia, Lavapiés, T. 105 No. 9",
+  "title": "Albéniz, Iberia, Lavapiés, T. 105 No. 9",
+  "composer": "Isaac Albéniz",
+  "number": "T. 105 No. 9",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5659982"
+ },
+ {
+  "file": "MacDowell, To a Wild Rose, Op. 51 No. 1",
+  "title": "MacDowell, To a Wild Rose, Op. 51 No. 1",
+  "composer": "Edward MacDowell",
+  "number": "Op. 51 No. 1",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5876486"
+ },
+ {
+  "file": "MacDowell, A Deserted Farm, Op. 51 No. 8",
+  "title": "MacDowell, A Deserted Farm, Op. 51 No. 8",
+  "composer": "Edward MacDowell",
+  "number": "Op. 51 No. 8",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/881876"
+ },
+ {
+  "file": "Joplin, Stoptime Rag",
+  "title": "Joplin, Stoptime Rag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "C major",
+  "level": 6,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/69479"
+ },
+ {
+  "file": "Joplin, Weeping Willow",
+  "title": "Joplin, Weeping Willow",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "G major",
+  "level": 6,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/172019"
+ },
+ {
+  "file": "Satie, Gnossienne No. 3",
+  "title": "Satie, Gnossienne No. 3",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/3138556"
+ },
+ {
+  "file": "Satie, Four Ogives",
+  "title": "Satie, Four Ogives",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4245351"
+ },
+ {
+  "file": "Debussy, Rêverie, L. 68",
+  "title": "Debussy, Rêverie, L. 68",
+  "composer": "Claude Debussy",
+  "number": "L. 68",
+  "category": "Modern",
+  "key": "F major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2749626"
+ },
+ {
+  "file": "Debussy, Children’s Corner, Jimbo’s Lullaby, L. 113 No. 2",
+  "title": "Debussy, Children’s Corner, Jimbo’s Lullaby, L. 113 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 113 No. 2",
+  "category": "Modern",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/29546"
+ },
+ {
+  "file": "Debussy, Children’s Corner, The Little Shepherd, L. 113 No. 5",
+  "title": "Debussy, Children’s Corner, The Little Shepherd, L. 113 No. 5",
+  "composer": "Claude Debussy",
+  "number": "L. 113 No. 5",
+  "category": "Modern",
+  "key": "A major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/29517"
+ },
+ {
+  "file": "Debussy, Ballade, L. 70",
+  "title": "Debussy, Ballade, L. 70",
+  "composer": "Claude Debussy",
+  "number": "L. 70",
+  "category": "Modern",
+  "key": "F major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5825949"
+ },
+ {
+  "file": "Debussy, Pour le piano, Sarabande, L. 95 No. 2",
+  "title": "Debussy, Pour le piano, Sarabande, L. 95 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 95 No. 2",
+  "category": "Modern",
+  "key": "C-sharp minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5451653"
+ },
+ {
+  "file": "Debussy, Préludes I, Danseuses de Delphes, L. 117 No. 1",
+  "title": "Debussy, Préludes I, Danseuses de Delphes, L. 117 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 1",
+  "category": "Modern",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/101607"
+ },
+ {
+  "file": "Debussy, Préludes I, Voiles, L. 117 No. 2",
+  "title": "Debussy, Préludes I, Voiles, L. 117 No. 2",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 2",
+  "category": "Modern",
+  "key": "",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/113076"
+ },
+ {
+  "file": "Debussy, Préludes I, Les collines d’Anacapri, L. 117 No. 5",
+  "title": "Debussy, Préludes I, Les collines d’Anacapri, L. 117 No. 5",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 5",
+  "category": "Modern",
+  "key": "B major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6078729"
+ },
+ {
+  "file": "Debussy, Préludes I, Des pas sur la neige, L. 117 No. 6",
+  "title": "Debussy, Préludes I, Des pas sur la neige, L. 117 No. 6",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 6",
+  "category": "Modern",
+  "key": "D minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/86941"
+ },
+ {
+  "file": "Debussy, Préludes I, La fille aux cheveux de lin, L. 117 No. 8",
+  "title": "Debussy, Préludes I, La fille aux cheveux de lin, L. 117 No. 8",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 8",
+  "category": "Modern",
+  "key": "G-flat major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5125937"
+ },
+ {
+  "file": "Debussy, Préludes I, Minstrels, L. 117 No. 12",
+  "title": "Debussy, Préludes I, Minstrels, L. 117 No. 12",
+  "composer": "Claude Debussy",
+  "number": "L. 117 No. 12",
+  "category": "Modern",
+  "key": "G major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/86943"
+ },
+ {
+  "file": "Debussy, Préludes II, Brouillards, L. 123 No. 1",
+  "title": "Debussy, Préludes II, Brouillards, L. 123 No. 1",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 1",
+  "category": "Modern",
+  "key": "",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6197179"
+ },
+ {
+  "file": "Debussy, Préludes II, Les fées sont d’exquises danseuses, L. 123 No. 4",
+  "title": "Debussy, Préludes II, Les fées sont d’exquises danseuses, L. 123 No. 4",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 4",
+  "category": "Modern",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6189705"
+ },
+ {
+  "file": "Debussy, Préludes II, General Lavine – eccentric, L. 123 No. 6",
+  "title": "Debussy, Préludes II, General Lavine – eccentric, L. 123 No. 6",
+  "composer": "Claude Debussy",
+  "number": "L. 123 No. 6",
+  "category": "Modern",
+  "key": "F major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6186267"
+ },
+ {
+  "file": "Ravel, Pavane pour une infante défunte, M. 19",
+  "title": "Ravel, Pavane pour une infante défunte, M. 19",
+  "composer": "Maurice Ravel",
+  "number": "M. 19",
+  "category": "Modern",
+  "key": "G major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4810274"
+ },
+ {
+  "file": "Ravel, La valse, for piano, M. 72",
+  "title": "Ravel, La valse, for piano, M. 72",
+  "composer": "Maurice Ravel",
+  "number": "M. 72",
+  "category": "Modern",
+  "key": "D major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/768926"
+ },
+ {
+  "file": "Ravel, À la manière de Chabrier, M. 63 No. 2",
+  "title": "Ravel, À la manière de Chabrier, M. 63 No. 2",
+  "composer": "Maurice Ravel",
+  "number": "M. 63 No. 2",
+  "category": "Modern",
+  "key": "C major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5120194"
+ },
+ {
+  "file": "Scriabin, Étude in C-sharp minor, Op. 42 No. 5",
+  "title": "Scriabin, Étude in C-sharp minor, Op. 42 No. 5",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 42 No. 5",
+  "category": "Modern",
+  "key": "C-sharp minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6328186"
+ },
+ {
+  "file": "Scriabin, Sonata No. 4 in F-sharp major, first movement, Op. 30",
+  "title": "Scriabin, Sonata No. 4 in F-sharp major, first movement, Op. 30",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 30",
+  "category": "Modern",
+  "key": "F-sharp major",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6310352"
+ },
+ {
+  "file": "Scriabin, Prelude in E-flat minor, Op. 16 No. 4",
+  "title": "Scriabin, Prelude in E-flat minor, Op. 16 No. 4",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 16 No. 4",
+  "category": "Modern",
+  "key": "E-flat minor",
+  "level": 4,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/1085331"
+ },
+ {
+  "file": "Rachmaninoff, Prelude in C-sharp minor, Op. 3 No. 2",
+  "title": "Rachmaninoff, Prelude in C-sharp minor, Op. 3 No. 2",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 3 No. 2",
+  "category": "Modern",
+  "key": "C-sharp minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6177451"
+ },
+ {
+  "file": "Rachmaninoff, Prelude in D major, Op. 23 No. 4",
+  "title": "Rachmaninoff, Prelude in D major, Op. 23 No. 4",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 23 No. 4",
+  "category": "Modern",
+  "key": "D major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6279104"
+ },
+ {
+  "file": "Rachmaninoff, Prelude in E-flat major, Op. 23 No. 6",
+  "title": "Rachmaninoff, Prelude in E-flat major, Op. 23 No. 6",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 23 No. 6",
+  "category": "Modern",
+  "key": "E-flat major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4005246"
+ },
+ {
+  "file": "Rachmaninoff, Prelude in B minor, Op. 32 No. 10",
+  "title": "Rachmaninoff, Prelude in B minor, Op. 32 No. 10",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 32 No. 10",
+  "category": "Modern",
+  "key": "B minor",
+  "level": 9,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/2425281"
+ },
+ {
+  "file": "Rachmaninoff, Moment musical in B-flat minor, Op. 16 No. 1",
+  "title": "Rachmaninoff, Moment musical in B-flat minor, Op. 16 No. 1",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 16 No. 1",
+  "category": "Modern",
+  "key": "B-flat minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6306799"
+ },
+ {
+  "file": "Rachmaninoff, Moment musical in B minor, Op. 16 No. 3",
+  "title": "Rachmaninoff, Moment musical in B minor, Op. 16 No. 3",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 16 No. 3",
+  "category": "Modern",
+  "key": "B minor",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6261344"
+ },
+ {
+  "file": "Rachmaninoff, Moment musical in E minor, Op. 16 No. 4",
+  "title": "Rachmaninoff, Moment musical in E minor, Op. 16 No. 4",
+  "composer": "Sergei Rachmaninoff",
+  "number": "Op. 16 No. 4",
+  "category": "Modern",
+  "key": "E minor",
+  "level": 9,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6058350"
+ },
+ {
+  "file": "Bach, French Suite No. 1, Minuets, BWV 812",
+  "title": "Bach, French Suite No. 1, Minuets, BWV 812",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 812",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6208745"
+ },
+ {
+  "file": "Bach, Chorale Prelude “Nun freut euch, lieben Christen”, arranged by Ferruccio Busoni, BWV 734",
+  "title": "Bach, Chorale Prelude “Nun freut euch, lieben Christen”, arranged by Ferruccio Busoni, BWV 734",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 734",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5981741"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Polonaise in G minor, BWV Anh. 123",
+  "title": "Notebook for Anna Magdalena Bach, Polonaise in G minor, BWV Anh. 123",
+  "composer": "Carl Philipp Emanuel Bach",
+  "number": "BWV Anh. 123",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5841484"
+ },
+ {
+  "file": "C. P. E. Bach, Arioso with Six Variations",
+  "title": "C. P. E. Bach, Arioso with Six Variations",
+  "composer": "Carl Philipp Emanuel Bach",
+  "number": "",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6086639"
+ },
+ {
+  "file": "C. P. E. Bach, Minuet with Five Variations",
+  "title": "C. P. E. Bach, Minuet with Five Variations",
+  "composer": "Carl Philipp Emanuel Bach",
+  "number": "",
+  "category": "Classical",
+  "key": "C major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5842065"
+ },
+ {
+  "file": "Couperin, Les tambourins",
+  "title": "Couperin, Les tambourins",
+  "composer": "François Couperin",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6254817"
+ },
+ {
+  "file": "Handel, Gavotte in G major, HWV 491",
+  "title": "Handel, Gavotte in G major, HWV 491",
+  "composer": "George Frideric Handel",
+  "number": "HWV 491",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 2,
+  "source": "MuseScore, public domain, from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/4708642"
+ },
+ {
+  "file": "Telemann, Fantasia II No. 8, Vite, TWV 33:20",
+  "title": "Telemann, Fantasia II No. 8, Vite, TWV 33:20",
+  "composer": "Georg Philipp Telemann",
+  "number": "TWV 33:20",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6281176"
+ },
+ {
+  "file": "Scarlatti, Sonata in C minor, K. 158",
+  "title": "Scarlatti, Sonata in C minor, K. 158",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 158",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5909167"
+ },
+ {
+  "file": "Scarlatti, Sonata in D major, K. 160",
+  "title": "Scarlatti, Sonata in D major, K. 160",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 160",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5911105"
+ },
+ {
+  "file": "Scarlatti, Sonata in D minor, K. 1",
+  "title": "Scarlatti, Sonata in D minor, K. 1",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 1",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 6,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6219638"
+ },
+ {
+  "file": "Scarlatti, Sonata in G minor, K. 35",
+  "title": "Scarlatti, Sonata in G minor, K. 35",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 35",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5955813"
+ },
+ {
+  "file": "Mozart, Andante in C major, K. 1a",
+  "title": "Mozart, Andante in C major, K. 1a",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 1a",
+  "category": "Classical",
+  "key": "C major",
+  "level": 1,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5847348"
+ },
+ {
+  "file": "Mozart, Minuet in F major, K. 1d",
+  "title": "Mozart, Minuet in F major, K. 1d",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 1d",
+  "category": "Classical",
+  "key": "F major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5847366"
+ },
+ {
+  "file": "Mozart, Sonata No. 16 in C major “Sonata facile”, third movement, K. 545",
+  "title": "Mozart, Sonata No. 16 in C major “Sonata facile”, third movement, K. 545",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 545",
+  "category": "Classical",
+  "key": "C major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6137406"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Andante in B-flat major, K. 15ii",
+  "title": "Mozart, London Sketchbook, Andante in B-flat major, K. 15ii",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15ii",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6238417"
+ },
+ {
+  "file": "Mozart, London Sketchbook, German Dance in F major, K. 15oo",
+  "title": "Mozart, London Sketchbook, German Dance in F major, K. 15oo",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15oo",
+  "category": "Classical",
+  "key": "F major",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6240890"
+ },
+ {
+  "file": "Mozart, London Sketchbook, Minore in A minor, K. 15k",
+  "title": "Mozart, London Sketchbook, Minore in A minor, K. 15k",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 15k",
+  "category": "Classical",
+  "key": "A minor",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6219422"
+ },
+ {
+  "file": "Schubert, Moment musical in F minor, D 780 No. 3",
+  "title": "Schubert, Moment musical in F minor, D 780 No. 3",
+  "composer": "Franz Schubert",
+  "number": "D 780 No. 3",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6089660"
+ },
+ {
+  "file": "Chopin, Prelude in G major, Op. 28 No. 3",
+  "title": "Chopin, Prelude in G major, Op. 28 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 3",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6260040"
+ },
+ {
+  "file": "Chopin, Prelude in F minor, Op. 28 No. 18",
+  "title": "Chopin, Prelude in F minor, Op. 28 No. 18",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 18",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6278427"
+ },
+ {
+  "file": "Chopin, Prelude in F major, Op. 28 No. 23",
+  "title": "Chopin, Prelude in F major, Op. 28 No. 23",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 23",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6279915"
+ },
+ {
+  "file": "Chopin, Nocturne in F major, Op. 15 No. 1",
+  "title": "Chopin, Nocturne in F major, Op. 15 No. 1",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 15 No. 1",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5973242"
+ },
+ {
+  "file": "Schumann, Album for the Young, Soldiers’ March, Op. 68 No. 2",
+  "title": "Schumann, Album for the Young, Soldiers’ March, Op. 68 No. 2",
+  "composer": "Robert Schumann",
+  "number": "Op. 68 No. 2",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 2,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5860733"
+ },
+ {
+  "file": "Alkan, Prelude No. 15 “Dans le genre gothique”, Op. 31 No. 15",
+  "title": "Alkan, Prelude No. 15 “Dans le genre gothique”, Op. 31 No. 15",
+  "composer": "Charles-Valentin Alkan",
+  "number": "Op. 31 No. 15",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5980004"
+ },
+ {
+  "file": "Grieg, Sonata in E minor, second movement, Op. 7",
+  "title": "Grieg, Sonata in E minor, second movement, Op. 7",
+  "composer": "Edvard Grieg",
+  "number": "Op. 7",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6104512"
+ },
+ {
+  "file": "Lyadov, Prelude, Op. 40 No. 3",
+  "title": "Lyadov, Prelude, Op. 40 No. 3",
+  "composer": "Anatoly Lyadov",
+  "number": "Op. 40 No. 3",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 5,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/5827322"
+ },
+ {
+  "file": "Saint-Saëns, Prelude and Fugue in F minor, Fugue, Op. 52 No. 3",
+  "title": "Saint-Saëns, Prelude and Fugue in F minor, Fugue, Op. 52 No. 3",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 52 No. 3",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 8,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6361319"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 1, Op. 37 No. 1",
+  "title": "Lemoine, Étude enfantine No. 1, Op. 37 No. 1",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 1",
+  "category": "Romantic",
+  "key": "",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187781"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 5, Op. 37 No. 5",
+  "title": "Lemoine, Étude enfantine No. 5, Op. 37 No. 5",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 5",
+  "category": "Romantic",
+  "key": "",
+  "level": 3,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6187841"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 16, Op. 37 No. 16",
+  "title": "Lemoine, Étude enfantine No. 16, Op. 37 No. 16",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 16",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228604"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 17, Op. 37 No. 17",
+  "title": "Lemoine, Étude enfantine No. 17, Op. 37 No. 17",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 17",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228634"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 18, Op. 37 No. 18",
+  "title": "Lemoine, Étude enfantine No. 18, Op. 37 No. 18",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 18",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6228749"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 22, Op. 37 No. 22",
+  "title": "Lemoine, Étude enfantine No. 22, Op. 37 No. 22",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 22",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6272314"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 26, Op. 37 No. 26",
+  "title": "Lemoine, Étude enfantine No. 26, Op. 37 No. 26",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 26",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6286857"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 27, Op. 37 No. 27",
+  "title": "Lemoine, Étude enfantine No. 27, Op. 37 No. 27",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 27",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6287054"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 29, Op. 37 No. 29",
+  "title": "Lemoine, Étude enfantine No. 29, Op. 37 No. 29",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 29",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6309861"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 35, Op. 37 No. 35",
+  "title": "Lemoine, Étude enfantine No. 35, Op. 37 No. 35",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 35",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6351722"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 36, Op. 37 No. 36",
+  "title": "Lemoine, Étude enfantine No. 36, Op. 37 No. 36",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 36",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6353139"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 42, Op. 37 No. 42",
+  "title": "Lemoine, Étude enfantine No. 42, Op. 37 No. 42",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 42",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6388923"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 44, Op. 37 No. 44",
+  "title": "Lemoine, Étude enfantine No. 44, Op. 37 No. 44",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 44",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6390522"
+ },
+ {
+  "file": "Lemoine, Étude enfantine No. 49, Op. 37 No. 49",
+  "title": "Lemoine, Étude enfantine No. 49, Op. 37 No. 49",
+  "composer": "Henry Lemoine",
+  "number": "Op. 37 No. 49",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "MuseScore, dedicated to the public domain (CC0), from the PDMX dataset (https://zenodo.org/records/15571083): https://musescore.com/score/6410998"
+ },
+ {
+  "file": "Haydn, Sonata in B minor, Hob. XVI:32",
+  "title": "Haydn, Sonata in B minor, Hob. XVI:32",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:32",
+  "category": "Classical",
+  "key": "B minor",
+  "level": 7,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no47-hobxvi32-b-minor-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in C-sharp minor, Hob. XVI:36",
+  "title": "Haydn, Sonata in C-sharp minor, Hob. XVI:36",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:36",
+  "category": "Classical",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no49-hobxvi36-c-sharp-minor-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in E major, Hob. XVI:31",
+  "title": "Haydn, Sonata in E major, Hob. XVI:31",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:31",
+  "category": "Classical",
+  "key": "E major",
+  "level": 6,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no46-hobxvi31-e-major-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in E-flat major, Hob. XVI:38",
+  "title": "Haydn, Sonata in E-flat major, Hob. XVI:38",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:38",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no51-hobxvi38-e-flat-major-haydn-joseph"
+ },
+ {
+  "file": "Haydn, Sonata in G major, Hob. XVI:39",
+  "title": "Haydn, Sonata in G major, Hob. XVI:39",
+  "composer": "Joseph Haydn",
+  "number": "Hob. XVI:39",
+  "category": "Classical",
+  "key": "G major",
+  "level": 7,
+  "source": "Peters, ed. Louis Roitzsch, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no52-hobxvi39-g-major-haydn-joseph"
+ },
+ {
+  "file": "Mozart, Sonata No. 16 in C major “Sonata facile”, K. 545",
+  "title": "Mozart, Sonata No. 16 in C major “Sonata facile”, K. 545",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 545",
+  "category": "Classical",
+  "key": "C major",
+  "level": 5,
+  "source": "Schirmer, ed. Sigmund Lebert, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no16-in-c-major-k545-mozart-wolfgang-amadeus"
+ },
+ {
+  "file": "Mozart, Sonata No. 9 in D major, K. 311",
+  "title": "Mozart, Sonata No. 9 in D major, K. 311",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 311",
+  "category": "Classical",
+  "key": "D major",
+  "level": 7,
+  "source": "Schirmer, ed. Sigmund Lebert, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no9-in-d-major-k311284c-mozart-wolfgang-amadeus"
+ },
+ {
+  "file": "Mozart, Allegro in B-flat major, K. 400",
+  "title": "Mozart, Allegro in B-flat major, K. 400",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 400",
+  "category": "Classical",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Mozarts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-b-flat-major-k400372a-mozart-wolfgang-amadeus"
+ },
+ {
+  "file": "Clementi, Sonata in D minor, Op. 40 No. 3",
+  "title": "Clementi, Sonata in D minor, Op. 40 No. 3",
+  "composer": "Muzio Clementi",
+  "number": "Op. 40 No. 3",
+  "category": "Classical",
+  "key": "D minor",
+  "level": 7,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-sonatas-op40-clementi-muzio"
+ },
+ {
+  "file": "Beethoven, Sonata No. 2 in A major, Op. 2 No. 2",
+  "title": "Beethoven, Sonata No. 2 in A major, Op. 2 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 2 No. 2",
+  "category": "Classical",
+  "key": "A major",
+  "level": 8,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no2-op2-no2-beethoven-ludwig-van"
+ },
+ {
+  "file": "Beethoven, Bagatelle in G minor, Op. 126 No. 2",
+  "title": "Beethoven, Bagatelle in G minor, Op. 126 No. 2",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 126 No. 2",
+  "category": "Classical",
+  "key": "G minor",
+  "level": 6,
+  "source": "Cotta, ed. Hans von Bülow, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-bagatelles-op126-beethoven-ludwig-van"
+ },
+ {
+  "file": "Beethoven, Bagatelle in E-flat major, Op. 126 No. 6",
+  "title": "Beethoven, Bagatelle in E-flat major, Op. 126 No. 6",
+  "composer": "Ludwig van Beethoven",
+  "number": "Op. 126 No. 6",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Cotta, ed. Hans von Bülow, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-bagatelles-op126-beethoven-ludwig-van"
+ },
+ {
+  "file": "Schubert, Sonata in E major, D 157",
+  "title": "Schubert, Sonata in E major, D 157",
+  "composer": "Franz Schubert",
+  "number": "D 157",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 6,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-d157-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in F major (No. 3), D 41 No. 3",
+  "title": "Schubert, Minuet in F major (No. 3), D 41 No. 3",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 3",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in B-flat major (No. 6), D 41 No. 6",
+  "title": "Schubert, Minuet in B-flat major (No. 6), D 41 No. 6",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 6",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in F major (No. 9), D 41 No. 9",
+  "title": "Schubert, Minuet in F major (No. 9), D 41 No. 9",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 9",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in D major (No. 12), D 41 No. 12",
+  "title": "Schubert, Minuet in D major (No. 12), D 41 No. 12",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 12",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in D major (No. 15), D 41 No. 15",
+  "title": "Schubert, Minuet in D major (No. 15), D 41 No. 15",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 15",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Minuet in F major (No. 18), D 41 No. 18",
+  "title": "Schubert, Minuet in F major (No. 18), D 41 No. 18",
+  "composer": "Franz Schubert",
+  "number": "D 41 No. 18",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 4,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-minuets-d41-schubert-franz"
+ },
+ {
+  "file": "Schubert, Allegretto in C minor, D 915",
+  "title": "Schubert, Allegretto in C minor, D 915",
+  "composer": "Franz Schubert",
+  "number": "D 915",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 5,
+  "source": "Oliver Ditson, ed. August Spanuth, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-c-minor-d915-schubert-franz"
+ },
+ {
+  "file": "Schubert, Three Piano Pieces, Nos. 1 and 2, D 946",
+  "title": "Schubert, Three Piano Pieces, Nos. 1 and 2, D 946",
+  "composer": "Franz Schubert",
+  "number": "D 946",
+  "category": "Romantic",
+  "key": "E-flat minor",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-d946-schubert-franz"
+ },
+ {
+  "file": "Schubert, Andante in A major, D 604",
+  "title": "Schubert, Andante in A major, D 604",
+  "composer": "Franz Schubert",
+  "number": "D 604",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 5,
+  "source": "Breitkopf & Härtel, Schuberts Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-a-major-d604-schubert-franz"
+ },
+ {
+  "file": "Field, Nocturne No. 5 in B-flat major, H. 37",
+  "title": "Field, Nocturne No. 5 in B-flat major, H. 37",
+  "composer": "John Field",
+  "number": "H. 37",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 5,
+  "source": "ed. Theodor Leschetizky, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-nocturnes-field-john"
+ },
+ {
+  "file": "Mendelssohn, Songs without Words in A major and A minor, Op. 38 Nos. 4 and 5",
+  "title": "Mendelssohn, Songs without Words in A major and A minor, Op. 38 Nos. 4 and 5",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 38 Nos. 4 and 5",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Mendelssohns Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-ohne-worte-op38-mendelssohn-felix"
+ },
+ {
+  "file": "Chopin, Étude in C major, Op. 10 No. 7",
+  "title": "Chopin, Étude in C major, Op. 10 No. 7",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 10 No. 7",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 9,
+  "source": "Breitkopf & Härtel, ed. Carl Reinecke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op10-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Scherzo No. 1 in B minor, Op. 20",
+  "title": "Chopin, Scherzo No. 1 in B minor, Op. 20",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 20",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 9,
+  "source": "Maurice Schlesinger, first French edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no1-op20-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Impromptu No. 1 in A-flat major, Op. 29",
+  "title": "Chopin, Impromptu No. 1 in A-flat major, Op. 29",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 29",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no1-op29-chopin-frdric"
+ },
+ {
+  "file": "Chopin, Mazurka in E major, Op. 6 No. 3",
+  "title": "Chopin, Mazurka in E major, Op. 6 No. 3",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 6 No. 3",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 6,
+  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+ },
+ {
+  "file": "Schumann, Carnaval, Op. 9",
+  "title": "Schumann, Carnaval, Op. 9",
+  "composer": "Robert Schumann",
+  "number": "Op. 9",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op9-schumann-robert"
+ },
+ {
+  "file": "Schumann, Fantasy Piece in A-flat major, Op. 111 No. 2",
+  "title": "Schumann, Fantasy Piece in A-flat major, Op. 111 No. 2",
+  "composer": "Robert Schumann",
+  "number": "Op. 111 No. 2",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fantasiestcke-op111-schumann-robert"
+ },
+ {
+  "file": "Schumann, Impromptus on a Theme by Clara Wieck, Op. 5",
+  "title": "Schumann, Impromptus on a Theme by Clara Wieck, Op. 5",
+  "composer": "Robert Schumann",
+  "number": "Op. 5",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op5-schumann-robert"
+ },
+ {
+  "file": "Schumann, Fugue in F minor, Op. 72 No. 3",
+  "title": "Schumann, Fugue in F minor, Op. 72 No. 3",
+  "composer": "Robert Schumann",
+  "number": "Op. 72 No. 3",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 7,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fugues-op72-schumann-robert"
+ },
+ {
+  "file": "Clara Schumann, Souvenir de Vienne, Op. 9",
+  "title": "Clara Schumann, Souvenir de Vienne, Op. 9",
+  "composer": "Clara Schumann",
+  "number": "Op. 9",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 8,
+  "source": "Diabelli, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-de-vienne-op9-schumann-clara"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 4 in D minor, S. 136 No. 4",
+  "title": "Liszt, Study in Twelve Exercises, No. 4 in D minor, S. 136 No. 4",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 4",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 7 in E-flat major, S. 136 No. 7",
+  "title": "Liszt, Study in Twelve Exercises, No. 7 in E-flat major, S. 136 No. 7",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 7",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Liszt, Study in Twelve Exercises, No. 10 in F minor, S. 136 No. 10",
+  "title": "Liszt, Study in Twelve Exercises, No. 10 in F minor, S. 136 No. 10",
+  "composer": "Franz Liszt",
+  "number": "S. 136 No. 10",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Liszts Musikalische Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-en-douze-exercices-s136-liszt-franz"
+ },
+ {
+  "file": "Liszt, Ballade No. 1 in D-flat major, S. 170",
+  "title": "Liszt, Ballade No. 1 in D-flat major, S. 170",
+  "composer": "Franz Liszt",
+  "number": "S. 170",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 9,
+  "source": "Kistner, first edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no1-s170-liszt-franz"
+ },
+ {
+  "file": "Brahms, Intermezzo in C major, Op. 119 No. 3",
+  "title": "Brahms, Intermezzo in C major, Op. 119 No. 3",
+  "composer": "Johannes Brahms",
+  "number": "Op. 119 No. 3",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Brahms Sämtliche Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op119-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Capriccio in G minor, Op. 116 No. 3",
+  "title": "Brahms, Capriccio in G minor, Op. 116 No. 3",
+  "composer": "Johannes Brahms",
+  "number": "Op. 116 No. 3",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Brahms Sämtliche Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fantasien-op116-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Capriccio in D minor (No. 7), Op. 116 No. 7",
+  "title": "Brahms, Capriccio in D minor (No. 7), Op. 116 No. 7",
+  "composer": "Johannes Brahms",
+  "number": "Op. 116 No. 7",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 8,
+  "source": "Breitkopf & Härtel, Brahms Sämtliche Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-fantasien-op116-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Intermezzo in A minor (Op. 118), Op. 118 No. 1",
+  "title": "Brahms, Intermezzo in A minor (Op. 118), Op. 118 No. 1",
+  "composer": "Johannes Brahms",
+  "number": "Op. 118 No. 1",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 8,
+  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Romance in F major, Op. 118 No. 5",
+  "title": "Brahms, Romance in F major, Op. 118 No. 5",
+  "composer": "Johannes Brahms",
+  "number": "Op. 118 No. 5",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 7,
+  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+ },
+ {
+  "file": "Brahms, Capriccio in B minor, Op. 76 No. 2",
+  "title": "Brahms, Capriccio in B minor, Op. 76 No. 2",
+  "composer": "Johannes Brahms",
+  "number": "Op. 76 No. 2",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 8,
+  "source": "Oliver Ditson, 1914, ed. Moritz Moszkowski, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op76-brahms-johannes"
+ },
+ {
+  "file": "Saint-Saëns, Étude in Major and Minor Thirds, Op. 111 No. 1",
+  "title": "Saint-Saëns, Étude in Major and Minor Thirds, Op. 111 No. 1",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 111 No. 1",
+  "category": "Romantic",
+  "key": "G-sharp minor",
+  "level": 9,
+  "source": "Durand, 1899, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-op111-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Les cloches de Las Palmas, Op. 111 No. 4",
+  "title": "Saint-Saëns, Les cloches de Las Palmas, Op. 111 No. 4",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 111 No. 4",
+  "category": "Romantic",
+  "key": "",
+  "level": 9,
+  "source": "Durand, 1899, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-op111-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Prelude for the Left Hand, Op. 135 No. 1",
+  "title": "Saint-Saëns, Prelude for the Left Hand, Op. 135 No. 1",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 135 No. 1",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-pour-la-main-gauche-seule-op135-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Bourrée for the Left Hand, Op. 135 No. 4",
+  "title": "Saint-Saëns, Bourrée for the Left Hand, Op. 135 No. 4",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 135 No. 4",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tudes-pour-la-main-gauche-seule-op135-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Les cloches du soir, Op. 85",
+  "title": "Saint-Saëns, Les cloches du soir, Op. 85",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 85",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "Durand, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-cloches-du-soir-op85-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Album, Toccata, Op. 72 No. 3",
+  "title": "Saint-Saëns, Album, Toccata, Op. 72 No. 3",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 72 No. 3",
+  "category": "Romantic",
+  "key": "",
+  "level": 8,
+  "source": "Durand, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op72-saint-sans-camille"
+ },
+ {
+  "file": "Saint-Saëns, Album, Finale, Op. 72 No. 6",
+  "title": "Saint-Saëns, Album, Finale, Op. 72 No. 6",
+  "composer": "Camille Saint-Saëns",
+  "number": "Op. 72 No. 6",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 8,
+  "source": "Durand, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op72-saint-sans-camille"
+ },
+ {
+  "file": "Grieg, Melody, Op. 38 No. 3",
+  "title": "Grieg, Melody, Op. 38 No. 3",
+  "composer": "Edvard Grieg",
+  "number": "Op. 38 No. 3",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op38-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Elegy, Op. 38 No. 6",
+  "title": "Grieg, Elegy, Op. 38 No. 6",
+  "composer": "Edvard Grieg",
+  "number": "Op. 38 No. 6",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op38-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Elegiac Melody “Heart’s Wounds”, Op. 34 No. 1",
+  "title": "Grieg, Elegiac Melody “Heart’s Wounds”, Op. 34 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 34 No. 1",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-elegiac-melodies-op34-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, Nos. 2 to 4, Op. 17 Nos. 2 to 4",
+  "title": "Grieg, Norwegian Folk Songs and Dances, Nos. 2 to 4, Op. 17 Nos. 2 to 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 Nos. 2 to 4",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, Nos. 9 to 11, Op. 17 Nos. 9 to 11",
+  "title": "Grieg, Norwegian Folk Songs and Dances, Nos. 9 to 11, Op. 17 Nos. 9 to 11",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 Nos. 9 to 11",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, No. 14: Funeral Song, Op. 17 No. 14",
+  "title": "Grieg, Norwegian Folk Songs and Dances, No. 14: Funeral Song, Op. 17 No. 14",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 No. 14",
+  "category": "Romantic",
+  "key": "",
+  "level": 3,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Songs and Dances, Nos. 18 and 19, Op. 17 Nos. 18 and 19",
+  "title": "Grieg, Norwegian Folk Songs and Dances, Nos. 18 and 19, Op. 17 Nos. 18 and 19",
+  "composer": "Edvard Grieg",
+  "number": "Op. 17 Nos. 18 and 19",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-songs-and-dances-op17-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, No. 1: Cattle Call, Op. 66 No. 1",
+  "title": "Grieg, Norwegian Folk Tunes, No. 1: Cattle Call, Op. 66 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 No. 1",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, No. 6: Cattle Call and Lullaby, Op. 66 No. 6",
+  "title": "Grieg, Norwegian Folk Tunes, No. 6: Cattle Call and Lullaby, Op. 66 No. 6",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 No. 6",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, Nos. 11 and 12, Op. 66 Nos. 11 and 12",
+  "title": "Grieg, Norwegian Folk Tunes, Nos. 11 and 12, Op. 66 Nos. 11 and 12",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 Nos. 11 and 12",
+  "category": "Romantic",
+  "key": "",
+  "level": 4,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, No. 16: Little Astrid, Op. 66 No. 16",
+  "title": "Grieg, Norwegian Folk Tunes, No. 16: Little Astrid, Op. 66 No. 16",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 No. 16",
+  "category": "Romantic",
+  "key": "",
+  "level": 5,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Norwegian Folk Tunes, No. 19: Gjendine’s Lullaby, Op. 66 No. 19",
+  "title": "Grieg, Norwegian Folk Tunes, No. 19: Gjendine’s Lullaby, Op. 66 No. 19",
+  "composer": "Edvard Grieg",
+  "number": "Op. 66 No. 19",
+  "category": "Romantic",
+  "key": "",
+  "level": 3,
+  "source": "Peters, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-norwegian-folk-tunes-op66-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Storm Clouds, EG 110",
+  "title": "Grieg, Storm Clouds, EG 110",
+  "composer": "Edvard Grieg",
+  "number": "EG 110",
+  "category": "Romantic",
+  "key": "",
+  "level": 8,
+  "source": "Peters, 1908, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-eg-110-112-grieg-edvard"
+ },
+ {
+  "file": "Grieg, French Serenade, Op. 62 No. 3",
+  "title": "Grieg, French Serenade, Op. 62 No. 3",
+  "composer": "Edvard Grieg",
+  "number": "Op. 62 No. 3",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 5,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op62-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Homeward, Op. 62 No. 6",
+  "title": "Grieg, Homeward, Op. 62 No. 6",
+  "composer": "Edvard Grieg",
+  "number": "Op. 62 No. 6",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op62-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Night Ride, Op. 73 No. 3",
+  "title": "Grieg, Night Ride, Op. 73 No. 3",
+  "composer": "Edvard Grieg",
+  "number": "Op. 73 No. 3",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Peters, 1905, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op73-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Students’ Serenade, Op. 73 No. 6",
+  "title": "Grieg, Students’ Serenade, Op. 73 No. 6",
+  "composer": "Edvard Grieg",
+  "number": "Op. 73 No. 6",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 5,
+  "source": "Peters, 1905, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op73-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Melancholy, Op. 65 No. 3",
+  "title": "Grieg, Melancholy, Op. 65 No. 3",
+  "composer": "Edvard Grieg",
+  "number": "Op. 65 No. 3",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 6,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op65-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Once upon a Time, Op. 71 No. 1",
+  "title": "Grieg, Once upon a Time, Op. 71 No. 1",
+  "composer": "Edvard Grieg",
+  "number": "Op. 71 No. 1",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 5,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op71-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Peace of the Woods, Op. 71 No. 4",
+  "title": "Grieg, Peace of the Woods, Op. 71 No. 4",
+  "composer": "Edvard Grieg",
+  "number": "Op. 71 No. 4",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 6,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op71-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Remembrances, Op. 71 No. 7",
+  "title": "Grieg, Remembrances, Op. 71 No. 7",
+  "composer": "Edvard Grieg",
+  "number": "Op. 71 No. 7",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op71-grieg-edvard"
+ },
+ {
+  "file": "Grieg, At Your Feet, Op. 68 No. 3",
+  "title": "Grieg, At Your Feet, Op. 68 No. 3",
+  "composer": "Edvard Grieg",
+  "number": "Op. 68 No. 3",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 6,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op68-grieg-edvard"
+ },
+ {
+  "file": "Grieg, Valse mélancolique, Op. 68 No. 6",
+  "title": "Grieg, Valse mélancolique, Op. 68 No. 6",
+  "composer": "Edvard Grieg",
+  "number": "Op. 68 No. 6",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 6,
+  "source": "Peters, ed. Adolf Ruthardt, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op68-grieg-edvard"
+ },
+ {
+  "file": "Tchaikovsky, Tendres reproches, Op. 72 No. 3",
+  "title": "Tchaikovsky, Tendres reproches, Op. 72 No. 3",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 3",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Mazurque pour danser, Op. 72 No. 6",
+  "title": "Tchaikovsky, Mazurque pour danser, Op. 72 No. 6",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 6",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Un poco di Schumann, Op. 72 No. 9",
+  "title": "Tchaikovsky, Un poco di Schumann, Op. 72 No. 9",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 9",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 6,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, L’espiègle, Op. 72 No. 12",
+  "title": "Tchaikovsky, L’espiègle, Op. 72 No. 12",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 12",
+  "category": "Romantic",
+  "key": "E major",
+  "level": 7,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Un poco di Chopin, Op. 72 No. 15",
+  "title": "Tchaikovsky, Un poco di Chopin, Op. 72 No. 15",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 15",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Invitation au trépak, Op. 72 No. 18",
+  "title": "Tchaikovsky, Invitation au trépak, Op. 72 No. 18",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 72 No. 18",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 9,
+  "source": "Schirmer, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op72-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Menuetto scherzoso, Op. 51 No. 3",
+  "title": "Tchaikovsky, Menuetto scherzoso, Op. 51 No. 3",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 51 No. 3",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Rahter, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Valse sentimentale, Op. 51 No. 6",
+  "title": "Tchaikovsky, Valse sentimentale, Op. 51 No. 6",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 51 No. 6",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 6,
+  "source": "Rahter, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Grand Sonata in G major, Op. 37",
+  "title": "Tchaikovsky, Grand Sonata in G major, Op. 37",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 9,
+  "source": "Jurgenson, first edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-op37-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Impromptu in C-sharp minor, Op. 21 No. 3",
+  "title": "Tchaikovsky, Impromptu in C-sharp minor, Op. 21 No. 3",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 21 No. 3",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "Bessel, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op21-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Scherzo, Op. 21 No. 6",
+  "title": "Tchaikovsky, Scherzo, Op. 21 No. 6",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 21 No. 6",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 8,
+  "source": "Bessel, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op21-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Tchaikovsky, Capriccio, Op. 8",
+  "title": "Tchaikovsky, Capriccio, Op. 8",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 8",
+  "category": "Romantic",
+  "key": "G-flat major",
+  "level": 7,
+  "source": "Forberg, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op8-tchaikovsky-pyotr"
+ },
+ {
+  "file": "Lyadov, Arabesque in A major, Op. 4 No. 2",
+  "title": "Lyadov, Arabesque in A major, Op. 4 No. 2",
+  "composer": "Anatoly Lyadov",
+  "number": "Op. 4 No. 2",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 7,
+  "source": "Bessel, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op4-lyadov-anatoly"
+ },
+ {
+  "file": "Lyadov, Variations on a Theme by Glinka, Op. 35",
+  "title": "Lyadov, Variations on a Theme by Glinka, Op. 35",
+  "composer": "Anatoly Lyadov",
+  "number": "Op. 35",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 8,
+  "source": "Belaieff, 1895, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sur-un-thme-de-glinka-op35-lyadov-anatoly"
+ },
+ {
+  "file": "Arensky, Prelude in G-sharp minor, Op. 63 No. 3",
+  "title": "Arensky, Prelude in G-sharp minor, Op. 63 No. 3",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 3",
+  "category": "Romantic",
+  "key": "G-sharp minor",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Prelude in G major, Op. 63 No. 6",
+  "title": "Arensky, Prelude in G major, Op. 63 No. 6",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 6",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Prelude in E-flat major, Op. 63 No. 9",
+  "title": "Arensky, Prelude in E-flat major, Op. 63 No. 9",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 9",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Prelude in D-flat major, Op. 63 No. 12",
+  "title": "Arensky, Prelude in D-flat major, Op. 63 No. 12",
+  "composer": "Anton Arensky",
+  "number": "Op. 63 No. 12",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-preludes-op63-arensky-anton"
+ },
+ {
+  "file": "Arensky, Caprice in C major, Op. 43 No. 3",
+  "title": "Arensky, Caprice in C major, Op. 43 No. 3",
+  "composer": "Anton Arensky",
+  "number": "Op. 43 No. 3",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "Jurgenson, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-caprices-op43-arensky-anton"
+ },
+ {
+  "file": "Arensky, Caprice in B major, Op. 43 No. 6",
+  "title": "Arensky, Caprice in B major, Op. 43 No. 6",
+  "composer": "Anton Arensky",
+  "number": "Op. 43 No. 6",
+  "category": "Romantic",
+  "key": "B major",
+  "level": 7,
+  "source": "Jurgenson, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-caprices-op43-arensky-anton"
+ },
+ {
+  "file": "Arensky, Esquisse in F minor, Op. 24 No. 3",
+  "title": "Arensky, Esquisse in F minor, Op. 24 No. 3",
+  "composer": "Anton Arensky",
+  "number": "Op. 24 No. 3",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-esquisses-op24-arensky-anton"
+ },
+ {
+  "file": "Dvořák, Mazurka in A-flat major, Op. 56 No. 1",
+  "title": "Dvořák, Mazurka in A-flat major, Op. 56 No. 1",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 56 No. 1",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "Bote & Bock, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-mazurkas-op56-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Mazurka in D minor, Op. 56 No. 4",
+  "title": "Dvořák, Mazurka in D minor, Op. 56 No. 4",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 56 No. 4",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 6,
+  "source": "Bote & Bock, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-mazurkas-op56-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Dumka in D minor, Op. 35",
+  "title": "Dvořák, Dumka in D minor, Op. 35",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 35",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 7,
+  "source": "Bote & Bock, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op35-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Gigue in B-flat major, Op. 52 No. 3",
+  "title": "Dvořák, Gigue in B-flat major, Op. 52 No. 3",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 52 No. 3",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Hofmeister, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-pieces-op52-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, Toying, Op. 85 No. 2",
+  "title": "Dvořák, Poetic Tone Pictures, Toying, Op. 85 No. 2",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 2",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 7,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, Peasant’s Ballad, Op. 85 No. 5",
+  "title": "Dvořák, Poetic Tone Pictures, Peasant’s Ballad, Op. 85 No. 5",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 5",
+  "category": "Romantic",
+  "key": "",
+  "level": 7,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, Goblins’ Dance, Op. 85 No. 8",
+  "title": "Dvořák, Poetic Tone Pictures, Goblins’ Dance, Op. 85 No. 8",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 8",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Poetic Tone Pictures, Tittle-Tattle, Op. 85 No. 11",
+  "title": "Dvořák, Poetic Tone Pictures, Tittle-Tattle, Op. 85 No. 11",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 85 No. 11",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 7,
+  "source": "Simrock, 1889, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-tone-pictures-op85-dvok-antonn"
+ },
+ {
+  "file": "Dvořák, Dumka in C minor, Op. 12 No. 1",
+  "title": "Dvořák, Dumka in C minor, Op. 12 No. 1",
+  "composer": "Antonín Dvořák",
+  "number": "Op. 12 No. 1",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 7,
+  "source": "Augener, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-and-furiant-op12-dvok-antonn"
+ },
+ {
+  "file": "Albéniz, Rapsodia cubana, Op. 66",
+  "title": "Albéniz, Rapsodia cubana, Op. 66",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 66",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 7,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-cubana-op66-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Cantos de España, Under the Palm Tree, Op. 232 No. 3",
+  "title": "Albéniz, Cantos de España, Under the Palm Tree, Op. 232 No. 3",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 232 No. 3",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-de-espaa-op232-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Gavotte, Op. 92 No. 1",
+  "title": "Albéniz, Characteristic Pieces, Gavotte, Op. 92 No. 1",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 1",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 6,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Prayer, Op. 92 No. 4",
+  "title": "Albéniz, Characteristic Pieces, Prayer, Op. 92 No. 4",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 4",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Zambra, Op. 92 No. 7",
+  "title": "Albéniz, Characteristic Pieces, Zambra, Op. 92 No. 7",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 7",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 6,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Characteristic Pieces, Mazurka, Op. 92 No. 10",
+  "title": "Albéniz, Characteristic Pieces, Mazurka, Op. 92 No. 10",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 92 No. 10",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 6,
+  "source": "Casa Dotésio, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piezas-caractersticas-op92-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Mallorca, Op. 202",
+  "title": "Albéniz, Mallorca, Op. 202",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 202",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 6,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op202-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, The Seasons, Spring, Op. 201 No. 1",
+  "title": "Albéniz, The Seasons, Spring, Op. 201 No. 1",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 201 No. 1",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 5,
+  "source": "Girod, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-saisons-op201-albniz-isaac"
+ },
+ {
+  "file": "Albéniz, Espagne: Souvenirs, Prelude, T. 107 No. 1",
+  "title": "Albéniz, Espagne: Souvenirs, Prelude, T. 107 No. 1",
+  "composer": "Isaac Albéniz",
+  "number": "T. 107 No. 1",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 8,
+  "source": "Unión Musical Española, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-souvenirs-albniz-isaac"
+ },
+ {
+  "file": "Granados, Goyescas, Coloquio en la reja, Op. 11 No. 2",
+  "title": "Granados, Goyescas, Coloquio en la reja, Op. 11 No. 2",
+  "composer": "Enrique Granados",
+  "number": "Op. 11 No. 2",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-suite-granados-enrique"
+ },
+ {
+  "file": "Granados, Goyescas, El amor y la muerte, Op. 11 No. 5",
+  "title": "Granados, Goyescas, El amor y la muerte, Op. 11 No. 5",
+  "composer": "Enrique Granados",
+  "number": "Op. 11 No. 5",
+  "category": "Romantic",
+  "key": "",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-piano-suite-granados-enrique"
+ },
+ {
+  "file": "Granados, Escenas románticas",
+  "title": "Granados, Escenas románticas",
+  "composer": "Enrique Granados",
+  "number": "",
+  "category": "Romantic",
+  "key": "",
+  "level": 8,
+  "source": "Casa Dotésio, 1906, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-romnticas-granados-enrique"
+ },
+ {
+  "file": "Bizet, Variations chromatiques, concert version, Op. 3",
+  "title": "Bizet, Variations chromatiques, concert version, Op. 3",
+  "composer": "Georges Bizet",
+  "number": "Op. 3",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 8,
+  "source": "Choudens, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-chromatiques-de-concert-bizet-georges"
+ },
+ {
+  "file": "Bizet, Chants du Rhin, Dreams, No. 3",
+  "title": "Bizet, Chants du Rhin, Dreams, No. 3",
+  "composer": "Georges Bizet",
+  "number": "No. 3",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-du-rhin-bizet-georges"
+ },
+ {
+  "file": "Bizet, Chants du Rhin, The Return, No. 6",
+  "title": "Bizet, Chants du Rhin, The Return, No. 6",
+  "composer": "Georges Bizet",
+  "number": "No. 6",
+  "category": "Romantic",
+  "key": "",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-du-rhin-bizet-georges"
+ },
+ {
+  "file": "Debussy, L’isle joyeuse, L. 106",
+  "title": "Debussy, L’isle joyeuse, L. 106",
+  "composer": "Claude Debussy",
+  "number": "L. 106",
+  "category": "Modern",
+  "key": "A major",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-joyeuse-debussy-claude"
+ },
+ {
+  "file": "Debussy, D’un cahier d’esquisses, L. 99",
+  "title": "Debussy, D’un cahier d’esquisses, L. 99",
+  "composer": "Claude Debussy",
+  "number": "L. 99",
+  "category": "Modern",
+  "key": "D-flat major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-cahier-desquisses-debussy-claude"
+ },
+ {
+  "file": "Satie, Sarabande No. 1",
+  "title": "Satie, Sarabande No. 1",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "A-flat major",
+  "level": 5,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sarabandes-satie-erik"
+ },
+ {
+  "file": "Satie, Descriptions automatiques",
+  "title": "Satie, Descriptions automatiques",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "",
+  "level": 5,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-automatiques-satie-erik"
+ },
+ {
+  "file": "Satie, Peccadilles importunes",
+  "title": "Satie, Peccadilles importunes",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "C major",
+  "level": 2,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-importunes-satie-erik"
+ },
+ {
+  "file": "Scriabin, Prelude for the Left Hand, Op. 9 No. 1",
+  "title": "Scriabin, Prelude for the Left Hand, Op. 9 No. 1",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 9 No. 1",
+  "category": "Modern",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-and-nocturne-for-the-left-hand-op9-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Poème in F-sharp major, Op. 32 No. 1",
+  "title": "Scriabin, Poème in F-sharp major, Op. 32 No. 1",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 32 No. 1",
+  "category": "Modern",
+  "key": "F-sharp major",
+  "level": 8,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pomes-op32-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Waltz in A-flat major, Op. 38",
+  "title": "Scriabin, Waltz in A-flat major, Op. 38",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 38",
+  "category": "Modern",
+  "key": "A-flat major",
+  "level": 9,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op38-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Fragilité, Op. 51 No. 1",
+  "title": "Scriabin, Fragilité, Op. 51 No. 1",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 51 No. 1",
+  "category": "Modern",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-scriabin-aleksandr"
+ },
+ {
+  "file": "Scriabin, Danse languide, Op. 51 No. 4",
+  "title": "Scriabin, Danse languide, Op. 51 No. 4",
+  "composer": "Alexander Scriabin",
+  "number": "Op. 51 No. 4",
+  "category": "Modern",
+  "key": "G major",
+  "level": 6,
+  "source": "old engraved edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-pieces-op51-scriabin-aleksandr"
+ },
+ {
+  "file": "Debussy, Estampes, Jardins sous la pluie, L. 100 No. 3",
+  "title": "Debussy, Estampes, Jardins sous la pluie, L. 100 No. 3",
+  "composer": "Claude Debussy",
+  "number": "L. 100 No. 3",
+  "category": "Modern",
+  "key": "E minor",
+  "level": 9,
+  "source": "Durand, 1903, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-debussy-claude"
  }
 ]

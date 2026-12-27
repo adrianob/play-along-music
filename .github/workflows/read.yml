@@ -23,7 +23,7 @@ jobs:
       commit: ${{ steps.commit.outputs.commit }}
     steps:
       # The newest commit, not the pushed one: a run that waited for another must see the pages that one saved
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { ref: "${{ github.ref_name }}" }
       - id: commit
         run: echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -33,12 +33,12 @@ jobs:
       # Installed once, for all machines
       - id: readers
         if: steps.list.outputs.of != '0'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", lookup-only: true }
       - if: steps.list.outputs.of != '0' && steps.readers.outputs.cache-hit != 'true'
         run: pip install -q uv && ./setup.sh --models
       - if: steps.list.outputs.of != '0' && steps.readers.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}" }
   read:
     needs: plan
@@ -50,9 +50,9 @@ jobs:
       matrix:
         part: ${{ fromJSON(needs.plan.outputs.parts) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { ref: "${{ needs.plan.outputs.commit }}" }
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v6
         with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", fail-on-cache-miss: true }
       - run: pip install -q "pypdfium2>=4,<6" pillow
       - run: python read.py read ${{ matrix.part }} ${{ needs.plan.outputs.of }}
@@ -60,7 +60,7 @@ jobs:
       - if: always()
         run: if [ -d out ]; then tar -cf "part-${{ matrix.part }}.tar" -C out .; fi
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with: { name: "part-${{ matrix.part }}", path: "part-${{ matrix.part }}.tar", if-no-files-found: ignore, retention-days: 7 }
   save:
     needs: read
@@ -70,9 +70,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { ref: "${{ github.ref_name }}" }
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: { pattern: part-*, path: parts, merge-multiple: true }
       - run: |
           mkdir -p readings parts
