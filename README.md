@@ -2,7 +2,8 @@
 
 Public domain piano scores for the Play Along app, and what two sheet-music readers saw on their pages.
 
-- `pieces.json` lists the pieces, each with its title, composer and source.
+- `pieces.json` lists the pieces: title, composer, opus or catalogue number, period (`category`), key, level and source.
+  Levels go from 1 (first pieces) to 9 (concert pieces) and are our own estimate. The PDFs carry the same details.
 - `scores/` holds one PDF for each piece, named as `file` in the list.
 - `readings/` holds what was read from each page. `read.py` says how.
 

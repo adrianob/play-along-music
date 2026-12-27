@@ -1,1 +1,1612 @@
-[]
+[
+ {
+  "file": "Bach, Ricercar a 3, from The Musical Offering, BWV 1079",
+  "title": "Bach, Ricercar a 3, from The Musical Offering, BWV 1079",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1079",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 690, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=690"
+ },
+ {
+  "file": "Bach, Ricercar a 6, from The Musical Offering, BWV 1079",
+  "title": "Bach, Ricercar a 6, from The Musical Offering, BWV 1079",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 1079",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 9,
+  "source": "Mutopia Project no. 702, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1885: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=702"
+ },
+ {
+  "file": "Bach, Invention No. 2 in C minor, BWV 773",
+  "title": "Bach, Invention No. 2 in C minor, BWV 773",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 773",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 4,
+  "source": "Mutopia Project no. 58, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=58"
+ },
+ {
+  "file": "Bach, Invention No. 3 in D major, BWV 774",
+  "title": "Bach, Invention No. 3 in D major, BWV 774",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 774",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 4,
+  "source": "Mutopia Project no. 70, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=70"
+ },
+ {
+  "file": "Bach, Invention No. 5 in E-flat major, BWV 776",
+  "title": "Bach, Invention No. 5 in E-flat major, BWV 776",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 776",
+  "category": "Baroque",
+  "key": "E-flat major",
+  "level": 4,
+  "source": "Mutopia Project no. 55, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=55"
+ },
+ {
+  "file": "Bach, Invention No. 7 in E minor, BWV 778",
+  "title": "Bach, Invention No. 7 in E minor, BWV 778",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 778",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 4,
+  "source": "Mutopia Project no. 73, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=73"
+ },
+ {
+  "file": "Bach, Invention No. 11 in G minor, BWV 782",
+  "title": "Bach, Invention No. 11 in G minor, BWV 782",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 782",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 4,
+  "source": "Mutopia Project no. 71, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=71"
+ },
+ {
+  "file": "Bach, Invention No. 13 in A minor, BWV 784",
+  "title": "Bach, Invention No. 13 in A minor, BWV 784",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 784",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 4,
+  "source": "Mutopia Project no. 59, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=59"
+ },
+ {
+  "file": "Bach, Invention No. 14 in B-flat major, BWV 785",
+  "title": "Bach, Invention No. 14 in B-flat major, BWV 785",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 785",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 4,
+  "source": "Mutopia Project no. 72, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=72"
+ },
+ {
+  "file": "Bach, Sinfonia No. 1 in C major, BWV 787",
+  "title": "Bach, Sinfonia No. 1 in C major, BWV 787",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 787",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 5,
+  "source": "Mutopia Project no. 142, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=142"
+ },
+ {
+  "file": "Bach, Sinfonia No. 3 in D major, BWV 789",
+  "title": "Bach, Sinfonia No. 3 in D major, BWV 789",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 789",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 5,
+  "source": "Mutopia Project no. 143, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=143"
+ },
+ {
+  "file": "Bach, Sinfonia No. 4 in D minor, BWV 790",
+  "title": "Bach, Sinfonia No. 4 in D minor, BWV 790",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 790",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 5,
+  "source": "Mutopia Project no. 172, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=172"
+ },
+ {
+  "file": "Bach, Sinfonia No. 5 in E-flat major, BWV 791",
+  "title": "Bach, Sinfonia No. 5 in E-flat major, BWV 791",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 791",
+  "category": "Baroque",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "Mutopia Project no. 204, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=204"
+ },
+ {
+  "file": "Bach, Sinfonia No. 6 in E major, BWV 792",
+  "title": "Bach, Sinfonia No. 6 in E major, BWV 792",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 792",
+  "category": "Baroque",
+  "key": "E major",
+  "level": 5,
+  "source": "Mutopia Project no. 173, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=173"
+ },
+ {
+  "file": "Bach, Sinfonia No. 7 in E minor, BWV 793",
+  "title": "Bach, Sinfonia No. 7 in E minor, BWV 793",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 793",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 5,
+  "source": "Mutopia Project no. 175, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=175"
+ },
+ {
+  "file": "Bach, Sinfonia No. 8 in F major, BWV 794",
+  "title": "Bach, Sinfonia No. 8 in F major, BWV 794",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 794",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 5,
+  "source": "Mutopia Project no. 176, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=176"
+ },
+ {
+  "file": "Bach, Sinfonia No. 9 in F minor, BWV 795",
+  "title": "Bach, Sinfonia No. 9 in F minor, BWV 795",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 795",
+  "category": "Baroque",
+  "key": "F minor",
+  "level": 6,
+  "source": "Mutopia Project no. 199, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=199"
+ },
+ {
+  "file": "Bach, Sinfonia No. 10 in G major, BWV 796",
+  "title": "Bach, Sinfonia No. 10 in G major, BWV 796",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 796",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 5,
+  "source": "Mutopia Project no. 205, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=205"
+ },
+ {
+  "file": "Bach, Sinfonia No. 11 in G minor, BWV 797",
+  "title": "Bach, Sinfonia No. 11 in G minor, BWV 797",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 797",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 5,
+  "source": "Mutopia Project no. 200, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=200"
+ },
+ {
+  "file": "Bach, Sinfonia No. 12 in A major, BWV 798",
+  "title": "Bach, Sinfonia No. 12 in A major, BWV 798",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 798",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 144, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=144"
+ },
+ {
+  "file": "Bach, Sinfonia No. 13 in A minor, BWV 799",
+  "title": "Bach, Sinfonia No. 13 in A minor, BWV 799",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 799",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 5,
+  "source": "Mutopia Project no. 206, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=206"
+ },
+ {
+  "file": "Bach, Duetto No. 3 in G major, BWV 804",
+  "title": "Bach, Duetto No. 3 in G major, BWV 804",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 804",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 1597, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Edition / Ernst Naumann 1890: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1597"
+ },
+ {
+  "file": "Bach, Duetto No. 4 in A minor, BWV 805",
+  "title": "Bach, Duetto No. 4 in A minor, BWV 805",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 805",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 6,
+  "source": "Mutopia Project no. 1598, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Edition / Ernst Naumann 1890: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1598"
+ },
+ {
+  "file": "Bach, French Suite No. 5 in G major, BWV 816",
+  "title": "Bach, French Suite No. 5 in G major, BWV 816",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 816",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 99, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=99"
+ },
+ {
+  "file": "Bach, Partita No. 1 in B-flat major, BWV 825",
+  "title": "Bach, Partita No. 1 in B-flat major, BWV 825",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 825",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 474, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=474"
+ },
+ {
+  "file": "Bach, Partita No. 2 in C minor, BWV 826",
+  "title": "Bach, Partita No. 2 in C minor, BWV 826",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 826",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 602, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=602"
+ },
+ {
+  "file": "Bach, Partita No. 3 in A minor, BWV 827",
+  "title": "Bach, Partita No. 3 in A minor, BWV 827",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 827",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1080, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1080"
+ },
+ {
+  "file": "Bach, Partita No. 5 in G major, BWV 829",
+  "title": "Bach, Partita No. 5 in G major, BWV 829",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 829",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 8,
+  "source": "Mutopia Project no. 421, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=421"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 1 in C major, BWV 846",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 1 in C major, BWV 846",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 846",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 7,
+  "source": "Mutopia Project no. 4, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=4"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 2 in C minor, BWV 847",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 2 in C minor, BWV 847",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 847",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 6,
+  "source": "Mutopia Project no. 550, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=550"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 3 in C-sharp major, BWV 848",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 3 in C-sharp major, BWV 848",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 848",
+  "category": "Baroque",
+  "key": "C-sharp major",
+  "level": 7,
+  "source": "Mutopia Project no. 561, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=561"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 3 in C-sharp major, BWV 848",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 3 in C-sharp major, BWV 848",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 848",
+  "category": "Baroque",
+  "key": "C-sharp major",
+  "level": 8,
+  "source": "Mutopia Project no. 569, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=569"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 4 in C-sharp minor, BWV 849",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 4 in C-sharp minor, BWV 849",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 849",
+  "category": "Baroque",
+  "key": "C-sharp minor",
+  "level": 6,
+  "source": "Mutopia Project no. 562, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=562"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 4 in C-sharp minor, BWV 849",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 4 in C-sharp minor, BWV 849",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 849",
+  "category": "Baroque",
+  "key": "C-sharp minor",
+  "level": 8,
+  "source": "Mutopia Project no. 596, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=596"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 5 in D major, BWV 850",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 5 in D major, BWV 850",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 850",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 6,
+  "source": "Mutopia Project no. 1496, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1496"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 6 in D minor, BWV 851",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 6 in D minor, BWV 851",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 851",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 6,
+  "source": "Mutopia Project no. 538, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=538"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 6 in D minor, BWV 851",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 6 in D minor, BWV 851",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 851",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 988, dedicated to the public domain (CC0), typeset after: Bach Gesselschaft (1866): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=988"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 11 in F major, BWV 856",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 11 in F major, BWV 856",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 856",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 6,
+  "source": "Mutopia Project no. 963, dedicated to the public domain (CC0), typeset after: Bach Gesselschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=963"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 11 in F major, BWV 856",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 11 in F major, BWV 856",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 856",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 6,
+  "source": "Mutopia Project no. 964, dedicated to the public domain (CC0), typeset after: Bach Gesselschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=964"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 15 in G major, BWV 860",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 15 in G major, BWV 860",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 860",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 604, dedicated to the public domain (CC0), typeset after: Augener, ed. C. Czerny (1791-1857): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=604"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 15 in G major, BWV 860",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 15 in G major, BWV 860",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 860",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 8,
+  "source": "Mutopia Project no. 605, dedicated to the public domain (CC0), typeset after: Augener, ed. C. Czerny (1791-1857): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=605"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Prelude No. 16 in G minor, BWV 861",
+  "title": "Bach, The Well-Tempered Clavier I, Prelude No. 16 in G minor, BWV 861",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 861",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 6,
+  "source": "Mutopia Project no. 806, dedicated to the public domain (CC0), typeset after: Bach Gesselschaft Edition (1866): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=806"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 16 in G minor, BWV 861",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 16 in G minor, BWV 861",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 861",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 7,
+  "source": "Mutopia Project no. 805, dedicated to the public domain (CC0), typeset after: Bach Gesellschaft Edition (1866): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=805"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier I, Fugue No. 24 in B minor, BWV 869",
+  "title": "Bach, The Well-Tempered Clavier I, Fugue No. 24 in B minor, BWV 869",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 869",
+  "category": "Baroque",
+  "key": "B minor",
+  "level": 9,
+  "source": "Mutopia Project no. 1563, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1563"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier II, Prelude No. 1 in C major, BWV 870",
+  "title": "Bach, The Well-Tempered Clavier II, Prelude No. 1 in C major, BWV 870",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 870",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 7,
+  "source": "Mutopia Project no. 2223, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft, Leipzig: Breitkopf und Härtel, 1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2223"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier II, Fugue No. 1 in C major, BWV 870",
+  "title": "Bach, The Well-Tempered Clavier II, Fugue No. 1 in C major, BWV 870",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 870",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 7,
+  "source": "Mutopia Project no. 209, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=209"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier II, Prelude No. 2 in C minor, BWV 871",
+  "title": "Bach, The Well-Tempered Clavier II, Prelude No. 2 in C minor, BWV 871",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 871",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 6,
+  "source": "Mutopia Project no. 316, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=316"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier II, Fugue No. 2 in C minor, BWV 871",
+  "title": "Bach, The Well-Tempered Clavier II, Fugue No. 2 in C minor, BWV 871",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 871",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 6,
+  "source": "Mutopia Project no. 9, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=9"
+ },
+ {
+  "file": "Bach, The Well-Tempered Clavier II, Prelude No. 6 in D minor, BWV 875",
+  "title": "Bach, The Well-Tempered Clavier II, Prelude No. 6 in D minor, BWV 875",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 875",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 7,
+  "source": "Mutopia Project no. 974, dedicated to the public domain (CC0), typeset after: Bach Gesellschaft Ausgabe 1851-1899 Band 14 (1866): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=974"
+ },
+ {
+  "file": "Bach, Prelude and Fugue in A minor, BWV 895",
+  "title": "Bach, Prelude and Fugue in A minor, BWV 895",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 895",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 5,
+  "source": "Mutopia Project no. 492, dedicated to the public domain (CC0), typeset after: Naumann; Breitkopf und Härtel, 1890: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=492"
+ },
+ {
+  "file": "Bach, Chromatic Fantasy in D minor, BWV 903",
+  "title": "Bach, Chromatic Fantasy in D minor, BWV 903",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 903",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 8,
+  "source": "Mutopia Project no. 1603, dedicated to the public domain (CC0), typeset after: BachGesellschaftAusgabe 1890: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1603"
+ },
+ {
+  "file": "Bach, Chromatic Fugue in D minor, BWV 903",
+  "title": "Bach, Chromatic Fugue in D minor, BWV 903",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 903",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 8,
+  "source": "Mutopia Project no. 1604, dedicated to the public domain (CC0), typeset after: BachGesellschaftAusgabe 1890: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1604"
+ },
+ {
+  "file": "Bach, Little Prelude in F major, BWV 928",
+  "title": "Bach, Little Prelude in F major, BWV 928",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 928",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 5,
+  "source": "Mutopia Project no. 63, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=63"
+ },
+ {
+  "file": "Bach, Fugue in C major, BWV 952",
+  "title": "Bach, Fugue in C major, BWV 952",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 952",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 5,
+  "source": "Mutopia Project no. 254, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=254"
+ },
+ {
+  "file": "Bach, Applicatio in C major, BWV 994",
+  "title": "Bach, Applicatio in C major, BWV 994",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 994",
+  "category": "Baroque",
+  "key": "C major",
+  "level": 3,
+  "source": "Mutopia Project no. 66, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=66"
+ },
+ {
+  "file": "Bach, Chorale Prelude “Wer nur den lieben Gott lässt walten”, BWV 691",
+  "title": "Bach, Chorale Prelude “Wer nur den lieben Gott lässt walten”, BWV 691",
+  "composer": "Johann Sebastian Bach",
+  "number": "BWV 691",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 3,
+  "source": "Mutopia Project no. 1616, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1616"
+ },
+ {
+  "file": "Petzold, Minuet in G major, from the Notebook for Anna Magdalena Bach, BWV Anh. 114",
+  "title": "Petzold, Minuet in G major, from the Notebook for Anna Magdalena Bach, BWV Anh. 114",
+  "composer": "Christian Petzold",
+  "number": "BWV Anh. 114",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 2,
+  "source": "Mutopia Project no. 75, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=75"
+ },
+ {
+  "file": "Petzold, Minuet in G minor, from the Notebook for Anna Magdalena Bach, BWV Anh. 115",
+  "title": "Petzold, Minuet in G minor, from the Notebook for Anna Magdalena Bach, BWV Anh. 115",
+  "composer": "Christian Petzold",
+  "number": "BWV Anh. 115",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 2,
+  "source": "Mutopia Project no. 76, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=76"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Minuet in F major, BWV Anh. 113",
+  "title": "Notebook for Anna Magdalena Bach, Minuet in F major, BWV Anh. 113",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 113",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 3,
+  "source": "Mutopia Project no. 74, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=74"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Minuet in G major, BWV Anh. 116",
+  "title": "Notebook for Anna Magdalena Bach, Minuet in G major, BWV Anh. 116",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 116",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 3,
+  "source": "Mutopia Project no. 77, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=77"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Polonaise in F major, first version, BWV Anh. 117a",
+  "title": "Notebook for Anna Magdalena Bach, Polonaise in F major, first version, BWV Anh. 117a",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 117a",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 3,
+  "source": "Mutopia Project no. 1013, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1013"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Polonaise in F major, second version, BWV Anh. 117b",
+  "title": "Notebook for Anna Magdalena Bach, Polonaise in F major, second version, BWV Anh. 117b",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 117b",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 3,
+  "source": "Mutopia Project no. 1015, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1015"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Minuet in B-flat major, BWV Anh. 118",
+  "title": "Notebook for Anna Magdalena Bach, Minuet in B-flat major, BWV Anh. 118",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 118",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 3,
+  "source": "Mutopia Project no. 1014, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1014"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Polonaise in G minor, BWV Anh. 119",
+  "title": "Notebook for Anna Magdalena Bach, Polonaise in G minor, BWV Anh. 119",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 119",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 3,
+  "source": "Mutopia Project no. 1016, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1016"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Minuet in A minor, BWV Anh. 120",
+  "title": "Notebook for Anna Magdalena Bach, Minuet in A minor, BWV Anh. 120",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 120",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 3,
+  "source": "Mutopia Project no. 1612, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1612"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Minuet in C minor, BWV Anh. 121",
+  "title": "Notebook for Anna Magdalena Bach, Minuet in C minor, BWV Anh. 121",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 121",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 3,
+  "source": "Mutopia Project no. 1613, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1613"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Musette in D major, BWV Anh. 126",
+  "title": "Notebook for Anna Magdalena Bach, Musette in D major, BWV Anh. 126",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 126",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 2,
+  "source": "Mutopia Project no. 79, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=79"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, March in E-flat major, BWV Anh. 127",
+  "title": "Notebook for Anna Magdalena Bach, March in E-flat major, BWV Anh. 127",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 127",
+  "category": "Baroque",
+  "key": "E-flat major",
+  "level": 3,
+  "source": "Mutopia Project no. 1614, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1614"
+ },
+ {
+  "file": "Notebook for Anna Magdalena Bach, Polonaise in D minor, BWV Anh. 128",
+  "title": "Notebook for Anna Magdalena Bach, Polonaise in D minor, BWV Anh. 128",
+  "composer": "Anonymous",
+  "number": "BWV Anh. 128",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 3,
+  "source": "Mutopia Project no. 1615, dedicated to the public domain (CC0), typeset after: Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1615"
+ },
+ {
+  "file": "C. P. E. Bach, Rondo in E-flat major, H. 288",
+  "title": "C. P. E. Bach, Rondo in E-flat major, H. 288",
+  "composer": "Carl Philipp Emanuel Bach",
+  "number": "H. 288",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 177, dedicated to the public domain (CC0), typeset after: J. Maho, 1870s: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=177"
+ },
+ {
+  "file": "Froberger, Suite VII in E minor",
+  "title": "Froberger, Suite VII in E minor",
+  "composer": "Johann Jakob Froberger",
+  "number": "",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 5,
+  "source": "Mutopia Project no. 353, dedicated to the public domain (CC0), typeset after: Schott: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=353"
+ },
+ {
+  "file": "Handel, Overture, Aylesford Pieces No. 1",
+  "title": "Handel, Overture, Aylesford Pieces No. 1",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 4,
+  "source": "Mutopia Project no. 149, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=149"
+ },
+ {
+  "file": "Handel, Entrée, Aylesford Pieces No. 2",
+  "title": "Handel, Entrée, Aylesford Pieces No. 2",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 3,
+  "source": "Mutopia Project no. 150, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=150"
+ },
+ {
+  "file": "Handel, Gavotte, Aylesford Pieces No. 3",
+  "title": "Handel, Gavotte, Aylesford Pieces No. 3",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 2,
+  "source": "Mutopia Project no. 151, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=151"
+ },
+ {
+  "file": "Handel, Toccata, Aylesford Pieces No. 4",
+  "title": "Handel, Toccata, Aylesford Pieces No. 4",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 4,
+  "source": "Mutopia Project no. 152, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=152"
+ },
+ {
+  "file": "Handel, Fugue, Aylesford Pieces No. 5",
+  "title": "Handel, Fugue, Aylesford Pieces No. 5",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 4,
+  "source": "Mutopia Project no. 153, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=153"
+ },
+ {
+  "file": "Handel, Impertinence, Aylesford Pieces No. 6",
+  "title": "Handel, Impertinence, Aylesford Pieces No. 6",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 2,
+  "source": "Mutopia Project no. 154, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=154"
+ },
+ {
+  "file": "Handel, Concerto, Aylesford Pieces No. 7",
+  "title": "Handel, Concerto, Aylesford Pieces No. 7",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "G major",
+  "level": 4,
+  "source": "Mutopia Project no. 155, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=155"
+ },
+ {
+  "file": "Handel, Prelude, Aylesford Pieces No. 8",
+  "title": "Handel, Prelude, Aylesford Pieces No. 8",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 3,
+  "source": "Mutopia Project no. 156, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=156"
+ },
+ {
+  "file": "Handel, Minuet I, Aylesford Pieces No. 9",
+  "title": "Handel, Minuet I, Aylesford Pieces No. 9",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 2,
+  "source": "Mutopia Project no. 157, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=157"
+ },
+ {
+  "file": "Handel, Minuet II, Aylesford Pieces No. 10",
+  "title": "Handel, Minuet II, Aylesford Pieces No. 10",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 2,
+  "source": "Mutopia Project no. 158, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=158"
+ },
+ {
+  "file": "Handel, Allegro, Aylesford Pieces No. 11",
+  "title": "Handel, Allegro, Aylesford Pieces No. 11",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 4,
+  "source": "Mutopia Project no. 160, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=160"
+ },
+ {
+  "file": "Handel, Minuet, Aylesford Pieces No. 12",
+  "title": "Handel, Minuet, Aylesford Pieces No. 12",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "D major",
+  "level": 2,
+  "source": "Mutopia Project no. 161, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=161"
+ },
+ {
+  "file": "Handel, Air, Aylesford Pieces No. 13",
+  "title": "Handel, Air, Aylesford Pieces No. 13",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 2,
+  "source": "Mutopia Project no. 162, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=162"
+ },
+ {
+  "file": "Handel, Minuet I, Aylesford Pieces No. 14",
+  "title": "Handel, Minuet I, Aylesford Pieces No. 14",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 2,
+  "source": "Mutopia Project no. 163, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=163"
+ },
+ {
+  "file": "Handel, Minuet II, Aylesford Pieces No. 15",
+  "title": "Handel, Minuet II, Aylesford Pieces No. 15",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "F minor",
+  "level": 2,
+  "source": "Mutopia Project no. 164, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=164"
+ },
+ {
+  "file": "Handel, Air with Variations, Aylesford Pieces No. 16",
+  "title": "Handel, Air with Variations, Aylesford Pieces No. 16",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "F major",
+  "level": 4,
+  "source": "Mutopia Project no. 165, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=165"
+ },
+ {
+  "file": "Handel, Allemande, Aylesford Pieces No. 17",
+  "title": "Handel, Allemande, Aylesford Pieces No. 17",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 4,
+  "source": "Mutopia Project no. 166, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=166"
+ },
+ {
+  "file": "Handel, Passepied and Minuet, Aylesford Pieces No. 18",
+  "title": "Handel, Passepied and Minuet, Aylesford Pieces No. 18",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "A major",
+  "level": 2,
+  "source": "Mutopia Project no. 167, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=167"
+ },
+ {
+  "file": "Handel, Minuet, Aylesford Pieces No. 19",
+  "title": "Handel, Minuet, Aylesford Pieces No. 19",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 2,
+  "source": "Mutopia Project no. 168, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=168"
+ },
+ {
+  "file": "Handel, Sonatina, Aylesford Pieces No. 20",
+  "title": "Handel, Sonatina, Aylesford Pieces No. 20",
+  "composer": "George Frideric Handel",
+  "number": "",
+  "category": "Baroque",
+  "key": "A minor",
+  "level": 3,
+  "source": "Mutopia Project no. 169, dedicated to the public domain (CC0), typeset after: Edition Schott 1930: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=169"
+ },
+ {
+  "file": "Handel, Sonatina in B-flat major, HWV 585",
+  "title": "Handel, Sonatina in B-flat major, HWV 585",
+  "composer": "George Frideric Handel",
+  "number": "HWV 585",
+  "category": "Baroque",
+  "key": "B-flat major",
+  "level": 3,
+  "source": "Mutopia Project no. 98, dedicated to the public domain (CC0), typeset after: Handel's Werke (1859): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=98"
+ },
+ {
+  "file": "Rameau, Les tendres plaintes",
+  "title": "Rameau, Les tendres plaintes",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "D minor",
+  "level": 5,
+  "source": "Mutopia Project no. 414, dedicated to the public domain (CC0), typeset after: Durand, 1895: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=414"
+ },
+ {
+  "file": "Rameau, Les sauvages",
+  "title": "Rameau, Les sauvages",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "G minor",
+  "level": 6,
+  "source": "Mutopia Project no. 407, dedicated to the public domain (CC0), typeset after: Durand, 1895: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=407"
+ },
+ {
+  "file": "Rameau, Tambourin",
+  "title": "Rameau, Tambourin",
+  "composer": "Jean-Philippe Rameau",
+  "number": "",
+  "category": "Baroque",
+  "key": "E minor",
+  "level": 4,
+  "source": "Mutopia Project no. 487, dedicated to the public domain (CC0), typeset after: Durand, 1895: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=487"
+ },
+ {
+  "file": "Scarlatti, Sonata in C minor, K. 11",
+  "title": "Scarlatti, Sonata in C minor, K. 11",
+  "composer": "Domenico Scarlatti",
+  "number": "K. 11",
+  "category": "Baroque",
+  "key": "C minor",
+  "level": 5,
+  "source": "Mutopia Project no. 141, dedicated to the public domain (CC0), typeset after: P.J. Tonger Musik Verlag, 19th century: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=141"
+ },
+ {
+  "file": "Mozart, Fugue in E-flat major, completed by Simon Sechter, K. 153",
+  "title": "Mozart, Fugue in E-flat major, completed by Simon Sechter, K. 153",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 153",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 424, dedicated to the public domain (CC0), typeset after: Breitkopf und Härtel (1878-1887): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=424"
+ },
+ {
+  "file": "Mozart, Fugue in G minor, completed by Simon Sechter, K. 154",
+  "title": "Mozart, Fugue in G minor, completed by Simon Sechter, K. 154",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 154",
+  "category": "Classical",
+  "key": "G minor",
+  "level": 5,
+  "source": "Mutopia Project no. 425, dedicated to the public domain (CC0), typeset after: Breitkopf und Härtel (1878-1887): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=425"
+ },
+ {
+  "file": "Mozart, Sonata No. 7 in C major, first movement, K. 309",
+  "title": "Mozart, Sonata No. 7 in C major, first movement, K. 309",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 309",
+  "category": "Classical",
+  "key": "C major",
+  "level": 7,
+  "source": "Mutopia Project no. 1379, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel (1877-83): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1379"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Theme, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Theme, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 5,
+  "source": "Mutopia Project no. 614, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=614"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Variation 1, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Variation 1, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 615, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=615"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Variation 2, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Variation 2, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 616, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=616"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Variation 3, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Variation 3, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A minor",
+  "level": 6,
+  "source": "Mutopia Project no. 617, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=617"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Variation 4, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Variation 4, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 618, dedicated to the public domain (CC0), typeset after: Breitkopf & Hartel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=618"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Variation 5, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Variation 5, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 619, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=619"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, first movement, Variation 6, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, first movement, Variation 6, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 620, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=620"
+ },
+ {
+  "file": "Mozart, Sonata No. 11 in A major, second movement, K. 331",
+  "title": "Mozart, Sonata No. 11 in A major, second movement, K. 331",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 331",
+  "category": "Classical",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 613, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=613"
+ },
+ {
+  "file": "Mozart, Marche funebre in C minor, K. 453a",
+  "title": "Mozart, Marche funebre in C minor, K. 453a",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 453a",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 3,
+  "source": "Mutopia Project no. 446, dedicated to the public domain (CC0), typeset after: Reproduction of Autograph: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=446"
+ },
+ {
+  "file": "Mozart, Sonata No. 14 in C minor, first movement, K. 457",
+  "title": "Mozart, Sonata No. 14 in C minor, first movement, K. 457",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 457",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 356, dedicated to the public domain (CC0), typeset after: Schirmer, 1918, and Breitkopf & Härtel, 1878: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=356"
+ },
+ {
+  "file": "Mozart, Sonata No. 14 in C minor, second movement, K. 457",
+  "title": "Mozart, Sonata No. 14 in C minor, second movement, K. 457",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 457",
+  "category": "Classical",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 357, dedicated to the public domain (CC0), typeset after: Schirmer, 1918, and Breitkopf & Härtel, 1878: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=357"
+ },
+ {
+  "file": "Mozart, Sonata No. 14 in C minor, third movement, K. 457",
+  "title": "Mozart, Sonata No. 14 in C minor, third movement, K. 457",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 457",
+  "category": "Classical",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 358, dedicated to the public domain (CC0), typeset after: Schirmer, 1918, and Breitkopf & Härtel, 1878: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=358"
+ },
+ {
+  "file": "Mozart, Gigue in G major, K. 574",
+  "title": "Mozart, Gigue in G major, K. 574",
+  "composer": "Wolfgang Amadeus Mozart",
+  "number": "K. 574",
+  "category": "Classical",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 239, dedicated to the public domain (CC0), typeset after: Breitkopf und Härtel edition (1880s): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=239"
+ },
+ {
+  "file": "Kuhlau, Sonatina in C major, second movement, Op. 20 No. 1",
+  "title": "Kuhlau, Sonatina in C major, second movement, Op. 20 No. 1",
+  "composer": "Friedrich Kuhlau",
+  "number": "Op. 20 No. 1",
+  "category": "Classical",
+  "key": "F major",
+  "level": 4,
+  "source": "Mutopia Project no. 233, dedicated to the public domain (CC0), typeset after: B. Schott's Söhnen, 19th Century: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=233"
+ },
+ {
+  "file": "Kuhlau, Sonatina in C major, third movement, Op. 20 No. 1",
+  "title": "Kuhlau, Sonatina in C major, third movement, Op. 20 No. 1",
+  "composer": "Friedrich Kuhlau",
+  "number": "Op. 20 No. 1",
+  "category": "Classical",
+  "key": "C major",
+  "level": 4,
+  "source": "Mutopia Project no. 234, dedicated to the public domain (CC0), typeset after: B. Schott's Söhnen, 19th Century: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=234"
+ },
+ {
+  "file": "Schubert, Impromptu in C minor, D 899 No. 1",
+  "title": "Schubert, Impromptu in C minor, D 899 No. 1",
+  "composer": "Franz Schubert",
+  "number": "D 899 No. 1",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1192, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1192"
+ },
+ {
+  "file": "Schubert, Impromptu in E-flat major, D 899 No. 2",
+  "title": "Schubert, Impromptu in E-flat major, D 899 No. 2",
+  "composer": "Franz Schubert",
+  "number": "D 899 No. 2",
+  "category": "Romantic",
+  "key": "E-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 1551, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1551"
+ },
+ {
+  "file": "Schubert, Impromptu in A-flat major, D 899 No. 4",
+  "title": "Schubert, Impromptu in A-flat major, D 899 No. 4",
+  "composer": "Franz Schubert",
+  "number": "D 899 No. 4",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 1552, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1552"
+ },
+ {
+  "file": "Schubert, Impromptu in F minor, D 935 No. 1",
+  "title": "Schubert, Impromptu in F minor, D 935 No. 1",
+  "composer": "Franz Schubert",
+  "number": "D 935 No. 1",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 8,
+  "source": "Mutopia Project no. 1194, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1194"
+ },
+ {
+  "file": "Schubert, Impromptu in A-flat major, D 935 No. 2",
+  "title": "Schubert, Impromptu in A-flat major, D 935 No. 2",
+  "composer": "Franz Schubert",
+  "number": "D 935 No. 2",
+  "category": "Romantic",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 1195, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1195"
+ },
+ {
+  "file": "Schubert, Impromptu in B-flat major, D 935 No. 3",
+  "title": "Schubert, Impromptu in B-flat major, D 935 No. 3",
+  "composer": "Franz Schubert",
+  "number": "D 935 No. 3",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 1721, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1721"
+ },
+ {
+  "file": "Schubert, Impromptu in F minor, D 935 No. 4",
+  "title": "Schubert, Impromptu in F minor, D 935 No. 4",
+  "composer": "Franz Schubert",
+  "number": "D 935 No. 4",
+  "category": "Romantic",
+  "key": "F minor",
+  "level": 8,
+  "source": "Mutopia Project no. 1689, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1888: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1689"
+ },
+ {
+  "file": "Mendelssohn, Song without Words in F-sharp minor, Op. 19 No. 5",
+  "title": "Mendelssohn, Song without Words in F-sharp minor, Op. 19 No. 5",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 19 No. 5",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 7,
+  "source": "Mutopia Project no. 989, dedicated to the public domain (CC0), typeset after: Novello, Ewer & Co., ca 1880: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=989"
+ },
+ {
+  "file": "Mendelssohn, Song without Words “Venetian Boat Song”, Op. 30 No. 6",
+  "title": "Mendelssohn, Song without Words “Venetian Boat Song”, Op. 30 No. 6",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 30 No. 6",
+  "category": "Romantic",
+  "key": "F-sharp minor",
+  "level": 5,
+  "source": "Mutopia Project no. 1741, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1874-1877: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1741"
+ },
+ {
+  "file": "Mendelssohn, Song without Words “Folk Song”, Op. 53 No. 5",
+  "title": "Mendelssohn, Song without Words “Folk Song”, Op. 53 No. 5",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 53 No. 5",
+  "category": "Romantic",
+  "key": "A minor",
+  "level": 7,
+  "source": "Mutopia Project no. 592, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=592"
+ },
+ {
+  "file": "Mendelssohn, Song without Words in F major, Op. 85 No. 1",
+  "title": "Mendelssohn, Song without Words in F major, Op. 85 No. 1",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 85 No. 1",
+  "category": "Romantic",
+  "key": "F major",
+  "level": 6,
+  "source": "Mutopia Project no. 1744, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, 1874-1877: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1744"
+ },
+ {
+  "file": "Mendelssohn, Song without Words in C major, Op. 102 No. 3",
+  "title": "Mendelssohn, Song without Words in C major, Op. 102 No. 3",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 102 No. 3",
+  "category": "Romantic",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 589, dedicated to the public domain (CC0), typeset after: Breitkopf & Härtel, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=589"
+ },
+ {
+  "file": "Mendelssohn, Scherzo in E minor, Op. 16 No. 2",
+  "title": "Mendelssohn, Scherzo in E minor, Op. 16 No. 2",
+  "composer": "Felix Mendelssohn",
+  "number": "Op. 16 No. 2",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1653, dedicated to the public domain (CC0), typeset after: http://imslp.org/wiki/Image:Mendelssohn_-_Op.16_-_3_Caprices.pdf: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1653"
+ },
+ {
+  "file": "Chopin, Prelude in D-flat major “Raindrop”, Op. 28 No. 15",
+  "title": "Chopin, Prelude in D-flat major “Raindrop”, Op. 28 No. 15",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 15",
+  "category": "Romantic",
+  "key": "D-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 471, dedicated to the public domain (CC0), typeset after: Edition Peters: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=471"
+ },
+ {
+  "file": "Chopin, Prelude in E minor, Op. 28 No. 4",
+  "title": "Chopin, Prelude in E minor, Op. 28 No. 4",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 4",
+  "category": "Romantic",
+  "key": "E minor",
+  "level": 4,
+  "source": "Mutopia Project no. 921, dedicated to the public domain (CC0), typeset after: Peters, Herrmann Scholtz, 1900b: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=921"
+ },
+ {
+  "file": "Chopin, Prelude in B minor, Op. 28 No. 6",
+  "title": "Chopin, Prelude in B minor, Op. 28 No. 6",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 28 No. 6",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 4,
+  "source": "Mutopia Project no. 469, dedicated to the public domain (CC0), typeset after: Edition Peters: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=469"
+ },
+ {
+  "file": "Chopin, Prelude in C-sharp minor, Op. 45",
+  "title": "Chopin, Prelude in C-sharp minor, Op. 45",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 45",
+  "category": "Romantic",
+  "key": "C-sharp minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1776, dedicated to the public domain (CC0), typeset after: Edition by Herrmann Scholtz (1845-1918): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1776"
+ },
+ {
+  "file": "Chopin, Sonata No. 2 in B-flat minor, fourth movement, Op. 35",
+  "title": "Chopin, Sonata No. 2 in B-flat minor, fourth movement, Op. 35",
+  "composer": "Frédéric Chopin",
+  "number": "Op. 35",
+  "category": "Romantic",
+  "key": "B-flat minor",
+  "level": 9,
+  "source": "Mutopia Project no. 1727, dedicated to the public domain (CC0), typeset after: Peters, Herrmann Scholtz, 1900c: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1727"
+ },
+ {
+  "file": "Schumann, Glückes genug (Happy Enough), Op. 15 No. 5",
+  "title": "Schumann, Glückes genug (Happy Enough), Op. 15 No. 5",
+  "composer": "Robert Schumann",
+  "number": "Op. 15 No. 5",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 5,
+  "source": "Mutopia Project no. 372, dedicated to the public domain (CC0), typeset after: Leichte Stucke, 1900: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=372"
+ },
+ {
+  "file": "Schumann, Romance in F-sharp major, Op. 28 No. 2",
+  "title": "Schumann, Romance in F-sharp major, Op. 28 No. 2",
+  "composer": "Robert Schumann",
+  "number": "Op. 28 No. 2",
+  "category": "Romantic",
+  "key": "F-sharp major",
+  "level": 6,
+  "source": "Mutopia Project no. 314, dedicated to the public domain (CC0), typeset after: Ed. Peters: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=314"
+ },
+ {
+  "file": "Brahms, Waltz in G major, Op. 39 No. 10",
+  "title": "Brahms, Waltz in G major, Op. 39 No. 10",
+  "composer": "Johannes Brahms",
+  "number": "Op. 39 No. 10",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 5,
+  "source": "Mutopia Project no. 2164, dedicated to the public domain (CC0), typeset after: Winterthur & Leipzig: J. Rieter-Biedermann c.1866: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2164"
+ },
+ {
+  "file": "Gottschalk, The Dying Swan, Op. 100",
+  "title": "Gottschalk, The Dying Swan, Op. 100",
+  "composer": "Louis Moreau Gottschalk",
+  "number": "Op. 100",
+  "category": "Romantic",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 942, dedicated to the public domain (CC0), typeset after: Kunkel Brothers, 1870: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=942"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, January: By the Hearth, Op. 37a No. 1",
+  "title": "Tchaikovsky, The Seasons, January: By the Hearth, Op. 37a No. 1",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 1",
+  "category": "Romantic",
+  "key": "A major",
+  "level": 6,
+  "source": "Mutopia Project no. 1171, dedicated to the public domain (CC0), typeset after: Rob. Forberg, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1171"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, February: Carnival, Op. 37a No. 2",
+  "title": "Tchaikovsky, The Seasons, February: Carnival, Op. 37a No. 2",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 2",
+  "category": "Romantic",
+  "key": "D major",
+  "level": 8,
+  "source": "Mutopia Project no. 1398, dedicated to the public domain (CC0), typeset after: Rob. Forberg, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1398"
+ },
+ {
+  "file": "Tchaikovsky, The Seasons, August: Harvest, Op. 37a No. 8",
+  "title": "Tchaikovsky, The Seasons, August: Harvest, Op. 37a No. 8",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 37a No. 8",
+  "category": "Romantic",
+  "key": "B minor",
+  "level": 8,
+  "source": "Mutopia Project no. 803, dedicated to the public domain (CC0), typeset after: Rob. Forberg, Leipzig: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=803"
+ },
+ {
+  "file": "Tchaikovsky, Dumka, Op. 59",
+  "title": "Tchaikovsky, Dumka, Op. 59",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "number": "Op. 59",
+  "category": "Romantic",
+  "key": "C minor",
+  "level": 8,
+  "source": "Mutopia Project no. 341, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=341"
+ },
+ {
+  "file": "Albéniz, Rumores de la Caleta (Malagueña), Op. 71 No. 6",
+  "title": "Albéniz, Rumores de la Caleta (Malagueña), Op. 71 No. 6",
+  "composer": "Isaac Albéniz",
+  "number": "Op. 71 No. 6",
+  "category": "Romantic",
+  "key": "D minor",
+  "level": 6,
+  "source": "Mutopia Project no. 898, dedicated to the public domain (CC0), typeset after: Union Musical Española: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=898"
+ },
+ {
+  "file": "Rimsky-Korsakov, Fugue on B-A-C-H, Op. 17 No. 6",
+  "title": "Rimsky-Korsakov, Fugue on B-A-C-H, Op. 17 No. 6",
+  "composer": "Nikolai Rimsky-Korsakov",
+  "number": "Op. 17 No. 6",
+  "category": "Romantic",
+  "key": "G minor",
+  "level": 7,
+  "source": "Mutopia Project no. 1271, dedicated to the public domain (CC0), typeset after: Transcription: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1271"
+ },
+ {
+  "file": "Johann Strauss II, Thunder and Lightning Polka, Op. 324",
+  "title": "Johann Strauss II, Thunder and Lightning Polka, Op. 324",
+  "composer": "Johann Strauss II",
+  "number": "Op. 324",
+  "category": "Romantic",
+  "key": "G major",
+  "level": 5,
+  "source": "Mutopia Project no. 610, dedicated to the public domain (CC0), typeset after: C. M. Cady, Pub. 1878: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=610"
+ },
+ {
+  "file": "Satie, Gymnopédie No. 2",
+  "title": "Satie, Gymnopédie No. 2",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "C major",
+  "level": 3,
+  "source": "Mutopia Project no. 38, dedicated to the public domain (CC0), typeset after: Dover Edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=38"
+ },
+ {
+  "file": "Satie, Gymnopédie No. 3",
+  "title": "Satie, Gymnopédie No. 3",
+  "composer": "Erik Satie",
+  "number": "",
+  "category": "Modern",
+  "key": "A minor",
+  "level": 3,
+  "source": "Mutopia Project no. 39, dedicated to the public domain (CC0), typeset after: Dover Edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=39"
+ },
+ {
+  "file": "Joplin, Elite Syncopations",
+  "title": "Joplin, Elite Syncopations",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "F major",
+  "level": 6,
+  "source": "Mutopia Project no. 1540, dedicated to the public domain (CC0), typeset after: John Stark & Son: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1540"
+ },
+ {
+  "file": "Joplin, Pineapple Rag",
+  "title": "Joplin, Pineapple Rag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 1899, dedicated to the public domain (CC0), typeset after: Seminary Music Co., 1908.: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1899"
+ },
+ {
+  "file": "Joplin, Something Doing",
+  "title": "Joplin, Something Doing",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "F major",
+  "level": 6,
+  "source": "Mutopia Project no. 1541, dedicated to the public domain (CC0), typeset after: Val. A. Reis Music Co.: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1541"
+ },
+ {
+  "file": "Joplin, The Strenuous Life",
+  "title": "Joplin, The Strenuous Life",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 1542, dedicated to the public domain (CC0), typeset after: John Stark & Son: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1542"
+ },
+ {
+  "file": "Joplin, Wall Street Rag",
+  "title": "Joplin, Wall Street Rag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 1543, dedicated to the public domain (CC0), typeset after: Seminary Music Co. 112 W. 38th N.Y.: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1543"
+ },
+ {
+  "file": "Joplin, A Breeze from Alabama",
+  "title": "Joplin, A Breeze from Alabama",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "C major",
+  "level": 6,
+  "source": "Mutopia Project no. 485, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=485"
+ },
+ {
+  "file": "Joplin, Bethena",
+  "title": "Joplin, Bethena",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 463, dedicated to the public domain (CC0), typeset after: Original Manuscript: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=463"
+ },
+ {
+  "file": "Joplin, Eugenia",
+  "title": "Joplin, Eugenia",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 496, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=496"
+ },
+ {
+  "file": "Joplin, Magnetic Rag",
+  "title": "Joplin, Magnetic Rag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "B-flat major",
+  "level": 7,
+  "source": "Mutopia Project no. 441, dedicated to the public domain (CC0), typeset after: Original edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=441"
+ },
+ {
+  "file": "Joplin, Original Rags",
+  "title": "Joplin, Original Rags",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "G major",
+  "level": 6,
+  "source": "Mutopia Project no. 345, dedicated to the public domain (CC0), typeset after: Unknown: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=345"
+ },
+ {
+  "file": "Joplin, Peacherine Rag",
+  "title": "Joplin, Peacherine Rag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "E-flat major",
+  "level": 5,
+  "source": "Mutopia Project no. 335, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=335"
+ },
+ {
+  "file": "Joplin, Search-Light Rag",
+  "title": "Joplin, Search-Light Rag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 275, dedicated to the public domain (CC0), typeset after: Reproduction of original edition (1907): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=275"
+ },
+ {
+  "file": "Joplin, Solace",
+  "title": "Joplin, Solace",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "F major",
+  "level": 6,
+  "source": "Mutopia Project no. 482, dedicated to the public domain (CC0), typeset after: Original Manuscript (1909): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=482"
+ },
+ {
+  "file": "Joplin, Sugar Cane",
+  "title": "Joplin, Sugar Cane",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 467, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=467"
+ },
+ {
+  "file": "Joplin, Sun Flower Slow Drag",
+  "title": "Joplin, Sun Flower Slow Drag",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "B-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 465, dedicated to the public domain (CC0): https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=465"
+ },
+ {
+  "file": "Joplin, The Easy Winners",
+  "title": "Joplin, The Easy Winners",
+  "composer": "Scott Joplin",
+  "number": "",
+  "category": "Ragtime",
+  "key": "A-flat major",
+  "level": 6,
+  "source": "Mutopia Project no. 352, dedicated to the public domain (CC0), typeset after: Reproduction of Original Edition: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=352"
+ }
+]
