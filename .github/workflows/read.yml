@@ -3,7 +3,7 @@
 name: Read
 on:
   push:
-    paths: [scores/**, pieces.json, setup.sh, read.py, wordreader.py, .github/workflows/read.yml]
+    paths: [scores/**, pieces.json, again.txt, setup.sh, read.py, wordreader.py, .github/workflows/read.yml]
   workflow_dispatch:
 concurrency:
   group: read-${{ github.ref }}
@@ -75,12 +75,14 @@ jobs:
       - uses: actions/download-artifact@v8
         with: { pattern: part-*, path: parts, merge-multiple: true }
       - run: |
-          mkdir -p readings parts
-          for part in parts/*.tar; do [ -e "$part" ] && tar -xf "$part" -C readings; done
+          mkdir -p readings parts new
+          for part in parts/*.tar; do [ -e "$part" ] && tar -xf "$part" -C new; done
+          python3 read.py done new
+          cp -R new/. readings/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add readings
+          git add -A readings again.txt 2>/dev/null || git add -A readings  # without a list
           git diff --cached --quiet && { echo "Nothing new was read"; exit 0; }
-          git commit -qm "Read $(git diff --cached --name-only | wc -l) pages"
+          git commit -qm "Read $(git diff --cached --name-only readings | wc -l) pages"
           for _ in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; done
           exit 1

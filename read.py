@@ -2,11 +2,13 @@
 
     python read.py list              says how many pages are left, and into how many parts to split them
     python read.py read <part> <of>  reads one part of them into out/
+    python read.py done <folder>     takes the pages which were read into that folder off the list in again.txt
 
 A reading is readings/<piece>/<page>.json.gz: what homr saw and what copisteria saw, both as MusicXML, and the words,
 fingerings and pedal signs that wordreader.py found. null instead of MusicXML means that no music was found.
 A page on which a reader stopped gets no reading, so the next run tries it again. To read only the words again, put null
-in their place.
+in their place. When homr has become better, write the pages it should read again into again.txt, as <piece>/<page>: what
+is there stays in use until then.
 """
 from __future__ import annotations
 
@@ -24,6 +26,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
+AGAIN = HERE / "again.txt"
 #: Machines that GitHub gives one account at the same time
 MACHINES = 20
 #: Setting up a machine takes about as long as reading a few pages
@@ -46,15 +49,23 @@ def known(name: str, number: int) -> list | None:
     return json.loads(gzip.decompress(path.read_bytes())) if path.exists() else None
 
 
+def again() -> list[str]:
+    return AGAIN.read_text().splitlines() if AGAIN.exists() else []
+
+
 def missing() -> list[tuple[str, int]]:
-    """Piece and page, from 1. Those of which only the words are missing come last."""
+    """Piece and page, from 1. Those of which only the words are missing come last, and then those for homr to read again."""
     import pypdfium2
 
-    found = []
+    found, better = [], set(again())
     for piece in json.loads((HERE / "pieces.json").read_text()):
         name = piece["file"]
         pages = len(pypdfium2.PdfDocument(HERE / "scores" / f"{name}.pdf"))
-        found += [(r is not None, name, n) for n in range(1, pages + 1) if (r := known(name, n)) is None or r[2] is None]
+        for n in range(1, pages + 1):
+            if (r := known(name, n)) is None or r[2] is None:
+                found.append((r is not None, name, n))
+            elif f"{name}/{n}" in better:
+                found.append((2, name, n))
     return [(name, n) for _, name, n in sorted(found, key=lambda f: f[0])]
 
 
@@ -139,9 +150,9 @@ def read(page: tuple[str, int]) -> str | None:
             with DRAWING:
                 draw(name, number, picture)
             before = known(name, number)
-            readers = (words,) if before else (homr, copisteria, words)
+            readers = (homr, copisteria, words) if not before else (words,) if before[2] is None else (homr,)
             read_now = [r.result() for r in [together.submit(reader, picture, work) for reader in readers]]
-            reading = [*(before or [])[:2], *read_now]
+            reading = [read_now[0] or before[0], *before[1:]] if readers == (homr,) else [*(before or [])[:2], *read_now]
         saved = OUT / name / f"{number}.json.gz"
         saved.parent.mkdir(parents=True, exist_ok=True)
         saved.write_bytes(gzip.compress(json.dumps(reading).encode(), mtime=0))
@@ -152,7 +163,18 @@ def read(page: tuple[str, int]) -> str | None:
         return f"{name}, page {number}"
 
 
+def done(folder: Path) -> None:
+    read_now = {f"{p.parent.name}/{p.name.split('.')[0]}" for p in folder.glob("*/*.json.gz")}
+    if left := [page for page in again() if page not in read_now]:
+        AGAIN.write_text("\n".join(left) + "\n")
+    else:
+        AGAIN.unlink(missing_ok=True)
+
+
 def main() -> int:
+    if sys.argv[1] == "done":
+        done(Path(sys.argv[2]))
+        return 0
     pages = missing()
     if sys.argv[1] == "list":
         parts = min(MACHINES, -(-len(pages) // PAGES_WORTH_A_MACHINE))
