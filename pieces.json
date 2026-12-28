@@ -8547,7 +8547,7 @@
   "key": "C major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op18-schumann-robert"
+  "source": "Peters, Robert Schumanns Werke, ed. Alfred Dörffel and Richard Schmidt, vol. 1, from the Internet Archive: https://archive.org/details/robschumannswerk01schu"
  },
  {
   "file": "Schumann, Fantasy Piece in C minor (No. 3), Op. 111 No. 3",
@@ -8569,7 +8569,7 @@
   "key": "B-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-aus-wien-op26-schumann-robert"
+  "source": "Peters, Robert Schumanns Werke, ed. Alfred Dörffel and Richard Schmidt, vol. 3, from the Internet Archive: https://archive.org/details/robschumannswerk03schu"
  },
  {
   "file": "Schumann, Fugue in F major, Op. 72 No. 4",
@@ -8668,7 +8668,7 @@
   "key": "G minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Simrock, first edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-rhapsodies-op79-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke02brah"
  },
  {
   "file": "Brahms, Ballade in G minor, Op. 118 No. 3",
@@ -8679,7 +8679,7 @@
   "key": "G minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke02brah"
  },
  {
   "file": "Brahms, Intermezzo in E-flat minor, Op. 118 No. 6",
@@ -8690,7 +8690,7 @@
   "key": "E-flat minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke02brah"
  },
  {
   "file": "Franck, Prélude, Choral et Fugue, M. 21",
@@ -10087,7 +10087,7 @@
   "key": "F minor",
   "level": 9,
   "levelFrom": "Henle",
-  "source": "first edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no3-op5-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke01brah"
  },
  {
   "file": "Brahms, Intermezzo in F minor, Op. 118 No. 4",
@@ -10098,7 +10098,7 @@
   "key": "F minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke02brah"
  },
  {
   "file": "Brahms, Capriccio in F-sharp minor, Op. 76 No. 1",
@@ -13310,7 +13310,7 @@
   "key": "A-flat major",
   "level": 8,
   "levelFrom": "pianolibrary.org",
-  "source": "Breitkopf & Härtel, Schumanns Werke, ed. Clara Schumann, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op9-schumann-robert"
+  "source": "Peters, Robert Schumanns Werke, ed. Alfred Dörffel and Richard Schmidt, vol. 2, from the Internet Archive: https://archive.org/details/robschumannswerk02schu"
  },
  {
   "file": "Schumann, Fantasy Piece in A-flat major, Op. 111 No. 2",
@@ -13442,7 +13442,7 @@
   "key": "A minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke02brah"
  },
  {
   "file": "Brahms, Romance in F major, Op. 118 No. 5",
@@ -13453,7 +13453,7 @@
   "key": "F major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Simrock, first edition, 1893, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-klavierstcke-op118-brahms-johannes"
+  "source": "Peters, c. 1910, ed. Emil von Sauer, from the Internet Archive: https://archive.org/details/klavierwerke02brah"
  },
  {
   "file": "Brahms, Capriccio in B minor, Op. 76 No. 2",
