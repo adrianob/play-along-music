@@ -27,6 +27,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 AGAIN = HERE / "again.txt"
+#: In a reading whose notes are known from the file it was typeset from. Reading it again would only add mistakes.
+EXACT = '<miscellaneous-field name="notes">exact</miscellaneous-field>'
 #: Machines that GitHub gives one account at the same time
 MACHINES = 20
 #: Setting up a machine takes about as long as reading a few pages
@@ -64,7 +66,7 @@ def missing() -> list[tuple[str, int]]:
         for n in range(1, pages + 1):
             if (r := known(name, n)) is None or r[2] is None:
                 found.append((r is not None, name, n))
-            elif f"{name}/{n}" in better:
+            elif f"{name}/{n}" in better and EXACT not in (r[0] or ""):
                 found.append((2, name, n))
     return [(name, n) for _, name, n in sorted(found, key=lambda f: f[0])]
 
