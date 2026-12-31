@@ -36,6 +36,11 @@ EXACT = '<miscellaneous-field name="notes">exact</miscellaneous-field>'
 MACHINES = 20
 #: Setting up a machine takes about as long as reading a few pages
 PAGES_WORTH_A_MACHINE = 3
+#: Some of GitHub's machines are three times as fast as others. With small parts, the fast ones take more of them. A part
+#: this size takes 15 to 40 minutes, of which one is for setting up.
+PAGES_IN_A_PART = 100
+#: So many parts GitHub allows in one run
+MOST_PARTS = 256
 #: Two pages at once, each with half of the four processors
 AT_ONCE = 2
 THREADS = {name: "2" for name in ("HOMR_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")}
@@ -195,9 +200,9 @@ def main() -> int:
         return 0
     pages = missing()
     if sys.argv[1] == "list":
-        parts = min(MACHINES, -(-len(pages) // PAGES_WORTH_A_MACHINE))
+        parts = min(max(min(MACHINES, -(-len(pages) // PAGES_WORTH_A_MACHINE)), -(-len(pages) // PAGES_IN_A_PART)), MOST_PARTS)
         print(f"parts={json.dumps(list(range(parts)))}", f"of={parts}", sep="\n")
-        print(f"{len(pages)} pages to read on {parts} machines", file=sys.stderr)
+        print(f"{len(pages)} pages to read in {parts} parts", file=sys.stderr)
         return 0
     part, of = int(sys.argv[2]), int(sys.argv[3])
     until = time.monotonic() + BEGIN_WITHIN
