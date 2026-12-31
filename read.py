@@ -7,8 +7,9 @@
 A reading is readings/<piece>/<page>.json.gz: what homr saw and what copisteria saw, both as MusicXML, and the words,
 fingerings and pedal signs that wordreader.py found. null instead of MusicXML means that no music was found.
 A page on which a reader stopped gets no reading, so the next run tries it again. To read only the words again, put null
-in their place. When homr has become better, write the pages it should read again into again.txt, as <piece>/<page>: what
-is there stays in use until then.
+in their place. When homr or copisteria has become better, write the pages they should read again into again.txt, as
+<piece>/<page>: what is there stays in use until then. Where homr's earlier reading was better (keep.txt), only copisteria
+reads again. Exact notes belong in notes/, never into a reading, where the next one would replace them.
 """
 from __future__ import annotations
 
@@ -27,7 +28,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 AGAIN = HERE / "again.txt"
-#: In a reading whose notes are known from the file it was typeset from. Reading it again would only add mistakes.
+#: Pages where an earlier reading of homr's is better than what it finds now: whitening the paper costs them notes
+KEEP = HERE / "keep.txt"
+#: In a reading into which exact notes were put, as was done once. They may only be read over if notes/ has them too.
 EXACT = '<miscellaneous-field name="notes">exact</miscellaneous-field>'
 #: Machines that GitHub gives one account at the same time
 MACHINES = 20
@@ -55,8 +58,14 @@ def again() -> list[str]:
     return AGAIN.read_text().splitlines() if AGAIN.exists() else []
 
 
+def keeps(name: str, number: int, before: list) -> bool:
+    """Whether what homr saw there stays"""
+    known = any((HERE / "notes" / f"{name}.{kind}").exists() for kind in ("jsonl.gz", "mxl"))
+    return EXACT in (before[0] or "") and not known or KEEP.exists() and f"{name}/{number}" in KEEP.read_text().splitlines()
+
+
 def missing() -> list[tuple[str, int]]:
-    """Piece and page, from 1. Those of which only the words are missing come last, and then those for homr to read again."""
+    """Piece and page, from 1. Those of which only the words are missing come last, and then those to read again."""
     import pypdfium2
 
     found, better = [], set(again())
@@ -66,7 +75,7 @@ def missing() -> list[tuple[str, int]]:
         for n in range(1, pages + 1):
             if (r := known(name, n)) is None or r[2] is None:
                 found.append((r is not None, name, n))
-            elif f"{name}/{n}" in better and EXACT not in (r[0] or ""):
+            elif f"{name}/{n}" in better:
                 found.append((2, name, n))
     return [(name, n) for _, name, n in sorted(found, key=lambda f: f[0])]
 
@@ -152,9 +161,16 @@ def read(page: tuple[str, int]) -> str | None:
             with DRAWING:
                 draw(name, number, picture)
             before = known(name, number)
-            readers = (homr, copisteria, words) if not before else (words,) if before[2] is None else (homr,)
-            read_now = [r.result() for r in [together.submit(reader, picture, work) for reader in readers]]
-            reading = [read_now[0] or before[0], *before[1:]] if readers == (homr,) else [*(before or [])[:2], *read_now]
+            if not before:
+                readers = (homr, copisteria, words)
+            elif before[2] is None:
+                readers = (words,)
+            else:
+                readers = (copisteria,) if keeps(name, number, before) else (homr, copisteria)
+            read_now = {r: found.result() for r, found in [(r, together.submit(r, picture, work)) for r in readers]}
+            reading = [read_now.get(r) or (before[i] if before else None) for i, r in enumerate((homr, copisteria, words))]
+            if words in read_now:
+                reading[2] = read_now[words]  # a page may have none
         saved = OUT / name / f"{number}.json.gz"
         saved.parent.mkdir(parents=True, exist_ok=True)
         saved.write_bytes(gzip.compress(json.dumps(reading).encode(), mtime=0))

@@ -37,6 +37,12 @@ a song that is still in copyright needs the permission of the song's owner.
 Popular songs were published in the United States by 1930 and are in the public domain there. Other countries may differ.
 Look at the copyright line on the page: later printings can hold a newer arrangement.
 
+## Reading again
+
+`again.txt` lists pages to read once more, after a reader has become better. A reading holds only what the readers saw.
+Exact notes of typeset pieces are in `notes/`, and are put in whenever a piece is compiled, so a new reading can't lose them.
+`keep.txt` names pages on which an earlier reading of homr's is better than what it finds now.
+
 ## The readers
 
 [homr](https://github.com/adrianob/homr) and [copisteria](https://github.com/adrianob/copisteria), forks of the original
