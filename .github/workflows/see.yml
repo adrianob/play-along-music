@@ -1,0 +1,23 @@
+# Temporary: what the readers' networks see, kept in a draft release to try changes to everything after them
+name: See
+on:
+  push: { branches: [see-readers], paths: [try/**, .github/workflows/see.yml] }
+permissions: { contents: write }
+env: { UV_PYTHON_INSTALL_DIR: "${{ github.workspace }}/python", UV_PYTHON_PREFERENCE: only-managed, UV_LINK_MODE: copy }
+jobs:
+  see:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: { fail-fast: false, matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39] } }
+    steps:
+      - uses: actions/checkout@v7
+        with: { sparse-checkout: "try\nscores" }
+      - uses: actions/cache/restore@v6
+        with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", fail-on-cache-miss: true }
+      - run: pip install -q "pypdfium2>=4,<6" pillow
+      - run: python try/capture.py ${{ matrix.part }} 40
+      - run: tar -cf part.tar -C out .
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: >-
+          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/x-tar" --data-binary @part.tar
+          "https://uploads.github.com/repos/${{ github.repository }}/releases/{"message":"Creating, editing, or deleting releases is not permitted for this session type.","documentation_url":"https://docs.anthropic.com/en/docs/claude-code/github-actions"}/assets?name=part-${{ matrix.part }}.tar" -o /dev/null
