@@ -12,18 +12,12 @@ def one(p):
             d = Path(d); pic = d / "page.png"
             with read.DRAWING: read.draw(name, int(n), pic)
             def homr():
-                c = d / "homr.png"; c.write_bytes(pic.read_bytes()); kept = to / f"{n}.pkl.xz"
+                c = d / "homr.png"; c.write_bytes(pic.read_bytes()); kept = to / f"{n}.views.xz"
                 go = lambda *a: read.run([H, *a], HERE / "homr", d / "homr.log")
-                code = go(HERE / "try/capture_homr.py", c, kept)
-                if code == 2 and read.toned(pic, c): code = go(HERE / "try/capture_homr.py", c, kept); (to / f"{n}.toned").touch()
+                code = go(HERE / "try/capture_views.py", c, kept)
+                if code == 2 and read.toned(pic, c): code = go(HERE / "try/capture_views.py", c, kept); (to / f"{n}.toned").touch()
                 if code: return (d / "homr.log").read_text()[-600:]
-                (to / f"{n}.homr.xml.gz").write_bytes(gzip.compress(c.with_suffix(".musicxml").read_bytes()))
-                if go(HERE / "try/stage2.py", c, kept, "replay", to / f"{n}.raw.xz"): return "stage2 " + (d / "homr.log").read_text()[-600:]
-            def cop():
-                xml = read.copisteria(pic, d)
-                if xml: (to / f"{n}.cop.xml.gz").write_bytes(gzip.compress(xml.encode()))
-                for x in d.glob("page.dets_*.json"): (to / f"{n}.{x.name[5:]}.gz").write_bytes(gzip.compress(x.read_bytes()))
-            a, b = two.submit(homr), two.submit(cop); w = a.result(); b.result()
+            w = homr()
             print(name, n, f"{time.monotonic() - t:.0f} s", w or "", flush=True)
     except Exception as e: print(name, n, repr(e)[:500], flush=True)
 pages = json.loads((HERE / "try/pages.json").read_text())

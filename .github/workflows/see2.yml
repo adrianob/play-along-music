@@ -1,9 +1,9 @@
-# Temporary: what the readers' networks see, kept in the branch see-readers-data to try changes to everything after them
-name: See
+# Temporary: what the readers' networks see, kept in the branch see-views-data to try changes to everything after them
+name: See again
 on:
-  push: { branches: [see-readers], paths: [try/**, .github/workflows/see.yml] }
+  push: { branches: [see-views], paths: [try/**, .github/workflows/see2.yml] }
 permissions: { contents: read }
-concurrency: { group: see, cancel-in-progress: true }
+concurrency: { group: see-views, cancel-in-progress: true }
 env: { UV_PYTHON_INSTALL_DIR: "${{ github.workspace }}/python", UV_PYTHON_PREFERENCE: only-managed, UV_LINK_MODE: copy }
 jobs:
   see:
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/download-artifact@v8
         with: { pattern: part-*, path: parts, merge-multiple: true }
       - run: |
-          git switch -q --orphan see-readers-data
+          git switch -q --orphan see-views-data
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add parts && git commit -qm "Temporary: what the readers see" && git push -qf origin see-readers-data
+          git add parts && git commit -qm "Temporary: what the readers see" && git push -qf origin see-views-data
