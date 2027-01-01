@@ -1,0 +1,19 @@
+# Temporary: puts what the runs "See" and "See again" kept into branches
+name: Save
+on:
+  push: { branches: [see-save], paths: [.github/workflows/save.yml] }
+permissions: { contents: write, actions: read }
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    strategy: { matrix: { include: [ { run: "53150262617", to: see-readers-data }, { run: "53150530451", to: see-views-data } ] } }
+    steps:
+      - uses: actions/checkout@v7
+        with: { sparse-checkout: .github }
+      - uses: actions/download-artifact@v8
+        with: { pattern: "*", path: parts, merge-multiple: true, run-id: "${{ matrix.run }}", github-token: "${{ github.token }}" }
+      - run: |
+          git switch -q --orphan ${{ matrix.to }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse parts && git commit -qm "Temporary: what the readers see" && git push -qf origin ${{ matrix.to }}
