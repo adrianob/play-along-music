@@ -1,0 +1,22 @@
+# Temporary: reads practice pages for the reader's training. The results are encrypted and kept for a day.
+name: Practice
+on: { push: { branches: [practice] } }
+permissions: { contents: read }
+concurrency: { group: practice, cancel-in-progress: true }
+env: { UV_PYTHON_INSTALL_DIR: "${{ github.workspace }}/python", UV_PYTHON_PREFERENCE: only-managed, UV_LINK_MODE: copy }
+jobs:
+  practice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache/restore@v6
+        with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", fail-on-cache-miss: true }
+      - run: mkdir -p oli && curl -sfL --retry 3 https://github.com/ufal/olimpic-icdar24/releases/download/datasets/olimpic-1.0-scanned.2024-02-12.tar.gz | tar -xz -C oli
+      - run: homr-env/bin/python try/read.py ${{ matrix.part }} 40
+      - if: always()
+        run: tar -cf out.tar -C out . && openssl cms -encrypt -binary -aes-256-cbc -stream -outform DER -in out.tar -out "part-${{ matrix.part }}.cms" try/cert.pem
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: "part-${{ matrix.part }}", path: "part-${{ matrix.part }}.cms", retention-days: 1 }
