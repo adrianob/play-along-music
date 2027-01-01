@@ -1,8 +1,9 @@
-# Temporary: what the readers' networks see, kept in a draft release to try changes to everything after them
+# Temporary: what the readers' networks see, kept in the branch see-readers-data to try changes to everything after them
 name: See
 on:
   push: { branches: [see-readers], paths: [try/**, .github/workflows/see.yml] }
-permissions: { contents: write }
+permissions: { contents: read }
+concurrency: { group: see, cancel-in-progress: true }
 env: { UV_PYTHON_INSTALL_DIR: "${{ github.workspace }}/python", UV_PYTHON_PREFERENCE: only-managed, UV_LINK_MODE: copy }
 jobs:
   see:
@@ -16,8 +17,21 @@ jobs:
         with: { path: "homr\nhomr-env\ncopisteria\ncopisteria-env\npython", key: "readers-${{ hashFiles('setup.sh') }}", fail-on-cache-miss: true }
       - run: pip install -q "pypdfium2>=4,<6" pillow
       - run: python try/capture.py ${{ matrix.part }} 40
-      - run: tar -cf part.tar -C out .
-      - env: { GH_TOKEN: "${{ github.token }}" }
-        run: >-
-          curl -fsS --retry 3 -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/x-tar" --data-binary @part.tar
-          "https://uploads.github.com/repos/${{ github.repository }}/releases/{"message":"Creating, editing, or deleting releases is not permitted for this session type.","documentation_url":"https://docs.anthropic.com/en/docs/claude-code/github-actions"}/assets?name=part-${{ matrix.part }}.tar" -o /dev/null
+      - run: find out -name "*.pkl.xz" -delete; tar -cf "part-${{ matrix.part }}.tar" -C out .
+      - uses: actions/upload-artifact@v7
+        with: { name: "part-${{ matrix.part }}", path: "part-${{ matrix.part }}.tar", retention-days: 3 }
+  save:
+    needs: see
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v7
+        with: { sparse-checkout: try }
+      - uses: actions/download-artifact@v8
+        with: { pattern: part-*, path: parts, merge-multiple: true }
+      - run: |
+          git switch -q --orphan see-readers-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add parts && git commit -qm "Temporary: what the readers see" && git push -qf origin see-readers-data
