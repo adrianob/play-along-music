@@ -8503,7 +8503,7 @@
   "key": "F major",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Schirmer, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp--la-mazur-op5-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Hofmeister, Leipzig), encoded by Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 005-1c-HO"
  },
  {
   "file": "Chopin, Barcarolle, Op. 60",
@@ -8514,7 +8514,7 @@
   "key": "F-sharp major",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op60-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Emilia Ziętek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 060-1-BH"
  },
  {
   "file": "Chopin, Mazurka in F-sharp minor, Op. 6 No. 1",
@@ -8525,7 +8525,7 @@
   "key": "F-sharp minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 006-1-KI-001"
  },
  {
   "file": "Chopin, Mazurka in E-flat minor, Op. 6 No. 4",
@@ -8536,7 +8536,7 @@
   "key": "E-flat minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 006-1-KI-004"
  },
  {
   "file": "Schumann, Arabeske, Op. 18",
@@ -9933,7 +9933,7 @@
   "key": "A-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1880, ed. Theodor Kullak, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op64-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Mateusz Mrugas, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 064-1a-BH-003"
  },
  {
   "file": "Chopin, Mazurka in C-sharp minor, Op. 6 No. 2",
@@ -9944,7 +9944,7 @@
   "key": "C-sharp minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 006-1-KI-002"
  },
  {
   "file": "Chopin, Funeral March, Op. 72 No. 2",
@@ -13266,7 +13266,7 @@
   "key": "C major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, ed. Carl Reinecke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op10-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Tomasz Sierawski, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 010_7-12-1-KI-007"
  },
  {
   "file": "Chopin, Scherzo No. 1 in B minor, Op. 20",
@@ -13277,7 +13277,7 @@
   "key": "B minor",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Maurice Schlesinger, first French edition, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no1-op20-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Emilia Ziętek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 020-1a-Sm"
  },
  {
   "file": "Chopin, Impromptu No. 1 in A-flat major, Op. 29",
@@ -13288,7 +13288,7 @@
   "key": "A-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no1-op29-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Mateusz Mrugas, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 029-1-BH"
  },
  {
   "file": "Chopin, Mazurka in E major, Op. 6 No. 3",
@@ -13299,7 +13299,7 @@
   "key": "E major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op6-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 006-1-KI-003"
  },
  {
   "file": "Schumann, Carnaval, Op. 9",
@@ -16731,7 +16731,7 @@
   "key": "E-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-valse-brillante-op18-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Jędrzej Mróz, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 018-1a-Sm-001"
  },
  {
   "file": "Chopin, Mazurka in B-flat major, Op. 7 No. 1",
@@ -16742,7 +16742,7 @@
   "key": "B-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op7-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Marcin Konik, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 007-1-KI-001"
  },
  {
   "file": "Chopin, Mazurka in F minor, Op. 7 No. 3",
@@ -16753,7 +16753,7 @@
   "key": "F minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op7-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Jacek Iwaszko, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 007-1-Sm-003"
  },
  {
   "file": "Chopin, Mazurka in A-flat major, Op. 7 No. 4",
@@ -16764,7 +16764,7 @@
   "key": "A-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op7-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 007-1-KI-004"
  },
  {
   "file": "Chopin, Mazurka in C major, Op. 7 No. 5",
@@ -16775,7 +16775,7 @@
   "key": "C major",
   "level": 4,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op7-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Jacek Iwaszko, Tomasz Sierawski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 007-1-KI-005"
  },
  {
   "file": "Chopin, Mazurka in B-flat major, Op. 17 No. 1",
@@ -16786,7 +16786,7 @@
   "key": "B-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op17-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jacek Iwaszko, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 017-1-BH-001"
  },
  {
   "file": "Chopin, Mazurka in E minor, Op. 17 No. 2",
@@ -16797,7 +16797,7 @@
   "key": "E minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op17-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jacek Iwaszko, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 017-1-BH-002"
  },
  {
   "file": "Chopin, Mazurka in A-flat major, Op. 17 No. 3",
@@ -16808,7 +16808,7 @@
   "key": "A-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op17-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Jacek Iwaszko, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 017-1a-Sm-003"
  },
  {
   "file": "Chopin, Mazurka in A minor, Op. 17 No. 4",
@@ -16819,7 +16819,7 @@
   "key": "A minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op17-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jacek Iwaszko, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 017-1-BH-004"
  },
  {
   "file": "Chopin, Mazurka in G minor, Op. 24 No. 1",
@@ -16830,7 +16830,7 @@
   "key": "G minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op24-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Zofia Niedbalska, Tomasz Sierawski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 024-1-Sm-001"
  },
  {
   "file": "Chopin, Mazurka in C major, Op. 24 No. 2",
@@ -16841,7 +16841,7 @@
   "key": "C major",
   "level": 4,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op24-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Jacek Iwaszko, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 024-1-Sm-002"
  },
  {
   "file": "Chopin, Mazurka in A-flat major, Op. 24 No. 3",
@@ -16852,7 +16852,7 @@
   "key": "A-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op24-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Tomasz Sierawski, Zofia Niedbalska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 024-1-Sm-003"
  },
  {
   "file": "Chopin, Mazurka in B-flat minor, Op. 24 No. 4",
@@ -16863,7 +16863,7 @@
   "key": "B-flat minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op24-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 024-1-Sm-004"
  },
  {
   "file": "Chopin, Mazurka in B minor, Op. 30 No. 2",
@@ -16874,7 +16874,7 @@
   "key": "B minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op30-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Jędrzej Mróz, Tomasz Sierawski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 030-1-Sm-002"
  },
  {
   "file": "Chopin, Mazurka in G-sharp minor, Op. 33 No. 1",
@@ -16885,7 +16885,7 @@
   "key": "G-sharp minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Marta Lawrence, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 033-1a-Sm-001"
  },
  {
   "file": "Chopin, Mazurka in D major, Op. 33 No. 2",
@@ -16896,7 +16896,7 @@
   "key": "D major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Leszek Kubiak, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 033-1-BH-002"
  },
  {
   "file": "Chopin, Mazurka in C major, Op. 33 No. 3",
@@ -16907,7 +16907,7 @@
   "key": "C major",
   "level": 4,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Leszek Kubiak, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 033-1-BH-003"
  },
  {
   "file": "Chopin, Mazurka in C-sharp minor, Op. 41 No. 1",
@@ -16918,7 +16918,7 @@
   "key": "C-sharp minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op41-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Zofia Trojan, Tomasz Sierawski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 041-1-BH-001"
  },
  {
   "file": "Chopin, Mazurka in E minor, Op. 41 No. 2",
@@ -16929,7 +16929,7 @@
   "key": "E minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op41-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Wojciech Jakubiak-Danek, Zofia Trojan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 041-1-BH-002"
  },
  {
   "file": "Chopin, Mazurka in B major, Op. 41 No. 3",
@@ -16940,7 +16940,7 @@
   "key": "B major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op41-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Emilia Ziętek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 041-1-BH-003"
  },
  {
   "file": "Chopin, Mazurka in A-flat major, Op. 41 No. 4",
@@ -16951,7 +16951,7 @@
   "key": "A-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op41-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Marta Lawrence, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 041-1-BH-004"
  },
  {
   "file": "Chopin, Mazurka in G major, Op. 50 No. 1",
@@ -16962,7 +16962,7 @@
   "key": "G major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op50-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Mechetti, Vienna), encoded by Leszek Kubiak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 050-1-ME-001"
  },
  {
   "file": "Chopin, Mazurka in A-flat major, Op. 50 No. 2",
@@ -16973,7 +16973,7 @@
   "key": "A-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op50-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Mechetti, Vienna), encoded by Wojciech Jakubiak-Danek, Zofia Trojan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 050-1-ME-002"
  },
  {
   "file": "Chopin, Mazurka in C-sharp minor, Op. 50 No. 3",
@@ -16984,7 +16984,7 @@
   "key": "C-sharp minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op50-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Zofia Trojan, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 050-1a-Sm-003"
  },
  {
   "file": "Chopin, Mazurka in B major, Op. 56 No. 1",
@@ -16995,7 +16995,7 @@
   "key": "B major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op56-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Leszek Kubiak, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 056-1a-Sm-001"
  },
  {
   "file": "Chopin, Mazurka in C major, Op. 56 No. 2",
@@ -17006,7 +17006,7 @@
   "key": "C major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op56-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Mateusz Mrugas, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 056-1-BH-002"
  },
  {
   "file": "Chopin, Mazurka in C minor, Op. 56 No. 3",
@@ -17017,7 +17017,7 @@
   "key": "C minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op56-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Mateusz Mrugas, Zofia Trojan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 056-1a-Sm-003"
  },
  {
   "file": "Chopin, Mazurka in A minor, Op. 59 No. 1",
@@ -17028,7 +17028,7 @@
   "key": "A minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op59-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Stern, Berlin), encoded by Zofia Trojan, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 059-1a-ST-001"
  },
  {
   "file": "Chopin, Mazurka in A-flat major, Op. 59 No. 2",
@@ -17039,7 +17039,7 @@
   "key": "A-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op59-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Brandus, Paris), encoded by Emilia Ziętek, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 059-1-BR-002"
  },
  {
   "file": "Chopin, Mazurka in F-sharp minor, Op. 59 No. 3",
@@ -17050,7 +17050,7 @@
   "key": "F-sharp minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op59-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Brandus, Paris), encoded by Mateusz Mrugas, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 059-1-BR-003"
  },
  {
   "file": "Chopin, Mazurka in B major, Op. 63 No. 1",
@@ -17061,7 +17061,7 @@
   "key": "B major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op63-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Brandus & Co., Paris), encoded by Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 063-1-BR-001"
  },
  {
   "file": "Chopin, Mazurka in F minor, Op. 63 No. 2",
@@ -17072,7 +17072,7 @@
   "key": "F minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op63-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Brandus & Co., Paris), encoded by Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 063-1-BR-002"
  },
  {
   "file": "Chopin, Mazurka in C-sharp minor, Op. 63 No. 3",
@@ -17083,7 +17083,7 @@
   "key": "C-sharp minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op63-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Brandus & Co., Paris), encoded by Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 063-1-BR-003"
  },
  {
   "file": "Chopin, Mazurka in G major, Op. 67 No. 1",
@@ -17094,7 +17094,7 @@
   "key": "G major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Emilia Ziętek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 067-1-Sam-001"
  },
  {
   "file": "Chopin, Mazurka in G minor, Op. 67 No. 2",
@@ -17105,7 +17105,7 @@
   "key": "G minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Schlesinger, Berlin), encoded by Jędrzej Mróz, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 067-1-Sam-002"
  },
  {
   "file": "Chopin, Mazurka in C major, Op. 67 No. 3",
@@ -17116,7 +17116,7 @@
   "key": "C major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (A. M. Schlesinger, Berlin), encoded by Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 067-1-Sam-003"
  },
  {
   "file": "Chopin, Mazurka in A minor, Op. 67 No. 4",
@@ -17127,7 +17127,7 @@
   "key": "A minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/mazurkas00chop"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (A. M. Schlesinger), encoded by Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 067-1-Sam-004"
  },
  {
   "file": "Chopin, Mazurka in C major, Op. 68 No. 1",
@@ -17138,7 +17138,7 @@
   "key": "C major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op68-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Meissonnier fils, Paris), encoded by Wojciech Jakubiak-Danek, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 068-1-MEIf-001"
  },
  {
   "file": "Chopin, Mazurka in A minor, Op. 68 No. 2",
@@ -17149,7 +17149,7 @@
   "key": "A minor",
   "level": 4,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op68-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Emilia Ziętek, Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 068-1-Sam-002"
  },
  {
   "file": "Chopin, Mazurka in F major, Op. 68 No. 3",
@@ -17160,7 +17160,7 @@
   "key": "F major",
   "level": 4,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op68-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Meissonnier fils, Paris), encoded by Emilia Ziętek, Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 068-1-MEIf-003"
  },
  {
   "file": "Chopin, Mazurka in F minor, Op. 68 No. 4",
@@ -17171,7 +17171,7 @@
   "key": "F minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op68-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Emilia Ziętek, Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 068-1-Sam-004"
  },
  {
   "file": "Chopin, Mazurka in A minor “Notre temps”, B. 134",
@@ -17248,7 +17248,7 @@
   "key": "B major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Kistner, Leipzig), encoded by Wojciech Jakubiak-Danek, Zofia Trojan, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 009-1-KI-003"
  },
  {
   "file": "Chopin, Nocturne in G minor, Op. 15 No. 3",
@@ -17259,7 +17259,7 @@
   "key": "G minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op15-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jędrzej Mróz, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 015-1a-BH-003"
  },
  {
   "file": "Chopin, Nocturne in C-sharp minor, Op. 27 No. 1",
@@ -17270,7 +17270,7 @@
   "key": "C-sharp minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Tomasz Sierawski, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 027-1-Sm-001"
  },
  {
   "file": "Chopin, Nocturne in B major, Op. 32 No. 1",
@@ -17281,7 +17281,7 @@
   "key": "B major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Emilia Ziętek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 032-1-Sm-001"
  },
  {
   "file": "Chopin, Nocturne in A-flat major, Op. 32 No. 2",
@@ -17292,7 +17292,7 @@
   "key": "A-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047738133"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Wessel & Co., London), encoded by Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 032-1-W-002"
  },
  {
   "file": "Chopin, Nocturne in G minor, Op. 37 No. 1",
@@ -17303,7 +17303,7 @@
   "key": "G minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op37-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Wojciech Jakubiak-Danek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 037-1-BH-001"
  },
  {
   "file": "Chopin, Nocturne in G major, Op. 37 No. 2",
@@ -17314,7 +17314,7 @@
   "key": "G major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op37-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Troupenas, Paris), encoded by Emilia Ziętek, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 037-1a-TR-002"
  },
  {
   "file": "Chopin, Nocturne in F-sharp minor, Op. 48 No. 2",
@@ -17325,7 +17325,7 @@
   "key": "F-sharp minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op48-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Emilia Ziętek, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 048-1-BH-002"
  },
  {
   "file": "Chopin, Nocturne in F minor, Op. 55 No. 1",
@@ -17336,7 +17336,7 @@
   "key": "F minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op55-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 055-1-BH-001"
  },
  {
   "file": "Chopin, Nocturne in B major, Op. 62 No. 1",
@@ -17347,7 +17347,7 @@
   "key": "B major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op62-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Zofia Trojan, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 062-1-BH-001"
  },
  {
   "file": "Chopin, Nocturne in E major, Op. 62 No. 2",
@@ -17358,7 +17358,7 @@
   "key": "E major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op62-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Zofia Trojan, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 062-1-BH-002"
  },
  {
   "file": "Chopin, Prelude in A minor, Op. 28 No. 2",
@@ -17369,7 +17369,7 @@
   "key": "A minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Marta Lawrence, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-002"
  },
  {
   "file": "Chopin, Prelude in D major, Op. 28 No. 5",
@@ -17380,7 +17380,7 @@
   "key": "D major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Leszek Kubiak, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-005"
  },
  {
   "file": "Chopin, Prelude in E major, Op. 28 No. 9",
@@ -17391,7 +17391,7 @@
   "key": "E major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Emilia Ziętek, Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-009"
  },
  {
   "file": "Chopin, Prelude in C-sharp minor, Op. 28 No. 10",
@@ -17402,7 +17402,7 @@
   "key": "C-sharp minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Marta Lawrence, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-010"
  },
  {
   "file": "Chopin, Prelude in E-flat minor, Op. 28 No. 14",
@@ -17413,7 +17413,7 @@
   "key": "E-flat minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Mateusz Mrugas, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-014"
  },
  {
   "file": "Chopin, Prelude in A-flat major, Op. 28 No. 17",
@@ -17424,7 +17424,7 @@
   "key": "A-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Marta Lawrence, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-017"
  },
  {
   "file": "Chopin, Prelude in G minor, Op. 28 No. 22",
@@ -17435,7 +17435,7 @@
   "key": "G minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the Internet Archive: https://archive.org/details/chopinpreludes00unse"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jędrzej Mróz, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 028-1-BH-022"
  },
  {
   "file": "Chopin, Étude in G-flat major “Butterfly”, Op. 25 No. 9",
@@ -17446,7 +17446,7 @@
   "key": "G-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGMUZ039365"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Lemoine, Paris), encoded by Tomasz Sierawski, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 025-1b-LE-009"
  },
  {
   "file": "Chopin, Étude in B minor “Octaves”, Op. 25 No. 10",
@@ -17457,7 +17457,7 @@
   "key": "B minor",
   "level": 9,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGMUZ039365"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Lemoine, Paris), encoded by Jędrzej Mróz, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 025-1b-LE-010"
  },
  {
   "file": "Chopin, Nouvelle étude No. 2 in A-flat major",
@@ -17490,7 +17490,7 @@
   "key": "A-flat major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op34-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Zofia Trojan, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 034_1-1a-Sm"
  },
  {
   "file": "Chopin, Waltz in A minor, Op. 34 No. 2",
@@ -17501,7 +17501,7 @@
   "key": "A minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op34-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Marta Lawrence, Tomasz Sierawski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 034_2-1-Sm-002"
  },
  {
   "file": "Chopin, Waltz in F major, Op. 34 No. 3",
@@ -17512,7 +17512,7 @@
   "key": "F major",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op34-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Leszek Kubiak, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 034_3-1a-Sm-003"
  },
  {
   "file": "Chopin, Waltz in A-flat major, Op. 42",
@@ -17523,7 +17523,7 @@
   "key": "A-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1880, ed. Theodor Kullak, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-a-flat-major-op42-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Emilia Ziętek, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 042-1-BH"
  },
  {
   "file": "Chopin, Waltz in A-flat major, Op. 69 No. 1",
@@ -17534,7 +17534,7 @@
   "key": "A-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Meissonnier fils, Paris), encoded by Mateusz Mrugas, Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 069-1-MEIf-001"
  },
  {
   "file": "Chopin, Waltz in G-flat major, Op. 70 No. 1",
@@ -17545,7 +17545,7 @@
   "key": "G-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Meissonnier fils, Paris), encoded by Wojciech Jakubiak-Danek, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 070-1-MEIf-001"
  },
  {
   "file": "Chopin, Waltz in F minor, Op. 70 No. 2",
@@ -17556,7 +17556,7 @@
   "key": "F minor",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Emilia Ziętek, Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 070-1-Sam-002"
  },
  {
   "file": "Chopin, Waltz in D-flat major, Op. 70 No. 3",
@@ -17567,7 +17567,7 @@
   "key": "D-flat major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Kalmus, reprint of Breitkopf & Härtel, Chopins Werke, from the Internet Archive: https://archive.org/details/bwb_O6-BVK-655"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Meissonnier fils, Paris), encoded by Wojciech Jakubiak-Danek, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 070-1-MEIf-003"
  },
  {
   "file": "Chopin, Waltz in E major, B. 44",
@@ -17589,7 +17589,7 @@
   "key": "E-flat minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op26-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Emilia Ziętek, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 026-1a-Sm-002"
  },
  {
   "file": "Chopin, Polonaise in A major “Military”, Op. 40 No. 1",
@@ -17600,7 +17600,7 @@
   "key": "A major",
   "level": 5,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761051957637"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Troupenas, Paris), encoded by Marta Lawrence, Leszek Kubiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 040-1-TR-001"
  },
  {
   "file": "Chopin, Polonaise in C minor, Op. 40 No. 2",
@@ -17611,7 +17611,7 @@
   "key": "C minor",
   "level": 6,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761051957637"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Troupenas, Paris), encoded by Mateusz Mrugas, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 040-1-TR-002"
  },
  {
   "file": "Chopin, Polonaise in F-sharp minor, Op. 44",
@@ -17622,7 +17622,7 @@
   "key": "F-sharp minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-f-sharp-minor-op44-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Mechetti, Vienna), encoded by Emilia Ziętek, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 044-1-ME"
  },
  {
   "file": "Chopin, Polonaise in D minor, Op. 71 No. 1",
@@ -17633,7 +17633,7 @@
   "key": "D minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Peters, ed. Herrmann Scholtz, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op71-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Meissonnier fils, Paris), encoded by Antoni Szymański, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 071_1-1-MEIf"
  },
  {
   "file": "Chopin, Polonaise in B-flat major, Op. 71 No. 2",
@@ -17699,7 +17699,7 @@
   "key": "E-flat major",
   "level": 9,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1880, ed. Theodor Kullak, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-spianato-et-grande-polonaise-brillante-op22-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (M. Schlesinger, Paris), encoded by Jędrzej Mróz, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 022-1-Sm"
  },
  {
   "file": "Chopin, Sonata No. 1 in C minor, Op. 4",
@@ -17710,7 +17710,7 @@
   "key": "C minor",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1895, ed. Karl Mikuli, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no1-op4-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (C. Haslinger, Vienna), encoded by Emilia Ziętek, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 004-1-HAc-001, 004-1-HAc-002, 004-1-HAc-003, 004-1-HAc-004"
  },
  {
   "file": "Chopin, Sonata No. 2 in B-flat minor “Funeral March”, Op. 35",
@@ -17721,7 +17721,7 @@
   "key": "B-flat minor",
   "level": 9,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-sonata-no2-op35-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Mateusz Mrugas, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 035-1b-BH-001, 035-1b-BH-002, 035-1b-BH-003, 035-1b-BH-004"
  },
  {
   "file": "Chopin, Impromptu No. 2 in F-sharp major, Op. 36",
@@ -17732,7 +17732,7 @@
   "key": "F-sharp major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no2-op36-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jędrzej Mróz, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 036-1-BH-001"
  },
  {
   "file": "Chopin, Impromptu No. 3 in G-flat major, Op. 51",
@@ -17743,7 +17743,7 @@
   "key": "G-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-no3-op51-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Hofmeister, Leipzig), encoded by Emilia Ziętek, Jędrzej Mróz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 051-1-HO"
  },
  {
   "file": "Chopin, Fantaisie in F minor, Op. 49",
@@ -17754,7 +17754,7 @@
   "key": "F minor",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op49-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 049-1a-Sm"
  },
  {
   "file": "Chopin, Rondo in C minor, Op. 1",
@@ -17765,7 +17765,7 @@
   "key": "C minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-c-minor-op1-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Hofmeister, Leipzig), encoded by Mateusz Mrugas, Emilia Ziętek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 001-1a-HO"
  },
  {
   "file": "Chopin, Introduction and Rondo, Op. 16",
@@ -17776,7 +17776,7 @@
   "key": "E-flat major",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Schirmer, 1915, ed. Rafael Joseffy, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-in-e-flat-major-op16-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (see the file), encoded by Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 016-1-PL"
  },
  {
   "file": "Chopin, Bolero, Op. 19",
@@ -17787,7 +17787,7 @@
   "key": "A minor",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-op19-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Peters, Leipzig), encoded by Emilia Ziętek, Mateusz Mrugas, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 019-1-PE"
  },
  {
   "file": "Chopin, Tarantelle, Op. 43",
@@ -17798,7 +17798,7 @@
   "key": "A-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047737747"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Troupenas, Paris), encoded by Wojciech Jakubiak-Danek, Zofia Niedbalska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 043-1a-TR"
  },
  {
   "file": "Chopin, Allegro de concert, Op. 46",
@@ -17809,7 +17809,7 @@
   "key": "A major",
   "level": 8,
   "levelFrom": "Henle",
-  "source": "Breitkopf & Härtel, Chopins Werke, from the IMSLP collection of the Internet Archive: https://archive.org/details/imslp-de-concert-op46-chopin-frdric"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Wojciech Jakubiak-Danek, Zofia Niedbalska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 046-1-BH"
  },
  {
   "file": "Chopin, Variations brillantes, Op. 12",
@@ -17820,7 +17820,7 @@
   "key": "B-flat major",
   "level": 7,
   "levelFrom": "Henle",
-  "source": "Durand, 1915, ed. Claude Debussy, from the Internet Archive: https://archive.org/details/31761047737747"
+  "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an early edition (Breitkopf & Härtel, Leipzig), encoded by Jędrzej Mróz, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-chopin-first-editions, 012-1c-BH-001"
  },
  {
   "file": "Chopin, Variations on a German National Air, B. 14",
