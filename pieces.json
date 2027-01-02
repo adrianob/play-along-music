@@ -29269,6 +29269,8 @@
   "number": "",
   "category": "Classical",
   "key": "E major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Chmielewska, Anastazja Marusiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kozmzk--mzk-m-124_szymanowska-maria--caprice-sur-la-romance-de-joconde"
  },
  {
@@ -29278,6 +29280,8 @@
   "number": "No. 6",
   "category": "Romantic",
   "key": "C minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1850), encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--muz-728-iii--001-006_mirecki-franciszek--nocleg-w-apeninach-no-6-burza"
  },
  {
@@ -29287,6 +29291,8 @@
   "number": "Op. 17 No. 5",
   "category": "Romantic",
   "key": "G minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1872), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--bj-muz-1603-iii-2--001-005_zelenski-wladyslaw--sechs-charakterstucke-op-17-no-5-scherzo"
  },
  {
@@ -29296,6 +29302,8 @@
   "number": "Op. 17 No. 6",
   "category": "Romantic",
   "key": "B major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1872), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--bj-muz-1603-iii-2--001-006_zelenski-wladyslaw--sechs-charakterstucke-op-17-no-6-abschied"
  },
  {
@@ -29305,6 +29313,8 @@
   "number": "Op. 17 No. 1",
   "category": "Romantic",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1872), encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--bj-muz-1603-iii-1--001-001_zelenski-wladyslaw--sechs-charakterstucke-op-17-no-1-praeludium"
  },
  {
@@ -29314,6 +29324,8 @@
   "number": "No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1850), encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--muz-728-iii--001-001_mirecki-franciszek--nocleg-w-apeninach-no-1-synfonia"
  },
  {
@@ -29323,6 +29335,8 @@
   "number": "Op. 17 No. 2",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1872), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--bj-muz-1603-iii-1--001-002_zelenski-wladyslaw--sechs-charakterstucke-op-17-no-2-promenade"
  },
  {
@@ -29332,6 +29346,8 @@
   "number": "Op. 17 No. 3",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1872), encoded by Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--bj-muz-1603-iii-1--001-003_zelenski-wladyslaw--sechs-charakterstucke-op-17-no-3-tanz"
  },
  {
@@ -29341,6 +29357,8 @@
   "number": "Op. 17 No. 4",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1872), encoded by Anastazja Marusiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kj--bj-muz-1603-iii-2--001-004_zelenski-wladyslaw--sechs-charakterstucke-op-17-no-4-canon"
  },
  {
@@ -29350,6 +29368,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Arkadiusz Malec, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n43007_namyslowski-karol--wiejski-mazur"
  },
  {
@@ -29359,6 +29379,8 @@
   "number": "No. 12a",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-014_moniuszko-stanislaw--hrabina-no-12a-neptun-na-wisle"
  },
  {
@@ -29368,6 +29390,8 @@
   "number": "No. 16",
   "category": "Romantic",
   "key": "G minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-020_moniuszko-stanislaw--hrabina-no-16-recitativo-i-piosnka-broni"
  },
  {
@@ -29377,6 +29401,8 @@
   "number": "No. 12b",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-015_moniuszko-stanislaw--hrabina-no-12b-taniec-satyrow"
  },
  {
@@ -29386,6 +29412,8 @@
   "number": "No. 18",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-022_moniuszko-stanislaw--hrabina-no-18-arietta"
  },
  {
@@ -29395,6 +29423,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n68471_kazynski-wiktor--reverie"
  },
  {
@@ -29404,6 +29434,8 @@
   "number": "Op. 24 No. 2",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n68470--001-002_dobrzynski-ignacy-feliks--deux-nocturnes-notturno-op-24-no-ii"
  },
  {
@@ -29413,6 +29445,8 @@
   "number": "",
   "category": "Classical",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Kamil Watkowski, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n57163-cim_damse-jozef--walc-nowy"
  },
  {
@@ -29422,6 +29456,8 @@
   "number": "No. 4",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1888), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42962_grossman-ludwik--no-4-cracovienne-krakowiaczek"
  },
  {
@@ -29431,6 +29467,8 @@
   "number": "No. 10",
   "category": "Romantic",
   "key": "E major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-012_moniuszko-stanislaw--hrabina-no-10-zefir-goniacy-flore"
  },
  {
@@ -29440,6 +29478,8 @@
   "number": "No. 19a",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-023_moniuszko-stanislaw--hrabina-no-19a-recitativo-arja"
  },
  {
@@ -29449,6 +29489,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-001_moniuszko-stanislaw--hrabina-uwertura"
  },
  {
@@ -29458,6 +29500,8 @@
   "number": "No. 22",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-027_moniuszko-stanislaw--hrabina-no-22-sestettino"
  },
  {
@@ -29467,6 +29511,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42994_grossman-ludwik--dudziarz"
  },
  {
@@ -29476,6 +29522,8 @@
   "number": "No. 21",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-026_moniuszko-stanislaw--hrabina-no-21-chor-mysliwych"
  },
  {
@@ -29485,6 +29533,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42999_namyslowski-karol--maciek"
  },
  {
@@ -29494,6 +29544,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1897), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n30982_jarecki-henryk--powrot-taty-taniec-opryszkow"
  },
  {
@@ -29503,6 +29555,8 @@
   "number": "No. 6",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-007_moniuszko-stanislaw--hrabina-no-6-recitativo-i-arya"
  },
  {
@@ -29512,6 +29566,8 @@
   "number": "No. 24",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-029_moniuszko-stanislaw--hrabina-no-24-zakonczenie"
  },
  {
@@ -29521,6 +29577,8 @@
   "number": "No. 13",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-016_moniuszko-stanislaw--hrabina-no-13-piosnka-broni"
  },
  {
@@ -29530,6 +29588,8 @@
   "number": "No. 14",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-017_moniuszko-stanislaw--hrabina-no-14-kotyljon-i-final"
  },
  {
@@ -29539,6 +29599,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n30966_brzezinska-filipina--contredanses-no-2-l-ete"
  },
  {
@@ -29548,6 +29610,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1898), encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n18053--001-001_noskowski-zygmunt--livia-quintilla-wstep"
  },
  {
@@ -29557,6 +29621,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42991_namyslowski-karol--djabelek"
  },
  {
@@ -29566,6 +29632,8 @@
   "number": "No. 17",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-021_moniuszko-stanislaw--hrabina-no-17-cavatina-hrabiny"
  },
  {
@@ -29575,6 +29643,8 @@
   "number": "No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-002_moniuszko-stanislaw--hrabina-akt-pierwszy-no-1"
  },
  {
@@ -29584,6 +29654,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n30968_brzezinska-filipina--la-cloche"
  },
  {
@@ -29593,6 +29665,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-018_moniuszko-stanislaw--hrabina-akt-trzeci-polonez"
  },
  {
@@ -29602,6 +29676,8 @@
   "number": "Op. 24 No. 1",
   "category": "Romantic",
   "key": "F minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n68470--001-001_dobrzynski-ignacy-feliks--deux-nocturnes-notturno-op-24-no-i"
  },
  {
@@ -29611,6 +29687,8 @@
   "number": "No. 5",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1888), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42963_grossman-ludwik--no-5-cracoviene-krakowiaczek"
  },
  {
@@ -29620,6 +29698,8 @@
   "number": "No. 2",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-003_moniuszko-stanislaw--hrabina-no-2-duet"
  },
  {
@@ -29629,6 +29709,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1863), encoded by Filip Voros, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n2100--001-001_dobrzynski-ignacy-feliks--monbar-czyli-flibustierowie-partytura-fortepianowa-uwertura"
  },
  {
@@ -29638,6 +29720,8 @@
   "number": "No. 12",
   "category": "Romantic",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1863), encoded by Mateusz Solarz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n2100--001-013_dobrzynski-ignacy-feliks--monbar-czyli-flibustierowie-partytura-fortepianowa-akt-ii-12-taniec-szermierzy"
  },
  {
@@ -29647,6 +29731,8 @@
   "number": "",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n68232--001-001_moniuszko-stanislaw--paria-wyciag-fortepianowy-wstep"
  },
  {
@@ -29656,6 +29742,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1898), encoded by Anastazja Marusiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n18053--001-012_noskowski-zygmunt--livia-quintilla-akt-drugi-przygrywka"
  },
  {
@@ -29665,6 +29753,8 @@
   "number": "No. 20",
   "category": "Romantic",
   "key": "E major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-025_moniuszko-stanislaw--hrabina-no-20-kwartet"
  },
  {
@@ -29674,6 +29764,8 @@
   "number": "No. 8",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-010_moniuszko-stanislaw--hrabina-no-8-chor-balowy"
  },
  {
@@ -29683,6 +29775,8 @@
   "number": "No. 13",
   "category": "Romantic",
   "key": "D minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1863), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n2100--001-014_dobrzynski-ignacy-feliks--monbar-czyli-flibustierowie-partytura-fortepianowa-akt-ii-13-solo"
  },
  {
@@ -29692,6 +29786,8 @@
   "number": "",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1888), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42961_grossman-ludwik--am-landhaus-bei-den-larchenbaumen-w-modrzewiowy-dworku"
  },
  {
@@ -29701,6 +29797,8 @@
   "number": "No. 5",
   "category": "Romantic",
   "key": "C major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-006_moniuszko-stanislaw--hrabina-no-5-piosnka-pana-chorazego"
  },
  {
@@ -29710,6 +29808,8 @@
   "number": "No. 3",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-004_moniuszko-stanislaw--hrabina-no-3-duet-polonez"
  },
  {
@@ -29719,6 +29819,8 @@
   "number": "No. 23",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-028_moniuszko-stanislaw--hrabina-no-23-spiew-hrabiny"
  },
  {
@@ -29728,6 +29830,8 @@
   "number": "No. 7a",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-008_moniuszko-stanislaw--hrabina-no-7a-final-duet-pozniej-tercet"
  },
  {
@@ -29737,6 +29841,8 @@
   "number": "",
   "category": "Modern",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1910), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n42966_karlowicz-mieczyslaw--na-aniol-panski"
  },
  {
@@ -29746,6 +29852,8 @@
   "number": "",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Arkadiusz Malec, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n68232--001-025_moniuszko-stanislaw--paria-wyciag-fortepianowy-akt-iii-balet"
  },
  {
@@ -29755,6 +29863,8 @@
   "number": "No. 11",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-013_moniuszko-stanislaw--hrabina-no-11-arja-wloska"
  },
  {
@@ -29764,6 +29874,8 @@
   "number": "No. 9",
   "category": "Romantic",
   "key": "E major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-011_moniuszko-stanislaw--hrabina-no-9-arja"
  },
  {
@@ -29773,6 +29885,8 @@
   "number": "No. 15",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-019_moniuszko-stanislaw--hrabina-no-15-piosnka-mysliwska"
  },
  {
@@ -29782,6 +29896,8 @@
   "number": "No. 4",
   "category": "Romantic",
   "key": "F-sharp minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-005_moniuszko-stanislaw--hrabina-no-4-piosnka-broni"
  },
  {
@@ -29791,6 +29907,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n68232--001-005_moniuszko-stanislaw--paria-wyciag-fortepianowy-uwertura"
  },
  {
@@ -29800,6 +29918,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1884), encoded by Arkadiusz Malec, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n8602--001_jarecki-henryk--szkice-charakterystyczne"
  },
  {
@@ -29809,6 +29929,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Mateusz Solarz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n28541--001-001_moniuszko-stanislaw--verbum-nobile-uwertura"
  },
  {
@@ -29818,6 +29940,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n44052_lewandowski-leopold-leon--polka-flick-flock"
  },
  {
@@ -29827,6 +29951,8 @@
   "number": "No. 7b",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-009_moniuszko-stanislaw--hrabina-no-7b-final-chor"
  },
  {
@@ -29836,6 +29962,8 @@
   "number": "No. 19b",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n53446--001-024_moniuszko-stanislaw--hrabina-no-19b-duettino"
  },
  {
@@ -29845,6 +29973,8 @@
   "number": "Op. 29",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1861), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wumfc--n25656_grossman-ludwik--spiew-religijny-op-29"
  },
  {
@@ -29854,6 +29984,8 @@
   "number": "Op. 37 No. 3",
   "category": "Modern",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1916), encoded by Anastazja Marusiak, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-38-644-89_rozycki-ludomir--tance-polskie-op-37-iii"
  },
  {
@@ -29863,6 +29995,8 @@
   "number": "No. 3",
   "category": "Romantic",
   "key": "E major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-884-69--001-003_moszkowski-moritz--pianoforte-stucke-iii-capriccietto"
  },
  {
@@ -29872,6 +30006,8 @@
   "number": "Op. 1 No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-2--001-001_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-1"
  },
  {
@@ -29881,6 +30017,8 @@
   "number": "Op. 63 No. 3",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1900), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2099-fp-7103--001-003_moszkowski-moritz--bagatellen-op-63-iii"
  },
  {
@@ -29890,6 +30028,8 @@
   "number": "Op. 15",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1883), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2202-fp-7654_moszkowski-moritz--serenata-op-15"
  },
  {
@@ -29899,6 +30039,8 @@
   "number": "Op. 12 No. 1",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-23-905-69--001-001_moszkowski-moritz--spanische-tanze-op-12-i"
  },
  {
@@ -29908,6 +30050,8 @@
   "number": "Op. 40 No. 2",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-961-69--001-002_scharwenka-xaver--polnische-tanze-op-40-2"
  },
  {
@@ -29917,6 +30061,8 @@
   "number": "Op. 18 No. 5",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2919-fp-9953--001-005_moszkowski-moritz--funf-clavierstucke-op-18-5-polonaise"
  },
  {
@@ -29926,6 +30072,8 @@
   "number": "Op. 81 No. 6",
   "category": "Romantic",
   "key": "E minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-913-69_moszkowski-moritz--melodia-appasionata-op-81-no-6"
  },
  {
@@ -29935,6 +30083,8 @@
   "number": "Op. 16 No. 2",
   "category": "Romantic",
   "key": "A minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1898), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1349-fp-4574_stojowski-zygmunt--deux-caprices-op-16-no-2"
  },
  {
@@ -29944,6 +30094,8 @@
   "number": "Op. 6 No. 4",
   "category": "Modern",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1127-3625--001-004_rozycki-ludomir--4-impromptus-op-6-4"
  },
  {
@@ -29953,6 +30105,8 @@
   "number": "Op. 12 No. 2",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-066-69_statkowski-roman--fariboles-op-12-no-2"
  },
  {
@@ -29962,6 +30116,8 @@
   "number": "Op. 72 No. 7",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-689-81--001-001_moszkowski-moritz--etudes-de-virtuosite-op-72-no-7-en-mi-bemol-majeur"
  },
  {
@@ -29971,6 +30127,8 @@
   "number": "Op. 42 No. 1",
   "category": "Romantic",
   "key": "F major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-568--001-001_moszkowski-moritz--trois-morceaux-poetiques-op-42-i-romance"
  },
  {
@@ -29980,6 +30138,8 @@
   "number": "No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-884-69--001-001_moszkowski-moritz--pianoforte-stucke-i-danse-fantastique"
  },
  {
@@ -29989,6 +30149,8 @@
   "number": "",
   "category": "Popular",
   "key": "E minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1920), encoded by Anastazja Marusiak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-579_karasinski-adam-jozef--salut-a-l-ukraine"
  },
  {
@@ -29998,6 +30160,8 @@
   "number": "Op. 3 No. 3",
   "category": "Modern",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Andrzej Gręziak, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1125-3623--001-003_rozycki-ludomir--deux-preludes-et-deux-nocturnes-op-3-no-3-nocturne"
  },
  {
@@ -30007,6 +30171,8 @@
   "number": "Op. 37 No. 1",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1927), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-15-832--001-001_statkowski-roman--six-preludes-op-37-i"
  },
  {
@@ -30016,6 +30182,8 @@
   "number": "No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-878-69--001-001_moszkowski-moritz--suite-pour-piano-i"
  },
  {
@@ -30025,6 +30193,8 @@
   "number": "Op. 1 No. 2",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-1--001-002_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-2"
  },
  {
@@ -30034,6 +30204,8 @@
   "number": "Op. 52 No. 5",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-879-69--001-001_moszkowski-moritz--sechs-phantasiestucke-op-52-v-maskenscherz-und-demaskirung"
  },
  {
@@ -30043,6 +30215,8 @@
   "number": "Op. 2 No. 2",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-070-69--001-002_statkowski-roman--trois-mazurkas-op-2-mazurka-no-2"
  },
  {
@@ -30052,6 +30226,8 @@
   "number": "Op. 38 No. 1",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1884), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-34-532-84_moszkowski-moritz--bourree-op-38-no-1"
  },
  {
@@ -30061,6 +30237,8 @@
   "number": "",
   "category": "Popular",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1902), encoded by Anastazja Marusiak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-612_karasinski-adam-jozef--walc-eliseum"
  },
  {
@@ -30070,6 +30248,8 @@
   "number": "Op. 17 No. 2",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-892-69_moszkowski-moritz--menuett-op-17-no-2"
  },
  {
@@ -30079,6 +30259,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-872-69--001-003_moszkowski-moritz--boabdil-balletmusik-maurische-fantasia"
  },
  {
@@ -30088,6 +30270,8 @@
   "number": "",
   "category": "Classical",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-010_kurpinski-karol-kazimierz--wesele-w-ojcowie-krakowiak"
  },
  {
@@ -30097,6 +30281,8 @@
   "number": "Op. 31",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--mus-iii-40-532--001-001_grossman-ludwik--dwa-spiewy-znane-op-31-warszawianka"
  },
  {
@@ -30106,6 +30292,8 @@
   "number": "Op. 24 No. 2",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1901), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1350-fp-4575--001-002_stojowski-zygmunt--idylles-polonaises-op-24-no-2-l-appel-des-moissonneurs"
  },
  {
@@ -30115,6 +30303,8 @@
   "number": "",
   "category": "Classical",
   "key": "E-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-007_kurpinski-karol-kazimierz--wesele-w-ojcowie-moderato"
  },
  {
@@ -30124,6 +30314,8 @@
   "number": "Op. 24 No. 4",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1901), encoded by Anastazja Marusiak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1350-fp-4575--001-003_stojowski-zygmunt--idylles-polonaises-op-24-no-4-vision-de-danse"
  },
  {
@@ -30133,6 +30325,8 @@
   "number": "Op. 37 No. 2",
   "category": "Modern",
   "key": "A minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1915), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-36-290-86--pc1_rozycki-ludomir--tance-polskie-op-37-ii-pc1"
  },
  {
@@ -30142,6 +30336,8 @@
   "number": "Op. 2 No. 3",
   "category": "Modern",
   "key": "A major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1124-3622--001-003_rozycki-ludomir--5-preludes-op-2-no-3"
  },
  {
@@ -30151,6 +30347,8 @@
   "number": "Op. 72 No. 9",
   "category": "Romantic",
   "key": "D minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-689-81--001-002_moszkowski-moritz--etudes-de-virtuosite-op-72-no-9-en-re-mineur"
  },
  {
@@ -30160,6 +30358,8 @@
   "number": "Op. 2 No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1898), encoded by Andrzej Gręziak, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1586-fp-5522_stojowski-zygmunt--deux-caprices-etudes-op-2-no-1-fileuse"
  },
  {
@@ -30169,6 +30369,8 @@
   "number": "",
   "category": "Classical",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-013_kurpinski-karol-kazimierz--wesele-w-ojcowie-tema"
  },
  {
@@ -30178,6 +30380,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-922-69_moszkowski-moritz--valse-brillante"
  },
  {
@@ -30187,6 +30391,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-002_kurpinski-karol-kazimierz--wesele-w-ojcowie-introdukcya"
  },
  {
@@ -30196,6 +30402,8 @@
   "number": "Op. 5 No. 1",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-069-69_statkowski-roman--valse-flottante-op-5-no-1"
  },
  {
@@ -30205,6 +30413,8 @@
   "number": "Op. 63 No. 2",
   "category": "Romantic",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1900), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2099-fp-7103--001-002_moszkowski-moritz--bagatellen-op-63-ii"
  },
  {
@@ -30214,6 +30424,8 @@
   "number": "Op. 57 No. 2",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2096-fp-7106--001-002_moszkowski-moritz--fruhling-op-57-ii-fruhlingslauten"
  },
  {
@@ -30223,6 +30435,8 @@
   "number": "Op. 36",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-902-69--001-001_moszkowski-moritz--huit-morceaux-caracteristiques-op-36-piece-rococo"
  },
  {
@@ -30232,6 +30446,8 @@
   "number": "Op. 37",
   "category": "Romantic",
   "key": "A minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-911-69_moszkowski-moritz--caprice-espagnol-op-37"
  },
  {
@@ -30241,6 +30457,8 @@
   "number": "Op. 16 No. 1",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1690-fp-5848_statkowski-roman--capriccio-op-16-no-1"
  },
  {
@@ -30250,6 +30468,8 @@
   "number": "",
   "category": "Popular",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1922), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-708_kagan-jakub--cow-boy"
  },
  {
@@ -30259,6 +30479,8 @@
   "number": "Op. 23 No. 3",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1900), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-692-69_statkowski-roman--krakowiak-op-23-no-3"
  },
  {
@@ -30268,6 +30490,8 @@
   "number": "Op. 47 No. 3",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-750--001-003_scharwenka-xaver--vier-polnische-tanze-op-47-3"
  },
  {
@@ -30277,6 +30501,8 @@
   "number": "Op. 16 No. 1",
   "category": "Romantic",
   "key": "D minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-36-638-86--001-001_scharwenka-xaver--polonaise-und-mazurka-op-16-1-polonaise"
  },
  {
@@ -30286,6 +30512,8 @@
   "number": "",
   "category": "Romantic",
   "key": "G major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-676-69_moszkowski-moritz--une-plaisanterie-musicale-theme-varie-a-la-5-maitres"
  },
  {
@@ -30295,6 +30523,8 @@
   "number": "Op. 36",
   "category": "Modern",
   "key": "F-sharp major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1920), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-33-611-83_rozycki-ludomir--laguna-op-36"
  },
  {
@@ -30304,6 +30534,8 @@
   "number": "Op. 24 No. 1",
   "category": "Romantic",
   "key": "F-sharp major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-897-69_moszkowski-moritz--etude-op-24-no-1"
  },
  {
@@ -30313,6 +30545,8 @@
   "number": "Op. 55 No. 1",
   "category": "Romantic",
   "key": "E major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1897), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-899-69--001-001_moszkowski-moritz--polonaise-volkstanze-op-55-i-mazurka"
  },
  {
@@ -30322,6 +30556,8 @@
   "number": "Op. 8 No. 1",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1891), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1813-fp-6225_stojowski-zygmunt--legende-op-8-no-1"
  },
  {
@@ -30331,6 +30567,8 @@
   "number": "Op. 75 No. 1",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1906), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-915-69_moszkowski-moritz--caprice-op-75-no-1"
  },
  {
@@ -30340,6 +30578,8 @@
   "number": "",
   "category": "Popular",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-40-963-95_karasinski-adam-jozef--tango-messal"
  },
  {
@@ -30349,6 +30589,8 @@
   "number": "Op. 3 No. 2",
   "category": "Modern",
   "key": "E major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1125-3623--001-002_rozycki-ludomir--deux-preludes-et-deux-nocturnes-op-3-prelude-ii"
  },
  {
@@ -30358,6 +30600,8 @@
   "number": "Op. 12 No. 6",
   "category": "Romantic",
   "key": "G minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1818-fp-9230_stojowski-zygmunt--danses-humoresques-op-12-no-6-cosaque-fantastique"
  },
  {
@@ -30367,6 +30611,8 @@
   "number": "Op. 47 No. 1",
   "category": "Romantic",
   "key": "B-flat minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-750--001-001_scharwenka-xaver--vier-polnische-tanze-op-47-1"
  },
  {
@@ -30376,6 +30622,8 @@
   "number": "No. 2",
   "category": "Romantic",
   "key": "E minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-878-69--001-002_moszkowski-moritz--suite-pour-piano-ii-air"
  },
  {
@@ -30385,6 +30633,8 @@
   "number": "Op. 72 No. 5",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-688-81--001-001_moszkowski-moritz--etudes-de-virtuosite-op-72-no-5-en-ut-majeur"
  },
  {
@@ -30394,6 +30644,8 @@
   "number": "Op. 21 No. 1",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-38-324-88_statkowski-roman--par-une-nuit-de-printemps-op-21-no-1"
  },
  {
@@ -30403,6 +30655,8 @@
   "number": "Op. 23 No. 1",
   "category": "Romantic",
   "key": "A minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1903), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2100-fp-7101_moszkowski-moritz--doumka-op-23-no-1"
  },
  {
@@ -30412,6 +30666,8 @@
   "number": "Op. 1 No. 2",
   "category": "Romantic",
   "key": "E major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-2--001-002_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-2"
  },
  {
@@ -30421,6 +30677,8 @@
   "number": "Op. 57 No. 1",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2096-fp-7106--001-001_moszkowski-moritz--fruhling-op-57-i-ungeduld"
  },
  {
@@ -30430,6 +30688,8 @@
   "number": "Op. 18 No. 4",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2919-fp-9953--001-004_moszkowski-moritz--funf-clavierstucke-op-18-4-marcia"
  },
  {
@@ -30439,6 +30699,8 @@
   "number": "Op. 16 No. 2",
   "category": "Romantic",
   "key": "B-flat minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-36-638-86--001-002_scharwenka-xaver--polonaise-und-mazurka-op-16-2-mazurek"
  },
  {
@@ -30448,6 +30710,8 @@
   "number": "Op. 2 No. 4",
   "category": "Modern",
   "key": "C minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1124-3622--001-004_rozycki-ludomir--5-preludes-op-2-no-4"
  },
  {
@@ -30457,6 +30721,8 @@
   "number": "Op. 37 No. 2",
   "category": "Romantic",
   "key": "A minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1927), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-15-832--001-002_statkowski-roman--six-preludes-op-37-ii"
  },
  {
@@ -30466,6 +30732,8 @@
   "number": "Op. 11",
   "category": "Modern",
   "key": "E-flat minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2342-fp-8092_rozycki-ludomir--fantaisie-op-11"
  },
  {
@@ -30475,6 +30743,8 @@
   "number": "Op. 1 No. 1",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-1--001-001_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-1"
  },
  {
@@ -30484,6 +30754,8 @@
   "number": "Op. 26 No. 1",
   "category": "Modern",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1128-3626--001-001_rozycki-ludomir--contes-d-une-horloge-op-26-no-1-menuet"
  },
  {
@@ -30493,6 +30765,8 @@
   "number": "Op. 5 No. 2",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-944-2_mlynarski-emil--trois-morceaux-pour-piano-op-5-no-2-nocturne"
  },
  {
@@ -30502,6 +30776,8 @@
   "number": "Op. 36 No. 4",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1886), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-22-951_moszkowski-moritz--en-automne-op-36-no-4"
  },
  {
@@ -30511,6 +30787,8 @@
   "number": "",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-006_kurpinski-karol-kazimierz--wesele-w-ojcowie-mazur"
  },
  {
@@ -30520,6 +30798,8 @@
   "number": "Op. 68 No. 2",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-895-69_moszkowski-moritz--minuetto-op-68-no-2"
  },
  {
@@ -30529,6 +30809,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--mus-iii-40-531_grossman-ludwik--rapsodja-polska"
  },
  {
@@ -30538,6 +30820,8 @@
   "number": "Op. 29 No. 1",
   "category": "Romantic",
   "key": "C-sharp minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-35-968-86--001-001_scharwenka-xaver--zwei-polnische-tanze-op-29-i"
  },
  {
@@ -30547,6 +30831,8 @@
   "number": "Op. 47 No. 4",
   "category": "Romantic",
   "key": "E minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-750--001-004_scharwenka-xaver--vier-polnische-tanze-op-47-4"
  },
  {
@@ -30556,6 +30842,8 @@
   "number": "Op. 87 No. 2",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1911), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-907_moszkowski-moritz--offrande-op-87-no-2"
  },
  {
@@ -30565,6 +30853,8 @@
   "number": "Op. 28",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1895), encoded by Berenika Jozajits, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-901-69_moszkowski-moritz--miniature-op-28"
  },
  {
@@ -30574,6 +30864,8 @@
   "number": "Op. 73 No. 1",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2101-fp-7102_moszkowski-moritz--esquisse-venitienne-op-73-no-1"
  },
  {
@@ -30583,6 +30875,8 @@
   "number": "Op. 64 No. 8",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-29-181-75_scharwenka-philipp--les-patineurs-op-64-n-8"
  },
  {
@@ -30592,6 +30886,8 @@
   "number": "Op. 52 No. 3",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-873-69--001-003_moszkowski-moritz--sechs-phantasiestucke-op-52-iii-zwiegesang"
  },
  {
@@ -30601,6 +30897,8 @@
   "number": "Op. 12",
   "category": "Romantic",
   "key": "C-sharp minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1903), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-380-80_scharwenka-xaver--polonaise-op-12"
  },
  {
@@ -30610,6 +30908,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-872-69--001-001_moszkowski-moritz--boabdil-balletmusik-malaguena"
  },
  {
@@ -30619,6 +30919,8 @@
   "number": "Op. 6 No. 2",
   "category": "Modern",
   "key": "G minor",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1127-3625--001-002_rozycki-ludomir--4-impromptus-op-6-2"
  },
  {
@@ -30628,6 +30930,8 @@
   "number": "Op. 22 No. 4",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-19-142--001-002_statkowski-roman--op-22-oberek-iv"
  },
  {
@@ -30637,6 +30941,8 @@
   "number": "Op. 32 No. 6",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-15-803_scharwenka-philipp--etude-op-32-no-6"
  },
  {
@@ -30646,6 +30952,8 @@
   "number": "Op. 10 No. 3",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1888), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-14-413_moszkowski-moritz--mazurka-op-10-no-3"
  },
  {
@@ -30655,6 +30963,8 @@
   "number": "",
   "category": "Popular",
   "key": "E minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1901), encoded by Andrzej Gręziak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-608_karasinski-adam-jozef--walc-francois"
  },
  {
@@ -30664,6 +30974,8 @@
   "number": "Op. 42",
   "category": "Romantic",
   "key": "F minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-962-69_scharwenka-xaver--polonaise-op-42"
  },
  {
@@ -30673,6 +30985,8 @@
   "number": "Op. 15",
   "category": "Romantic",
   "key": "G minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-26-893-72_moszkowski-moritz--mazurka-op-15"
  },
  {
@@ -30682,6 +30996,8 @@
   "number": "Op. 37 No. 4",
   "category": "Romantic",
   "key": "E minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1928), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2347-fp-8097--001-001_statkowski-roman--six-preludes-op-37-iv"
  },
  {
@@ -30691,6 +31007,8 @@
   "number": "Op. 58 No. 3",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1903), encoded by Filip Voros, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1894-fp-6308_moszkowski-moritz--pres-du-berceau-op-58-no-3"
  },
  {
@@ -30700,6 +31018,8 @@
   "number": "Op. 1 No. 3",
   "category": "Romantic",
   "key": "F minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-1--001-003_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-3"
  },
  {
@@ -30709,6 +31029,8 @@
   "number": "Op. 3 No. 1",
   "category": "Modern",
   "key": "B major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1125-3623--001-001_rozycki-ludomir--deux-preludes-et-deux-nocturnes-op-3-prelude-i"
  },
  {
@@ -30718,6 +31040,8 @@
   "number": "Op. 61 No. 1",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-626--001-001_moszkowski-moritz--arabesken-op-61-i"
  },
  {
@@ -30727,6 +31051,8 @@
   "number": "Op. 12",
   "category": "Romantic",
   "key": "E minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-41-567-96_scharwenka-philipp--polonaise-pathetique-op-12"
  },
  {
@@ -30736,6 +31062,8 @@
   "number": "Op. 14 No. 2",
   "category": "Modern",
   "key": "A-flat minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1911), encoded by Anastazja Marusiak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1223-fp-3858--001-002_szymanowski-karol--fantaisie-op-14-ii"
  },
  {
@@ -30745,6 +31073,8 @@
   "number": "Op. 33",
   "category": "Romantic",
   "key": "F-sharp minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1928), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2331-fp-8070_statkowski-roman--toccata-op-33"
  },
  {
@@ -30754,6 +31084,8 @@
   "number": "",
   "category": "Popular",
   "key": "A major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1920), encoded by Anastazja Marusiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-38-263-88_piotrowski-aleksander--nasz-wodz-nie-stapal-w-zyciu-swem"
  },
  {
@@ -30763,6 +31095,8 @@
   "number": "Op. 33 No. 2",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1898), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-35-921-86_scharwenka-philipp--oberek-op-33-no-2"
  },
  {
@@ -30772,6 +31106,8 @@
   "number": "Op. 26 No. 2",
   "category": "Modern",
   "key": "A-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1128-3626--001-002_rozycki-ludomir--contes-d-une-horloge-op-26-no-2-berceuse"
  },
  {
@@ -30781,6 +31117,8 @@
   "number": "Op. 37 No. 1",
   "category": "Modern",
   "key": "D minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1916), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-33-688-83_rozycki-ludomir--tance-polskie-op-37-i"
  },
  {
@@ -30790,6 +31128,8 @@
   "number": "Op. 8 No. 3",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Andrzej Gręziak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2188-fp-7558_stojowski-zygmunt--serenade-op-8-no-3"
  },
  {
@@ -30799,6 +31139,8 @@
   "number": "Op. 12 No. 3",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-067-69_statkowski-roman--en-sommeillant-op-12-no-3"
  },
  {
@@ -30808,6 +31150,8 @@
   "number": "",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-003_kurpinski-karol-kazimierz--wesele-w-ojcowie-krakowiak"
  },
  {
@@ -30817,6 +31161,8 @@
   "number": "",
   "category": "Classical",
   "key": "G major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-009_kurpinski-karol-kazimierz--wesele-w-ojcowie-allo-krakowiak"
  },
  {
@@ -30826,6 +31172,8 @@
   "number": "Op. 12 No. 1",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-065-69_statkowski-roman--melodie-op-12-no-1"
  },
  {
@@ -30835,6 +31183,8 @@
   "number": "Op. 115",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 9,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--mus-iii-40-543_katski-antoni--caprice-heroique-reveil-du-lion-op-115"
  },
  {
@@ -30844,6 +31194,8 @@
   "number": "Op. 29 No. 2",
   "category": "Romantic",
   "key": "B minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-35-968-86--001-002_scharwenka-xaver--zwei-polnische-tanze-op-29-ii"
  },
  {
@@ -30853,6 +31205,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--mus-iii-41-173_tarnowski-adam--mazur"
  },
  {
@@ -30862,6 +31216,8 @@
   "number": "",
   "category": "Classical",
   "key": "G major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-014_elsner-jozef--wesele-w-ojcowie-krakowiak"
  },
  {
@@ -30871,6 +31227,8 @@
   "number": "Op. 2 No. 1",
   "category": "Modern",
   "key": "A major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1124-3622--001-001_rozycki-ludomir--5-preludes-op-2-no-1"
  },
  {
@@ -30880,6 +31238,8 @@
   "number": "Op. 22 No. 1",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-690_statkowski-roman--oberek-op-22-no-1"
  },
  {
@@ -30889,6 +31249,8 @@
   "number": "Op. 89 No. 5",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1912), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-909-69_moszkowski-moritz--valse-tourbillon-op-89-no-5"
  },
  {
@@ -30898,6 +31260,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A minor",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-370_nidecki-tomasz-napoleon--marsz-zalobny"
  },
  {
@@ -30907,6 +31271,8 @@
   "number": "Op. 9 No. 1",
   "category": "Romantic",
   "key": "C-sharp minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-26-594-71--001-001_scharwenka-xaver--polnische-nationaltanze-op-9-i"
  },
  {
@@ -30916,6 +31282,8 @@
   "number": "Op. 5 No. 2",
   "category": "Romantic",
   "key": "B minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-068-69_statkowski-roman--valse-caprice-op-5-no-2"
  },
  {
@@ -30925,6 +31293,8 @@
   "number": "Op. 10 No. 2",
   "category": "Romantic",
   "key": "A minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1903), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1347-fp-4572--pc0_stojowski-zygmunt--caprice-oriental-op-10-no-2-pc0"
  },
  {
@@ -30934,6 +31304,8 @@
   "number": "Op. 56 No. 5",
   "category": "Romantic",
   "key": "E major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-22-953_moszkowski-moritz--phantasmagorie-op-56-no-5"
  },
  {
@@ -30943,6 +31315,8 @@
   "number": "Op. 21 No. 3",
   "category": "Romantic",
   "key": "F-sharp minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-919-69_moszkowski-moritz--album-espagnol-op-21-no-3"
  },
  {
@@ -30952,6 +31326,8 @@
   "number": "No. 2",
   "category": "Romantic",
   "key": "E minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-884-69--001-002_moszkowski-moritz--pianoforte-stucke-ii-melodie"
  },
  {
@@ -30961,6 +31337,8 @@
   "number": "Op. 42 No. 3",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-568--001-003_moszkowski-moritz--trois-morceaux-poetiques-op-42-iii-momento-giojoso"
  },
  {
@@ -30970,6 +31348,8 @@
   "number": "Op. 75 No. 2",
   "category": "Romantic",
   "key": "G minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1906), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-687-81_moszkowski-moritz--l-agilita-etude-op-75-no-ii"
  },
  {
@@ -30979,6 +31359,8 @@
   "number": "Op. 57 No. 5",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-875-69--001-002_moszkowski-moritz--fruhling-op-57-v-liebeswalzer"
  },
  {
@@ -30988,6 +31370,8 @@
   "number": "Op. 58 No. 7",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2206-fp-7658_moszkowski-moritz--vii-reve-entrage"
  },
  {
@@ -30997,6 +31381,8 @@
   "number": "Op. 48 No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1891), encoded by Filip Voros, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-876-69_moszkowski-moritz--etude-de-concert-op-48-no-1"
  },
  {
@@ -31006,6 +31392,8 @@
   "number": "Op. 1 No. 3",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-2--001-003_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-3"
  },
  {
@@ -31015,6 +31403,8 @@
   "number": "Op. 18 No. 2",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2919-fp-9953--001-002_moszkowski-moritz--funf-clavierstucke-op-18-2-scherzino"
  },
  {
@@ -31024,6 +31414,8 @@
   "number": "Op. 55 No. 2",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1897), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-899-69--001-002_moszkowski-moritz--polonaise-volkstanze-op-55-ii-mazurka"
  },
  {
@@ -31033,6 +31425,8 @@
   "number": "Op. 18 No. 3",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2919-fp-9953--001-003_moszkowski-moritz--funf-clavierstucke-op-18-3-etude"
  },
  {
@@ -31042,6 +31436,8 @@
   "number": "Op. 34 No. 2",
   "category": "Romantic",
   "key": "C major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1884), encoded by Filip Voros, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-23-904-69_moszkowski-moritz--etude-op-34-no-2"
  },
  {
@@ -31051,6 +31447,8 @@
   "number": "Op. 2 No. 5",
   "category": "Modern",
   "key": "A minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1124-3622--001-005_rozycki-ludomir--5-preludes-op-2-no-5"
  },
  {
@@ -31060,6 +31458,8 @@
   "number": "Op. 53 No. 4",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1900), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2090-fp-7100_moszkowski-moritz--laurin-valse-coquette"
  },
  {
@@ -31069,6 +31469,8 @@
   "number": "Op. 89 No. 4",
   "category": "Romantic",
   "key": "F major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1912), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-910-69_moszkowski-moritz--valse-tendre-op-89-no-4"
  },
  {
@@ -31078,6 +31480,8 @@
   "number": "Op. 58 No. 2",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2205-fp-7657_moszkowski-moritz--ii-consolation-op-58"
  },
  {
@@ -31087,6 +31491,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1701-fp-5864_moszkowski-moritz--marsz-maurytanski-z-opery-boabdil"
  },
  {
@@ -31096,6 +31502,8 @@
   "number": "No. 4",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-878-69--001-004_moszkowski-moritz--suite-pour-piano-iv-presto-alla-giga"
  },
  {
@@ -31105,6 +31513,8 @@
   "number": "Op. 52 No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-873-69--001-001_moszkowski-moritz--sechs-phantasiestucke-op-52-i-landschaftsbilden"
  },
  {
@@ -31114,6 +31524,8 @@
   "number": "Op. 22 No. 3",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-19-142--001-001_statkowski-roman--op-22-oberek-iii"
  },
  {
@@ -31123,6 +31535,8 @@
   "number": "Op. 77 No. 2",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-930-69_moszkowski-moritz--scherzino-op-77-no-2"
  },
  {
@@ -31132,6 +31546,8 @@
   "number": "Op. 1 No. 4",
   "category": "Romantic",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-2--001-004_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-4"
  },
  {
@@ -31141,6 +31557,8 @@
   "number": "Op. 10 No. 3",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-869-69--001-003_moszkowski-moritz--skizzen-op-10-iii-mazurka"
  },
  {
@@ -31150,6 +31568,8 @@
   "number": "Op. 2 No. 2",
   "category": "Modern",
   "key": "A minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1124-3622--001-002_rozycki-ludomir--5-preludes-op-2-no-2"
  },
  {
@@ -31159,6 +31579,8 @@
   "number": "Op. 62",
   "category": "Romantic",
   "key": "G minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Andrzej Gręziak, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2098-fp-7112--001-002_moszkowski-moritz--romanze-und-scherzo-op-62-scherzo"
  },
  {
@@ -31168,6 +31590,8 @@
   "number": "Op. 52 No. 6",
   "category": "Romantic",
   "key": "C major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-879-69--001-002_moszkowski-moritz--sechs-phantasiestucke-op-52-vi-beim-feste"
  },
  {
@@ -31177,6 +31601,8 @@
   "number": "Op. 52",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1928), encoded by Anastazja Marusiak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2324-fp-8063_joteyko-tadeusz--fantazja-goralska-op-52"
  },
  {
@@ -31186,6 +31612,8 @@
   "number": "Op. 24 No. 3",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-868-69_moszkowski-moritz--etude-op-24-no-iii"
  },
  {
@@ -31195,6 +31623,8 @@
   "number": "Op. 61 No. 2",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-626--001-002_moszkowski-moritz--arabesken-op-61-ii"
  },
  {
@@ -31204,6 +31634,8 @@
   "number": "Op. 10 No. 1",
   "category": "Romantic",
   "key": "G-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-869-69--001-001_moszkowski-moritz--skizzen-op-10-i-melodie"
  },
  {
@@ -31213,6 +31645,8 @@
   "number": "Op. 63 No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1900), encoded by Filip Voros, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2099-fp-7103--001-001_moszkowski-moritz--bagatellen-op-63-i"
  },
  {
@@ -31222,6 +31656,8 @@
   "number": "Op. 36 No. 8",
   "category": "Romantic",
   "key": "E major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-889-69_moszkowski-moritz--piece-rustique-op-36-no-8"
  },
  {
@@ -31231,6 +31667,8 @@
   "number": "Op. 62",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Filip Voros, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2098-fp-7112--001-001_moszkowski-moritz--romanze-und-scherzo-op-62-romanze"
  },
  {
@@ -31240,6 +31678,8 @@
   "number": "Op. 70",
   "category": "Romantic",
   "key": "D minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-896-69_moszkowski-moritz--caprice-etude-op-70"
  },
  {
@@ -31249,6 +31689,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1829), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--ii-30-052_orlowski-antoni--polonez"
  },
  {
@@ -31258,6 +31700,8 @@
   "number": "Op. 5 No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Anastazja Marusiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-944-1_mlynarski-emil--trois-morceaux-pour-piano-op-5-no-1-krakowiak"
  },
  {
@@ -31267,6 +31711,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-015_kurpinski-karol-kazimierz--wesele-w-ojcowie-obertas"
  },
  {
@@ -31276,6 +31722,8 @@
   "number": "Op. 37 No. 6",
   "category": "Romantic",
   "key": "B minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1928), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2347-fp-8097--001-003_statkowski-roman--six-preludes-op-37-vi"
  },
  {
@@ -31285,6 +31733,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-005_kurpinski-karol-kazimierz--wesele-w-ojcowie-marsz"
  },
  {
@@ -31294,6 +31744,8 @@
   "number": "Op. 16 No. 4",
   "category": "Romantic",
   "key": "A minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1918), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-31-087-79_statkowski-roman--all-antico-op-16-no-4"
  },
  {
@@ -31303,6 +31755,8 @@
   "number": "Op. 24 No. 1",
   "category": "Romantic",
   "key": "B-flat minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1901), encoded by Anastazja Marusiak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1350-fp-4575--001-001_stojowski-zygmunt--idylles-polonaises-op-24-no-1-solitude"
  },
  {
@@ -31312,6 +31766,8 @@
   "number": "Op. 2 No. 2",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1346-fp-4571_stojowski-zygmunt--deux-caprices-etudes-op-2-no-2-toccatina"
  },
  {
@@ -31321,6 +31777,8 @@
   "number": "Op. 14 No. 3",
   "category": "Modern",
   "key": "C-sharp minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1911), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1223-fp-3858--001-003_szymanowski-karol--fantaisie-op-14-iii"
  },
  {
@@ -31330,6 +31788,8 @@
   "number": "Op. 36",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-902-69--001-003_moszkowski-moritz--huit-morceaux-caracteristiques-op-36-expansion"
  },
  {
@@ -31339,6 +31799,8 @@
   "number": "Op. 53",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1891-fp-6305_moszkowski-moritz--laurin-marche"
  },
  {
@@ -31348,6 +31810,8 @@
   "number": "Op. 37 No. 5",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1928), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2347-fp-8097--001-002_statkowski-roman--six-preludes-op-37-v"
  },
  {
@@ -31357,6 +31821,8 @@
   "number": "Op. 2 No. 1",
   "category": "Romantic",
   "key": "G minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-070-69--001-001_statkowski-roman--trois-mazurkas-op-2-mazurka-no-1"
  },
  {
@@ -31366,6 +31832,8 @@
   "number": "Op. 34 No. 3",
   "category": "Romantic",
   "key": "C-sharp minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-887-69_moszkowski-moritz--mazurka-op-34-no-3"
  },
  {
@@ -31375,6 +31843,8 @@
   "number": "Op. 6 No. 1",
   "category": "Modern",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Filip Voros, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1127-3625--001-001_rozycki-ludomir--4-impromptus-op-6-1"
  },
  {
@@ -31384,6 +31854,8 @@
   "number": "Op. 18 No. 6",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-40-135-93_scharwenka-philipp--impromptu-op-18-no-6"
  },
  {
@@ -31393,6 +31865,8 @@
   "number": "Op. 18 No. 1",
   "category": "Romantic",
   "key": "F major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2919-fp-9953--001-001_moszkowski-moritz--funf-clavierstucke-op-18-1-melodie"
  },
  {
@@ -31402,6 +31876,8 @@
   "number": "Op. 10 No. 4",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-869-69--001-004_moszkowski-moritz--skizzen-op-10-iv-impromptu-uber-sachs"
  },
  {
@@ -31411,6 +31887,8 @@
   "number": "Op. 27 No. 1",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-19-143_statkowski-roman--mazur-op-27-no-1"
  },
  {
@@ -31420,6 +31898,8 @@
   "number": "Op. 9 No. 2",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-26-594-71--001-002_scharwenka-xaver--polnische-nationaltanze-op-9-ii"
  },
  {
@@ -31429,6 +31909,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-883-69_moszkowski-moritz--boabdil-einzugsmarsch"
  },
  {
@@ -31438,6 +31920,8 @@
   "number": "Op. 53 No. 2",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1903), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-925-69_moszkowski-moritz--danse-des-elfes-du-ballet-laurin-op-53-no-2"
  },
  {
@@ -31447,6 +31931,8 @@
   "number": "Op. 81 No. 3",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1909), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-900-69_moszkowski-moritz--etude-de-legato-op-81-no-3"
  },
  {
@@ -31456,6 +31942,8 @@
   "number": "No. 3",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-878-69--001-003_moszkowski-moritz--suite-pour-piano-iii-capriccio"
  },
  {
@@ -31465,6 +31953,8 @@
   "number": "Op. 23 No. 2",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2203-fp-7655_moszkowski-moritz--aus-aller-herren-landern-ii-deutsch"
  },
  {
@@ -31474,6 +31964,8 @@
   "number": "Op. 84 No. 2",
   "category": "Romantic",
   "key": "A minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-36-341-86_scharwenka-philipp--bagatelle-op-84-no-2"
  },
  {
@@ -31483,6 +31975,8 @@
   "number": "Op. 42 No. 2",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-568--001-002_moszkowski-moritz--trois-morceaux-poetiques-op-42-ii-siciliano"
  },
  {
@@ -31492,6 +31986,8 @@
   "number": "Op. 56 No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-22-952_moszkowski-moritz--entr-acte-op-56-no-1"
  },
  {
@@ -31501,6 +31997,8 @@
   "number": "",
   "category": "Classical",
   "key": "C major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-004_kurpinski-karol-kazimierz--wesele-w-ojcowie-moderato"
  },
  {
@@ -31510,6 +32008,8 @@
   "number": "Op. 31",
   "category": "Romantic",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--mus-iii-40-532--001-002_grossman-ludwik--dwa-spiewy-znane-op-31-litwinka"
  },
  {
@@ -31519,6 +32019,8 @@
   "number": "Op. 2 No. 3",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-25-070-69--001-003_statkowski-roman--trois-mazurkas-op-2-mazurka-no-3"
  },
  {
@@ -31528,6 +32030,8 @@
   "number": "Op. 45 No. 1",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-894-69_moszkowski-moritz--polonaise-op-45-no-1"
  },
  {
@@ -31537,6 +32041,8 @@
   "number": "Op. 10 No. 2",
   "category": "Romantic",
   "key": "E major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-869-69--001-002_moszkowski-moritz--skizzen-op-10-ii-thema"
  },
  {
@@ -31546,6 +32052,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-001_kurpinski-karol-kazimierz--wesele-w-ojcowie-uwertura"
  },
  {
@@ -31555,6 +32063,8 @@
   "number": "Op. 1 No. 4",
   "category": "Romantic",
   "key": "G minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-40-856-1--001-004_wysocki-kasper-napoleon--quatre-krakowiaks-op-1-krakowiak-no-4"
  },
  {
@@ -31564,6 +32074,8 @@
   "number": "Op. 12 No. 3",
   "category": "Romantic",
   "key": "G-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Andrzej Gręziak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2048-fp-7089_stojowski-zygmunt--danses-humoresques-op-12-no-3-mazurka"
  },
  {
@@ -31573,6 +32085,8 @@
   "number": "Op. 4 No. 1",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1891), encoded by Anastazja Marusiak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-838_stojowski-zygmunt--trois-intermedes-op-4-no-1"
  },
  {
@@ -31582,6 +32096,8 @@
   "number": "Op. 5 No. 3",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-944-3_mlynarski-emil--trois-morceaux-pour-piano-op-5-no-3-moment-fugitif"
  },
  {
@@ -31591,6 +32107,8 @@
   "number": "Op. 37 No. 3",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1927), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-15-832--001-003_statkowski-roman--six-preludes-op-37-iii"
  },
  {
@@ -31600,6 +32118,8 @@
   "number": "Op. 45 No. 2",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1916), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-893-69_moszkowski-moritz--guitarre-op-45-no-2"
  },
  {
@@ -31609,6 +32129,8 @@
   "number": "Op. 4",
   "category": "Modern",
   "key": "B major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1126-3624_rozycki-ludomir--im-spiel-der-wellen"
  },
  {
@@ -31618,6 +32140,8 @@
   "number": "Op. 57 No. 3",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2096-fp-7106--001-003_moszkowski-moritz--fruhling-op-57-iii-blumenstuck"
  },
  {
@@ -31627,6 +32151,8 @@
   "number": "Op. 36",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-902-69--001-002_moszkowski-moritz--huit-morceaux-caracteristiques-op-36-reverie"
  },
  {
@@ -31636,6 +32162,8 @@
   "number": "Op. 52 No. 2",
   "category": "Romantic",
   "key": "F-sharp minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-873-69--001-002_moszkowski-moritz--sechs-phantasiestucke-op-52-ii-nachtstuck"
  },
  {
@@ -31645,6 +32173,8 @@
   "number": "Op. 17 No. 3",
   "category": "Romantic",
   "key": "A major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-891-69_moszkowski-moritz--waltzer-op-17-no-3"
  },
  {
@@ -31654,6 +32184,8 @@
   "number": "",
   "category": "Romantic",
   "key": "E minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-872-69--001-002_moszkowski-moritz--boabdil-balletmusik-scherzo-valse"
  },
  {
@@ -31663,6 +32195,8 @@
   "number": "Op. 72 No. 6",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-688-81--001-002_moszkowski-moritz--etudes-de-virtuosite-op-72-no-6-en-fa-majeur"
  },
  {
@@ -31672,6 +32206,8 @@
   "number": "Op. 52 No. 4",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1894), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-873-69--001-004_moszkowski-moritz--sechs-phantasiestucke-op-52-die-jongleurin"
  },
  {
@@ -31681,6 +32217,8 @@
   "number": "Op. 53",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--2088-fp-7105_moszkowski-moritz--laurin-danse-de-similde"
  },
  {
@@ -31690,6 +32228,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-976--001-011_damse-jozef--wesele-w-ojcowie-solo-mazur"
  },
  {
@@ -31699,6 +32239,8 @@
   "number": "Op. 19",
   "category": "Modern",
   "key": "D minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1906), encoded by Anastazja Marusiak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--mus-iii-40-225--001-001_fitelberg-grzegorz--preludyum-i-piesn-op-19-preludyum"
  },
  {
@@ -31708,6 +32250,8 @@
   "number": "Op. 12 No. 2",
   "category": "Romantic",
   "key": "G minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-23-905-69--001-002_moszkowski-moritz--spanische-tanze-op-12-ii"
  },
  {
@@ -31717,6 +32261,8 @@
   "number": "Op. 9 No. 3",
   "category": "Romantic",
   "key": "B-flat minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-26-594-71--001-003_scharwenka-xaver--polnische-nationaltanze-op-9-iii"
  },
  {
@@ -31726,6 +32272,8 @@
   "number": "Op. 47 No. 2",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-750--001-002_scharwenka-xaver--vier-polnische-tanze-op-47-2"
  },
  {
@@ -31735,6 +32283,8 @@
   "number": "Op. 61 No. 3",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1899), encoded by Filip Voros, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-17-626--001-003_moszkowski-moritz--arabesken-op-61-iii"
  },
  {
@@ -31744,6 +32294,8 @@
   "number": "Op. 8 No. 2",
   "category": "Romantic",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1891), encoded by Anastazja Marusiak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1936-fp-6535_stojowski-zygmunt--mazurka-op-8-no-2"
  },
  {
@@ -31753,6 +32305,8 @@
   "number": "Op. 68 No. 1",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-912-69_moszkowski-moritz--nocturne-op-68-no-1"
  },
  {
@@ -31762,6 +32316,8 @@
   "number": "Op. 58 No. 8",
   "category": "Romantic",
   "key": "B minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-32-690-81_moszkowski-moritz--resignation-op-58-no-8"
  },
  {
@@ -31771,6 +32327,8 @@
   "number": "Op. 65 No. 3",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--a-24-928-69_moszkowski-moritz--habanera-op-65-no-3"
  },
  {
@@ -31780,6 +32338,8 @@
   "number": "Op. 3 No. 4",
   "category": "Modern",
   "key": "B minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1924), encoded by Andrzej Gręziak, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1125-3623--001-004_rozycki-ludomir--deux-preludes-et-deux-nocturnes-op-3-no-4-nocturne"
  },
  {
@@ -31789,6 +32349,8 @@
   "number": "Op. 14 No. 1",
   "category": "Modern",
   "key": "F-sharp major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1911), encoded by Berenika Jozajtis, Marta Chmielewska, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1223-fp-3858--001-001_szymanowski-karol--fantaisie-op-14-i"
  },
  {
@@ -31798,6 +32360,8 @@
   "number": "Op. 12 No. 5",
   "category": "Romantic",
   "key": "B major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1893), encoded by Filip Voros, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--1348-fp-4573_stojowski-zygmunt--danses-humoresques-op-12-no-5-mazurka"
  },
  {
@@ -31807,6 +32371,8 @@
   "number": "Op. 3",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1892), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wtm--iii-41-943_mlynarski-emil--romance-op-3"
  },
  {
@@ -31816,6 +32382,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1831), encoded by Berenika Jozajtis, Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-kc--40160-iii_wysocki-kasper-napoleon--walc-rewolucyjny"
  },
  {
@@ -31825,6 +32393,8 @@
   "number": "Op. 26",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6807-n_monczynski-roman--melodie-religijne-op-26"
  },
  {
@@ -31834,6 +32404,8 @@
   "number": "No. 5",
   "category": "Classical",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-005_szymanowska-maria--duoze-exercices-no-5-moderato"
  },
  {
@@ -31843,6 +32415,8 @@
   "number": "Op. 142",
   "category": "Romantic",
   "key": "D major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6803-n--001-005_tymolski-fabian--mazury-na-peronie-op-142-zakonczenie"
  },
  {
@@ -31852,6 +32426,8 @@
   "number": "No. 6",
   "category": "Classical",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-006_szymanowska-maria--duoze-exercices-no-6-con-brio"
  },
  {
@@ -31861,6 +32437,8 @@
   "number": "No. 19",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3125-n--001-001_wieniawski-jozef--24-etudes-19me-etude"
  },
  {
@@ -31870,6 +32448,8 @@
   "number": "No. 11",
   "category": "Romantic",
   "key": "G major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--011_nowakowski-jozef--walc-no-11"
  },
  {
@@ -31879,6 +32459,8 @@
   "number": "No. 12",
   "category": "Romantic",
   "key": "B major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--012_nowakowski-jozef--fantaisie-valse-no-12"
  },
  {
@@ -31888,6 +32470,8 @@
   "number": "No. 2",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6435-n--002_damse-jozef--polonez-no-2"
  },
  {
@@ -31897,6 +32481,8 @@
   "number": "Op. 142 No. 2",
   "category": "Romantic",
   "key": "G major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6803-n--001-003_tymolski-fabian--mazury-na-peronie-op-142-mazur-no-2"
  },
  {
@@ -31906,6 +32492,8 @@
   "number": "",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2277-n--002_stefani-jan--polka"
  },
  {
@@ -31915,6 +32503,8 @@
   "number": "No. 5",
   "category": "Romantic",
   "key": "F major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--005_nowakowski-jozef--mazur-no-5"
  },
  {
@@ -31924,6 +32514,8 @@
   "number": "No. 13",
   "category": "Classical",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-012_szymanowska-maria--duoze-exercices-no-13-cantabile"
  },
  {
@@ -31933,6 +32525,8 @@
   "number": "No. 9",
   "category": "Classical",
   "key": "D minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-009_szymanowska-maria--duoze-exercices-no-9-risoluto"
  },
  {
@@ -31942,6 +32536,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1823), encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6438-n_jarecki-jozef--polonez"
  },
  {
@@ -31951,6 +32547,8 @@
   "number": "No. 9",
   "category": "Classical",
   "key": "D minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-009_oginski-michal-kleofas--16-polonaises-9-polonaise-in-d"
  },
  {
@@ -31960,6 +32558,8 @@
   "number": "Op. 27",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6782-n--001-001_ostrowski-jan--w-zakopanem-op-27-mazur-1"
  },
  {
@@ -31969,6 +32569,8 @@
   "number": "",
   "category": "Classical",
   "key": "F major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6435-n--003_stefani-jozef--mazurek"
  },
  {
@@ -31978,6 +32580,8 @@
   "number": "No. 3",
   "category": "Romantic",
   "key": "F minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6485-n--001_osmanski-wojciech--marsz-zuaw-no-3"
  },
  {
@@ -31987,6 +32591,8 @@
   "number": "Op. 14",
   "category": "Romantic",
   "key": "F minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6808-n_krysta-jozef--wspomnienia-zmarlym-poswiecone-op-14"
  },
  {
@@ -31996,6 +32602,8 @@
   "number": "No. 12",
   "category": "Classical",
   "key": "A minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Solarz Mateusz, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-012_oginski-michal-kleofas--16-polonaises-12-polonaise-in-a"
  },
  {
@@ -32005,6 +32613,8 @@
   "number": "Op. 128 No. 2",
   "category": "Romantic",
   "key": "A major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6829-n--001-002_wronski-adam--podkoweczki-ognia-dajcie-op-128-mazur-no-2"
  },
  {
@@ -32014,6 +32624,8 @@
   "number": "No. 1",
   "category": "Classical",
   "key": "F major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Filip Voros, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-001_oginski-michal-kleofas--16-polonaises-1-polonaise-in-f"
  },
  {
@@ -32023,6 +32635,8 @@
   "number": "Op. 60",
   "category": "Romantic",
   "key": "F-sharp major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1843), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3111-n--001-005_sowinski-wojciech--grandes-etudes-de-concert-op-60-etude-pour-la-main-gauche-seule"
  },
  {
@@ -32032,6 +32646,8 @@
   "number": "No. 2",
   "category": "Classical",
   "key": "E-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-002_szymanowska-maria--duoze-exercices-no-2-allegro-moderato"
  },
  {
@@ -32041,6 +32657,8 @@
   "number": "Op. 27",
   "category": "Romantic",
   "key": "G major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6782-n--001-002_ostrowski-jan--w-zakopanem-op-27-mazur-2"
  },
  {
@@ -32050,6 +32668,8 @@
   "number": "Op. 25 No. 3",
   "category": "Romantic",
   "key": "G-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2714-n--001-003_nowakowski-jozef--12-etudes-op-25-3-moderato"
  },
  {
@@ -32059,6 +32679,8 @@
   "number": "No. 8",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Marta Opryszak, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-008_oginski-michal-kleofas--16-polonaises-8-polonaise-in-b"
  },
  {
@@ -32068,6 +32690,8 @@
   "number": "",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6434-n--002_stefani-jozef--polonaise"
  },
  {
@@ -32077,6 +32701,8 @@
   "number": "No. 21",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3125-n--001-003_wieniawski-jozef--24-etudes-21me-etude"
  },
  {
@@ -32086,6 +32712,8 @@
   "number": "No. 4",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--004_nowakowski-jozef--mazur-no-4"
  },
  {
@@ -32095,6 +32723,8 @@
   "number": "",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6021-n--006_elsner-jozef--rondo-a-la-krakowiak"
  },
  {
@@ -32104,6 +32734,8 @@
   "number": "Op. 28",
   "category": "Romantic",
   "key": "D-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6827-n_dietrich-moritz--polka-elegante-op-28"
  },
  {
@@ -32113,6 +32745,8 @@
   "number": "Op. 60",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1843), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3111-n--001-004_sowinski-wojciech--grandes-etudes-de-concert-op-60-etude-de-style-lie"
  },
  {
@@ -32122,6 +32756,8 @@
   "number": "No. 2",
   "category": "Classical",
   "key": "F minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-002_oginski-michal-kleofas--16-polonaises-2-polonaise-in-f"
  },
  {
@@ -32131,6 +32767,8 @@
   "number": "Op. 151",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6831-n_katski-antoni--valse-op-151"
  },
  {
@@ -32140,6 +32778,8 @@
   "number": "Op. 27",
   "category": "Romantic",
   "key": "C major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1896), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6782-n--001-003_ostrowski-jan--w-zakopanem-op-27-mazur-3"
  },
  {
@@ -32149,6 +32789,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6817-n--001-001_katski-antoni--grande-fantaisie-sur-l-opera-de-verdi-le-trovatore-op-157-allegro-maestoso"
  },
  {
@@ -32158,6 +32800,8 @@
   "number": "No. 4",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-004_szymanowska-maria--duoze-exercices-no-4-con-moto"
  },
  {
@@ -32167,6 +32811,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1820), encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6433-n_stefani-jozef--polski-taniec-grany-na-balu-w-dzien-zakonczenia-seymu-krolestwa-polskiego"
  },
  {
@@ -32176,6 +32822,8 @@
   "number": "No. 6",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--006_nowakowski-jozef--anglez-no-6"
  },
  {
@@ -32185,6 +32833,8 @@
   "number": "No. 10",
   "category": "Classical",
   "key": "C major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-010_szymanowska-maria--duoze-exercices-no-10-vivace"
  },
  {
@@ -32194,6 +32844,8 @@
   "number": "No. 24",
   "category": "Romantic",
   "key": "D minor",
+  "level": 9,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3125-n--001-006_wieniawski-jozef--24-etudes-24me-etude"
  },
  {
@@ -32203,6 +32855,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6817-n--001-003_katski-antoni--grande-fantaisie-sur-l-opera-de-verdi-le-trovatore-op-157-allegro-di-bravura"
  },
  {
@@ -32212,6 +32866,8 @@
   "number": "No. 1",
   "category": "Classical",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6435-n--001_damse-jozef--polonez-no-1"
  },
  {
@@ -32221,6 +32877,8 @@
   "number": "Op. 25 No. 1",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2714-n--001-001_nowakowski-jozef--12-etudes-op-25-1-moderato"
  },
  {
@@ -32230,6 +32888,8 @@
   "number": "No. 3",
   "category": "Romantic",
   "key": "F major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--003_nowakowski-jozef--mazur-no-3"
  },
  {
@@ -32239,6 +32899,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1880), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6636-n_sieroslawski-jozef--galopada-as-dur"
  },
  {
@@ -32248,6 +32910,8 @@
   "number": "Op. 4",
   "category": "Romantic",
   "key": "F minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1860), encoded by Berenika Jozajtis, Natalia Wrzos, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2367-n_mikuli-karol--mazourka-op-4"
  },
  {
@@ -32257,6 +32921,8 @@
   "number": "",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6020-n--004_cybulski-izydor-jozef--polonez"
  },
  {
@@ -32266,6 +32932,8 @@
   "number": "No. 7",
   "category": "Romantic",
   "key": "F major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--007_nowakowski-jozef--anglez-no-7"
  },
  {
@@ -32275,6 +32943,8 @@
   "number": "No. 1",
   "category": "Classical",
   "key": "F major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Solarz Mateusz, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-001_szymanowska-maria--duoze-exercices-no-1-vivace"
  },
  {
@@ -32284,6 +32954,8 @@
   "number": "Op. 60",
   "category": "Romantic",
   "key": "G major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1843), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3111-n--001-002_sowinski-wojciech--grandes-etudes-de-concert-op-60-etude-de-notes-doubles"
  },
  {
@@ -32293,6 +32965,8 @@
   "number": "No. 7",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Natalia Wrzos, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-007_szymanowska-maria--duoze-exercices-no-7-moderato"
  },
  {
@@ -32302,6 +32976,8 @@
   "number": "Op. 65",
   "category": "Romantic",
   "key": "C minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--4172-n_zelenski-wladyslaw--roma-parafraza-na-dwa-tematy-f-chopina-op-65"
  },
  {
@@ -32311,6 +32987,8 @@
   "number": "",
   "category": "Classical",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Mateusz Solarz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6020-n--003_monfreulle-roza-eleonora--polonez"
  },
  {
@@ -32320,6 +32998,8 @@
   "number": "No. 8",
   "category": "Romantic",
   "key": "G major",
+  "level": 2,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--008_nowakowski-jozef--anglez-no-8"
  },
  {
@@ -32329,6 +33009,8 @@
   "number": "Op. 142",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6803-n--001-001_tymolski-fabian--mazury-na-peronie-op-142-wstep"
  },
  {
@@ -32338,6 +33020,8 @@
   "number": "No. 11",
   "category": "Classical",
   "key": "A-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Marta Opryszak, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-011_szymanowska-maria--duoze-exercices-no-11-con-spirito"
  },
  {
@@ -32347,6 +33031,8 @@
   "number": "Op. 25 No. 2",
   "category": "Romantic",
   "key": "A major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2714-n--001-002_nowakowski-jozef--12-etudes-op-25-2-allegro-vivace"
  },
  {
@@ -32356,6 +33042,8 @@
   "number": "",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--494-n_grabowski-stanislaw--wiosna-na-wsi"
  },
  {
@@ -32365,6 +33053,8 @@
   "number": "",
   "category": "Classical",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6021-n--003_andrychowicz-j--polonez"
  },
  {
@@ -32374,6 +33064,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6577-n_nowicki-ludwik--cieniom-adama-mickiewicza-koncert-nad-koncertami-jankiela"
  },
  {
@@ -32383,6 +33075,8 @@
   "number": "No. 5",
   "category": "Classical",
   "key": "E-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-005_oginski-michal-kleofas--16-polonaises-5-les-adieux"
  },
  {
@@ -32392,6 +33086,8 @@
   "number": "Op. 55",
   "category": "Romantic",
   "key": "G major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--1134-n_tymolski-fabian--pamieci-f-chopina-polones"
  },
  {
@@ -32401,6 +33097,8 @@
   "number": "No. 10",
   "category": "Classical",
   "key": "G major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Solarz Mateusz, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-010_oginski-michal-kleofas--16-polonaises-10-polonaise-in-g"
  },
  {
@@ -32410,6 +33108,8 @@
   "number": "Op. 48",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3104-n_dobrzynski-ignacy-feliks--resignation-op-48"
  },
  {
@@ -32419,6 +33119,8 @@
   "number": "Op. 128 No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6829-n--001-001_wronski-adam--podkoweczki-ognia-dajcie-op-128-mazur-no-1"
  },
  {
@@ -32428,6 +33130,8 @@
   "number": "",
   "category": "Romantic",
   "key": "A minor",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3105-n_dobrzynski-ignacy-feliks--souvenir-d-oukraine"
  },
  {
@@ -32437,6 +33141,8 @@
   "number": "Op. 142 No. 3",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6803-n--001-004_tymolski-fabian--mazury-na-peronie-op-142-mazur-no-3"
  },
  {
@@ -32446,6 +33152,8 @@
   "number": "Op. 60",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1843), encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3111-n--001-001_sowinski-wojciech--grandes-etudes-de-concert-op-60-etude-d-extension"
  },
  {
@@ -32455,6 +33163,8 @@
   "number": "No. 6",
   "category": "Classical",
   "key": "F major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-006_oginski-michal-kleofas--16-polonaises-6-polonaise-in-f"
  },
  {
@@ -32464,6 +33174,8 @@
   "number": "Op. 83",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6804-n_sonnenfeld-adolf-gustaw--souvenir-de-wilna-op-83"
  },
  {
@@ -32473,6 +33185,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1820), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6436-n_wanski-jan--mazurek-grany-na-balu-u-xiecia-namiestnika"
  },
  {
@@ -32482,6 +33196,8 @@
   "number": "No. 23",
   "category": "Romantic",
   "key": "F major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3125-n--001-005_wieniawski-jozef--24-etudes-23me-etude"
  },
  {
@@ -32491,6 +33207,8 @@
   "number": "Op. 60",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1843), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3111-n--001-003_sowinski-wojciech--grandes-etudes-de-concert-op-60-etude-de-cadence-brisee"
  },
  {
@@ -32500,6 +33218,8 @@
   "number": "",
   "category": "Classical",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2277-n--001_stefani-jan--mazur"
  },
  {
@@ -32509,6 +33229,8 @@
   "number": "No. 8",
   "category": "Classical",
   "key": "E-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Natalia Wrzos, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-008_szymanowska-maria--duoze-exercices-no-8-vivace"
  },
  {
@@ -32518,6 +33240,8 @@
   "number": "No. 20",
   "category": "Romantic",
   "key": "C minor",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Marta Opryszak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3125-n--001-002_wieniawski-jozef--24-etudes-20me-etude"
  },
  {
@@ -32527,6 +33251,8 @@
   "number": "No. 7",
   "category": "Classical",
   "key": "F minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Filip Voros, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-007_oginski-michal-kleofas--16-polonaises-7-polonaise-in-f"
  },
  {
@@ -32536,6 +33262,8 @@
   "number": "No. 3",
   "category": "Classical",
   "key": "G minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3119-n--001-003_szymanowska-maria--duoze-exercices-no-3-agitato"
  },
  {
@@ -32545,6 +33273,8 @@
   "number": "Op. 128 No. 3",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6829-n--001-003_wronski-adam--podkoweczki-ognia-dajcie-op-128-mazur-no-3"
  },
  {
@@ -32554,6 +33284,8 @@
   "number": "No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--001_nowakowski-jozef--mazur-no-1"
  },
  {
@@ -32563,6 +33295,8 @@
   "number": "",
   "category": "Classical",
   "key": "B major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6021-n--001_andrychowicz-j--polonez"
  },
  {
@@ -32572,6 +33306,8 @@
   "number": "",
   "category": "Romantic",
   "key": "C major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6837-n_stefani-jozef--ulubiony-taniec-wegierski"
  },
  {
@@ -32581,6 +33317,8 @@
   "number": "Op. 38",
   "category": "Romantic",
   "key": "F major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1867), encoded by Filip Voros, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6640-n_dietrich-moritz--polonaise-brillante-op-38"
  },
  {
@@ -32590,6 +33328,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6434-n--001_stefani-jozef--polonaise"
  },
  {
@@ -32599,6 +33339,8 @@
   "number": "",
   "category": "Romantic",
   "key": "F-sharp major",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, Wojciech Jakubiak-Danek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6816-n_lubowski-jozef--fantaisie-sur-des-themes-slaves"
  },
  {
@@ -32608,6 +33350,8 @@
   "number": "Op. 11",
   "category": "Romantic",
   "key": "B minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1866), encoded by Andrzej Gręziak, Jan Barakat, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--2370-n_mikuli-karol--mazourka-op-11"
  },
  {
@@ -32617,6 +33361,8 @@
   "number": "No. 22",
   "category": "Romantic",
   "key": "G minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3125-n--001-004_wieniawski-jozef--24-etudes-22me-etude"
  },
  {
@@ -32626,6 +33372,8 @@
   "number": "",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6810-n_zientarski-romuald-teodor--la-priere-du-soir"
  },
  {
@@ -32635,6 +33383,8 @@
   "number": "No. 4",
   "category": "Classical",
   "key": "E-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-004_oginski-michal-kleofas--16-polonaises-4-polonaise-in-es"
  },
  {
@@ -32644,6 +33394,8 @@
   "number": "No. 10",
   "category": "Romantic",
   "key": "F major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--010_nowakowski-jozef--walc-no-10"
  },
  {
@@ -32653,6 +33405,8 @@
   "number": "No. 2",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--002_nowakowski-jozef--mazur-no-2"
  },
  {
@@ -32662,6 +33416,8 @@
   "number": "No. 3",
   "category": "Classical",
   "key": "B-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-003_oginski-michal-kleofas--16-polonaises-3-polonaise-in-b"
  },
  {
@@ -32671,6 +33427,8 @@
   "number": "",
   "category": "Classical",
   "key": "C major",
+  "level": 6,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Filip Voros, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6022-n--006_elsner-jozef--rondo-a-la-mazurek"
  },
  {
@@ -32680,6 +33438,8 @@
   "number": "Op. 60",
   "category": "Romantic",
   "key": "F major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1843), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--3111-n--001-006_sowinski-wojciech--grandes-etudes-de-concert-op-60-etude-d-octaves-liees-et-detachees"
  },
  {
@@ -32689,6 +33449,8 @@
   "number": "Op. 142 No. 1",
   "category": "Romantic",
   "key": "D major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Solarz Mateusz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6803-n--001-002_tymolski-fabian--mazury-na-peronie-op-142-mazur-no-1"
  },
  {
@@ -32698,6 +33460,8 @@
   "number": "No. 9",
   "category": "Romantic",
   "key": "D major",
+  "level": 3,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1825), encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6432-n--009_nowakowski-jozef--anglez-no-9"
  },
  {
@@ -32707,6 +33471,8 @@
   "number": "",
   "category": "Classical",
   "key": "G major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Berenika Jozajtis, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6020-n--001_elsner-jozef--polonez"
  },
  {
@@ -32716,6 +33482,8 @@
   "number": "No. 11",
   "category": "Classical",
   "key": "D minor",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1864), encoded by Berenika Jozajtis, Urszula Świątek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--493-n--001-011_oginski-michal-kleofas--16-polonaises-11-polonaise-in-d"
  },
  {
@@ -32725,6 +33493,8 @@
   "number": "",
   "category": "Classical",
   "key": "A minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6828-n_oginski-michal-kleofas--les-adieux-a-la-patrie"
  },
  {
@@ -32734,6 +33504,8 @@
   "number": "Op. 62",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print, encoded by Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wnifc--6495-n_wronski-adam--lutnia-polska-op-62"
  },
  {
@@ -32743,6 +33515,8 @@
   "number": "No. 2",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1848), encoded by Andrzej Gręziak, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-110-038-cim--001-002_brzowska-jadwiga--le-diane-contredanses-composees-pour-le-piano-fig-2"
  },
  {
@@ -32752,6 +33526,8 @@
   "number": "No. 1",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1848), encoded by Andrzej Gręziak, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-110-038-cim--001-001_brzowska-jadwiga--le-diane-contredanses-composees-pour-le-piano-fig-1"
  },
  {
@@ -32761,6 +33537,8 @@
   "number": "Op. 38 No. 12",
   "category": "Romantic",
   "key": "B minor",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1881), encoded by Anastazja Marusiak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-105-719-1--001-012_zelenski-wladyslaw--25-preludyi-op-38-12-andante-sostenuto"
  },
  {
@@ -32770,6 +33548,8 @@
   "number": "Op. 3",
   "category": "Romantic",
   "key": "G major",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1879), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-78-783-cim_zarebski-juliusz--etude-de-concert-op-3"
  },
  {
@@ -32779,6 +33559,8 @@
   "number": "Op. 17",
   "category": "Romantic",
   "key": "C minor",
+  "level": 7,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1861), encoded by Katarzyna Serwa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-111-051-cim_katski-apolinary--marsz-zalobny-op-17"
  },
  {
@@ -32788,6 +33570,8 @@
   "number": "No. 4",
   "category": "Romantic",
   "key": "E-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1848), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-110-038-cim--001-004_brzowska-jadwiga--le-diane-contredanses-composees-pour-le-piano-fig-4"
  },
  {
@@ -32797,6 +33581,8 @@
   "number": "Op. 82",
   "category": "Romantic",
   "key": "G minor",
+  "level": 8,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1863), encoded by Anastazja Marusiak, Andrzej Kubiczek, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--rps-13897-iv_sowinski-wojciech--fantaisie-brillante-op-82"
  },
  {
@@ -32806,6 +33592,8 @@
   "number": "No. 3",
   "category": "Romantic",
   "key": "A-flat major",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1848), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-110-038-cim--001-003_brzowska-jadwiga--le-diane-contredanses-composees-pour-le-piano-fig-3"
  },
  {
@@ -32815,6 +33603,8 @@
   "number": "No. 5",
   "category": "Romantic",
   "key": "B-flat major",
+  "level": 4,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1848), encoded by Andrzej Gręziak, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-wn--mus-iii-110-038-cim--001-005_brzowska-jadwiga--le-diane-contredanses-composees-pour-le-piano-fig-5"
  },
  {
@@ -32824,6 +33614,8 @@
   "number": "",
   "category": "Romantic",
   "key": "E-flat minor",
+  "level": 5,
+  "levelFrom": "estimate",
   "source": "Typeset anew from the Fryderyk Chopin Institute's notes of an old print (1858), encoded by Andrzej Gręziak, Marta Lawrence, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): https://github.com/pl-wnifc/humdrum-polish-scores, pl-lzu--m-13517--001_wieniawski-jozef--piesn-bez-slow"
  }
 ]
