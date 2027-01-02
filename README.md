@@ -39,12 +39,14 @@ Look at the copyright line on the page: later printings can hold a newer arrange
 
 ## Reading again
 
-`again.txt` lists pages to read once more, after a reader has become better. A reading holds only what the readers saw.
+`again.txt` lists pages to read once more, after a reader has become better, with `homr: ` before those only homr reads.
+A reading holds only what the readers saw.
 Exact notes of typeset pieces are in `notes/`, and are put in whenever a piece is compiled, so a new reading can't lose them.
 `keep.txt` names pages on which an earlier reading of homr's is better than what it finds now.
 
 ## The readers
 
 [homr](https://github.com/adrianob/homr) and [copisteria](https://github.com/adrianob/copisteria), forks of the original
-projects. `setup.sh` installs the versions in use. `wordreader.py` reads the words, fingerings and pedal signs with the
+projects. homr reads piano scores with weights trained further on scans, under CC BY-SA 4.0 (release `scans-1` of the fork).
+`setup.sh` installs the versions in use. `wordreader.py` reads the words, fingerings and pedal signs with the
 models of [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), as packaged by RapidOCR.

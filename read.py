@@ -8,8 +8,9 @@ A reading is readings/<piece>/<page>.json.gz: what homr saw and what copisteria 
 fingerings and pedal signs that wordreader.py found. null instead of MusicXML means that no music was found.
 A page on which a reader stopped gets no reading, so the next run tries it again. To read only the words again, put null
 in their place. When homr or copisteria has become better, write the pages they should read again into again.txt, as
-<piece>/<page>: what is there stays in use until then. Where homr's earlier reading was better (keep.txt), only copisteria
-reads again. Exact notes belong in notes/, never into a reading, where the next one would replace them.
+<piece>/<page>, or "homr: <piece>/<page>" if only homr is better: what is there stays in use until then. Where homr's
+earlier reading was better (keep.txt), only copisteria reads again. Exact notes belong in notes/, never into a reading,
+where the next one would replace them.
 """
 from __future__ import annotations
 
@@ -63,6 +64,10 @@ def again() -> list[str]:
     return AGAIN.read_text().splitlines() if AGAIN.exists() else []
 
 
+#: Before a page in again.txt which only homr should read again
+ONLY_HOMR = "homr: "
+
+
 def keeps(name: str, number: int, before: list) -> bool:
     """Whether what homr saw there stays"""
     known = any((HERE / "notes" / f"{name}.{kind}").exists() for kind in ("jsonl.gz", "mxl"))
@@ -73,7 +78,7 @@ def missing() -> list[tuple[str, int]]:
     """Piece and page, from 1. Those of which only the words are missing come last, and then those to read again."""
     import pypdfium2
 
-    found, better = [], set(again())
+    found, better = [], {line.removeprefix(ONLY_HOMR) for line in again()}
     for piece in json.loads((HERE / "pieces.json").read_text()):
         name = piece["file"]
         pages = len(pypdfium2.PdfDocument(HERE / "scores" / f"{name}.pdf"))
@@ -170,6 +175,8 @@ def read(page: tuple[str, int]) -> str | None:
                 readers = (homr, copisteria, words)
             elif before[2] is None:
                 readers = (words,)
+            elif f"{ONLY_HOMR}{name}/{number}" in again():
+                readers = () if keeps(name, number, before) else (homr,)
             else:
                 readers = (copisteria,) if keeps(name, number, before) else (homr, copisteria)
             read_now = {r: found.result() for r, found in [(r, together.submit(r, picture, work)) for r in readers]}
@@ -188,7 +195,7 @@ def read(page: tuple[str, int]) -> str | None:
 
 def done(folder: Path) -> None:
     read_now = {f"{p.parent.name}/{p.name.split('.')[0]}" for p in folder.glob("*/*.json.gz")}
-    if left := [page for page in again() if page not in read_now]:
+    if left := [page for page in again() if page.removeprefix(ONLY_HOMR) not in read_now]:
         AGAIN.write_text("\n".join(left) + "\n")
     else:
         AGAIN.unlink(missing_ok=True)
